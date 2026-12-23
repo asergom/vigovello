@@ -1,0 +1,55 @@
+# Fuentes
+
+Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos. No se repite una fuente revisada salvo que haya algo nuevo.
+
+## Revisadas
+
+| Fuente | Resultado |
+|---|---|
+| Wikimedia Commons (categorías de Vigo, revistas ilustradas, Flickr Commons, etiquetas de dominio público) | 122 imágenes en el mapa. Se importan con `scripts/importar_commons.py`. |
+| Galiciana, a través de Europeana | 270 postales en el mapa. |
+| Rijksmuseum, a través de Europeana (8/11/2026) | 6 grabados en el mapa. Falta el enlace de una postal (`CANDIDATAS.md`, 7). Descartados mapas, sátiras, alegorías y objetos. |
+| ETH Zúrich (E-Pics) | Fotos de 1896, 1898 y 1934 a través de Commons. Tres por aclarar (`CANDIDATAS.md`, 2). |
+| Nationaal Archief | Una foto del Mundial 82, pendiente de subir a Commons. |
+| Royal Museums Greenwich (31/10/2026) | 12 fichas. Falta la dirección de las imágenes: pide crear un usuario. |
+| PK Porthcurno (31/10/2026) | Parcial. 2 fotos preparadas. Desde la sesión solo se abren las fichas cuyo enlace pasa el usuario. |
+| Library of Congress | No accesible desde la sesión; sin resultados. |
+
+## Sin revisar
+
+Internet Archive (en la tanda de prueba), Imperial War Museums, Historic England y The National Archives.
+
+## Colecciones localizadas
+
+### Probablemente utilizables (licencia abierta o dominio público por antigüedad)
+
+| Colección | Qué hay | Derechos | Cómo seguir |
+|---|---|---|---|
+| [ETH-Bibliothek Zürich, E-Pics Bildarchiv](https://e-pics3.ethz.ch/en/home_en/) | De aquí salen las fotos de 1896, 1898 y 1934 que ya están en el mapa. Su serie de diapositivas «Dia 247» tiene más fotos de Vigo. | CC BY-SA 4.0 en las fichas comprobadas. | Buscar «Vigo» en E-Pics y comprobar la licencia de cada ficha. |
+| [Postales de Eugenio Krapf en Commons](https://commons.wikimedia.org/wiki/Category:Postcards_published_by_Eugenio_Krapf) | Postales del editor y fotógrafo vigués Eugenio Krapf, hacia 1900. | Muy probablemente dominio público: tienen más de 100 años y el autor murió hace más de 80. | Revisar la ficha de cada postal. |
+| Colección Seoane Prado (en Commons) | De aquí sale la vista desde el Castro (fotógrafo Thoman, 1920–1940). | La foto comprobada está marcada como dominio público (Public Domain Mark). | Buscar en Commons «Colección Seoane Prado» o «Thoman» para ver si hay más fotos de Vigo. |
+| [Biblioteca Digital Hispánica (BNE)](https://bdh.bne.es/) | Postales y fotografías antiguas. | La BNE [permite el uso comercial gratuito](https://www.bne.es/es/noticias/0430-bne-permitira-uso-comercial-gratuito-imagenes-digitalizadas-obras-dominio-publico) de sus imágenes digitalizadas de obras en dominio público. | Buscar «Vigo» y quedarse con las que la ficha marque como dominio público. |
+| Álbum «Recuerdo de Vigo», Hauser y Menet (Biblioteca de Galicia) | 20 postales de principios del siglo XX: Príncipe, Urzáiz, Berbés, Bouzas, Castro, Paseo de Alfonso, una conservera… Lo describe [este artículo de VigoÉ](https://www.vigoe.es/vigo/mas-vigo/un-album-de-vistas-de-vigo-de-hace-un-siglo/). | Por su antigüedad, probablemente dominio público. Hay que confirmarlo en la ficha de Galiciana. | Buscarlo en [Galiciana](https://biblioteca.galiciana.gal/) y comprobar sus condiciones de uso. |
+
+### Con derechos o sin licencia clara: pedir permiso antes de usar
+
+| Colección | Qué hay | Problema |
+|---|---|---|
+| [Fondo da Asociación da Prensa de Vigo](https://atopo.depo.gal/) (Deputación de Pontevedra, buscador Atopo) | 509 fotos, diapositivas y postales de la segunda mitad del siglo XX, más de 300 de Ángel Llanos. | Algunos medios dicen que son «de dominio público», pero se refieren a que se pueden consultar gratis. Son fotos recientes con autor conocido, así que casi seguro tienen derechos. Habría que pedir permiso a la Deputación. |
+| [Fondos gráficos de la Deputación de Pontevedra](https://arquivos.depo.gal/es/fondos-graficos) | Unas 6.600 postales digitalizadas. | La web solo indica «Copyright © Deputación de Pontevedra», sin licencia abierta. Las postales muy antiguas pueden ser de dominio público, pero hay que confirmarlo. |
+| [Postais históricas municipais (Concello de Vigo)](https://postaishistoricasmunicipais.vigo.org/es/) | Colección municipal de postales históricas. | No he podido leer sus condiciones de uso. Revisar su aviso legal o preguntar al Concello. |
+| Archivo Pacheco (Concello de Vigo) | El gran archivo fotográfico de Vigo. | Derechos del Concello. Solo con permiso o con una licencia libre explícita. |
+| [Oldpik](https://oldpik.com/es/lugar/europa-espana-galicia-pontevedra-vigo) | 34 fotos antiguas de Vigo (1870–1972). | Es un agregador sin licencia ni fuente original. No usar salvo que se localice el original con licencia libre. |
+
+## Pedir permiso
+
+| Fuente | Contacto | Notas |
+|---|---|---|
+| Royal Museums Greenwich (fotos de Vigo de los años 30) | `CANDIDATAS.md`, apartado 5 | Uso gratuito no comercial con condiciones; solo falta resolver cómo enlazar las imágenes. |
+| Archivo Pacheco y [Postais históricas municipais](https://postaishistoricasmunicipais.vigo.org/es/) | Concello de Vigo | El gran archivo visual de la ciudad. Claude puede redactar el correo de solicitud. Algunas fotos del Archivo Pacheco ya están en Commons con CC BY-SA 4.0. |
+| [Postales de la Deputación de Pontevedra](https://arquivos.depo.gal/es/fondos-graficos) (unas 6.600) | Servizo de Patrimonio Documental e Bibliográfico | La web solo indica «Copyright © Deputación de Pontevedra». |
+| Fondo de la Asociación de la Prensa de Vigo (509 fotos, más de 300 de Ángel Llanos) | Deputación de Pontevedra ([Atopo](https://atopo.depo.gal/)) | Fotos de la segunda mitad del siglo XX con autores conocidos. |
+
+## Acceso desde una sesión de Claude
+
+La conexión de la sesión solo llega a las webs permitidas en su entorno. Antes de buscar en una fuente se comprueba si está permitida; si no, se pide permiso para añadirla. No se rodea el bloqueo por otra vía.

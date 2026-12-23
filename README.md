@@ -23,6 +23,9 @@ scripts/fuentes.json       colecciones de Commons que se importan
 scripts/lugares.json       lugares de Vigo para situar fotos sin coordenadas
 data/excluidas.json        fotos retiradas que no deben volver a importarse
 CANDIDATAS.md              fotos encontradas pendientes de revisar
+scripts/comprobar.py       comprueba los datos antes de publicar
+CLAUDE.md                  cómo se trabaja en el proyecto
+docs/                      estado, decisiones y fuentes revisadas
 ```
 
 ## Publicar en GitHub Pages

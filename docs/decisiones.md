@@ -1,0 +1,28 @@
+# Decisiones
+
+Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca como revocada, con la que la sustituye.
+
+| Fecha | Decisión | Estado |
+|---|---|---|
+| 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente |
+| 14/10/2026 | La web es un visor: enlaza las fotos desde su origen y no las guarda. | Vigente |
+| 14/10/2026 | No crear ni automatizar nada en GitHub sin permiso. | Vigente |
+| 14/10/2026 | Las fotos sin lugar conocido se sitúan en un punto razonable, con la etiqueta «Ubicación sin confirmar», y los visitantes pueden proponer otra. | Vigente |
+| 14/10/2026 | Cinco idiomas (español, gallego, inglés, portugués y francés), sin mezclarlos. Tonos pastel. | Vigente |
+| 14/10/2026 | Cine Royalty (Archivo Pacheco): se incluye; su ficha en Commons confirma CC BY-SA 4.0. | Vigente |
+| 15/10/2026 | El límite de fechas se amplía a 1982. | Vigente |
+| 15/10/2026 | Las fotos con dudas de licencia van a la lista de candidatas. | Vigente |
+| 15/10/2026 | Las subidas a Wikimedia Commons las hace el usuario, todas juntas, al acabar la búsqueda. | Vigente |
+| 31/10/2026 | No hacer nada por cuenta propia: proponer primero y esperar el visto bueno. No repetir fuentes ya revisadas. | Vigente, con la excepción de la tanda de prueba |
+| 31/10/2026 | VigoVello es y será sin ánimo de lucro y sin anuncios. | Vigente |
+| 31/10/2026 | Royal Museums Greenwich: se aceptan sus condiciones no comerciales, enlazando las imágenes. | Vigente |
+| 31/10/2026 | PK Porthcurno: usar sus fotos como uso educativo con crédito. | Vigente; Claude recomienda escribirles antes de publicar |
+| 08/11/2026 | Se añaden los 6 grabados de la batalla de Rande del Rijksmuseum. | Vigente |
+| 23/12/2026 | Tanda de prueba del nuevo método: memoria en este repositorio, comprobación de datos y una tanda buscada y preparada sin permiso en cada paso. Publicarla necesita el sí del usuario. Solo vale para esta tanda. | Vigente |
+
+## Descartado (no volver a proponer)
+
+- Mapas, planos, prensa, esquelas y actas.
+- Sátiras, alegorías y objetos sobre la batalla de Rande que no muestran Vigo.
+- Importación automática y periódica de fotos.
+- Situar o revisar las fotos una a una a mano.
