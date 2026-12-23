@@ -52,6 +52,9 @@ Obras que figuran como dominio público en su web de origen por la ley de otro p
 
 | Obra | Autor | Libre en España desde | Ficha |
 |---|---|---|---|
+| Dos fotos y varios dibujos de Vigo en «A Corner of Spain» (1910) | Walter Wood (†1961) y Frank H. Mason (†1965) | 2042 y 2046 | https://archive.org/details/cornerofspain00woodrich |
+| «A Corner of Vigo Harbour», en «The Story of Santiago» (1912) | Frank H. Mason (†1965) | 2046 | Internet Archive |
+| 6 postales pintadas de Raphael Tuck | Charles E. Flower (†1951) | 1 de enero de 2032 | https://archive.org/details/nby_LL9568 (hasta nby_LL9573) |
 | Vigo, l'entrée du port (pintura, 1932) | Albert Marquet (†1947) | 1 de enero de 2028 | https://commons.wikimedia.org/wiki/File:Albert_Marquet,_1932_-_Vigo,_l%27entr%C3%A9e_du_port.jpg |
 | Le port de Vigo, Espagne (pintura, 1932) | Albert Marquet (†1947) | 1 de enero de 2028 | https://commons.wikimedia.org/wiki/File:LE_PORT_DE_VIGO,_ESPAGNE_).jpg |
 
@@ -114,6 +117,23 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 |---|---|
 | [Concello de Vigo - Puerto](https://commons.wikimedia.org/wiki/File:Concello_de_Vigo_-_Puerto.jpg) | Comprobar si es antigua, su fecha y su licencia. |
 | [Plaza Puerta del Sol. Vigo](https://commons.wikimedia.org/wiki/File:Plaza_Puerta_del_Sol._Vigo.jpg) | Comprobar si es antigua o actual. |
+
+## 9. Internet Archive: tanda de prueba (23/12/2026)
+
+**Listas, a falta del sí del usuario:**
+
+| Imagen | Derechos en España | Ficha |
+|---|---|---|
+| El Berbés desde el muelle, h. 1911. Foto de José Gil (su nombre está impreso en ella) | Murió en 1937: libre desde 2018 | https://archive.org/details/spainrevisitedsu00hartrich/page/n370/mode/1up |
+| Ensenada de San Simón, h. 1906. Acuarela de Edgar T. A. Wigram | Murió en 1935: libre desde 2016 | https://archive.org/details/northernspain00wigruoft/page/n214/mode/1up |
+
+**Dudosas:** el libro (Hartley, 1911) cita a varios fotógrafos sin decir cuál hizo cada foto. Uno, Albert F. Calvert (†1946), tiene derechos hasta el 31/12/2026; de otro, «Señor Blanco, de Vigo», no se conoce la fecha de muerte.
+
+| Imagen | Ficha |
+|---|---|
+| Marineros en el Berbés | https://archive.org/details/spainrevisitedsu00hartrich/page/n38/mode/1up |
+| Esperando la llegada de los barcos de pesca | Misma página |
+| «Vigo: Bay and Town», pintura de la portada, sin firma identificada | https://archive.org/details/spainrevisitedsu00hartrich/page/n9/mode/1up |
 
 ## Descartadas
 

@@ -3,15 +3,20 @@
 
     python3 scripts/comprobar.py            datos de las fotos
     python3 scripts/comprobar.py --enlaces  además, si cargan las imágenes
+    python3 scripts/comprobar.py --enlaces ID ID…  solo las de esas fotos
+    python3 scripts/comprobar.py --lote lote.json  un lote sin publicar, junto a las del mapa
 
 Termina con error si hay algún fallo que impida publicar. Los avisos no lo impiden.
-Con --enlaces, una web a la que no se llega cuenta como «sin comprobar», no como fallo.
+Con --enlaces, las imágenes de cada web se piden de una en una y con pausa. Si una web
+pone límite, se deja de preguntarle. Lo que no se puede ver cuenta como «sin comprobar».
 """
 import collections
 import json
 import re
 import sys
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -21,6 +26,7 @@ IDIOMAS = ("es", "gl", "en", "pt", "fr")
 LICENCIAS = re.compile(r"^(PD|PDM|CC0|CC BY(-SA)?( \d\.\d)?)$")
 UBICACIONES = {"confirmada", "aproximada", "sin_confirmar"}
 ANIO_MAX = 1982
+PAUSA = 1.5  # segundos entre dos peticiones a la misma web
 # Vigo, la ría y las islas Cíes
 LAT, LNG = (42.10, 42.36), (-8.95, -8.55)
 
@@ -83,11 +89,36 @@ def carga(url):
         p = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (comprobador de enlaces)"})
         with urllib.request.urlopen(p, timeout=25) as r:
             tipo = r.headers.get("Content-Type", "")
-            return "ok" if tipo.startswith("image/") else f"fallo: no es una imagen ({tipo})"
+            return "ok" if tipo.startswith("image/") else f"sin comprobar: responde {tipo}"
     except urllib.error.HTTPError as e:
         return f"fallo: {e.code}" if e.code in (404, 410) else f"sin comprobar: {e.code}"
     except Exception as e:  # red, bloqueo o tiempo agotado
         return f"sin comprobar: {type(e).__name__}"
+
+
+def cargas(fotos):
+    """{id: resultado}. Webs distintas a la vez; dentro de cada una, de una en una."""
+    por_web = collections.defaultdict(list)
+    for f in fotos:
+        por_web[urllib.parse.urlsplit(f["imagen"]).netloc].append(f)
+
+    def una_web(lista):
+        res, seguidas = {}, 0
+        for n, f in enumerate(lista):
+            if seguidas == 3:
+                res[f["id"]] = "sin comprobar: la web ha puesto límite"
+                continue
+            if n:
+                time.sleep(PAUSA)
+            res[f["id"]] = carga(f["imagen"])
+            seguidas = seguidas + 1 if res[f["id"]].startswith("sin") else 0
+        return res
+
+    total = {}
+    with ThreadPoolExecutor(8) as ex:
+        for res in ex.map(una_web, por_web.values()):
+            total.update(res)
+    return total
 
 
 def resumen(titulo, lista):
@@ -102,15 +133,24 @@ def resumen(titulo, lista):
 def main():
     fotos = json.loads((RAIZ / "data/fotos.json").read_text("utf-8"))["fotos"]
     excluidas = set(json.loads((RAIZ / "data/excluidas.json").read_text("utf-8"))["fotos"])
+    args = sys.argv[1:]
+    if "--lote" in args:
+        n = args.index("--lote")
+        lote = json.loads(Path(args[n + 1]).read_text("utf-8"))["fotos"]
+        del args[n:n + 2]
+        fotos += lote
     errores, avisos = revisar(fotos, excluidas)
     print(f"Fotos: {len(fotos)} ·", dict(collections.Counter(f.get("ubicacion") for f in fotos)))
-    if "--enlaces" in sys.argv:
-        with ThreadPoolExecutor(4) as ex:
-            for f, r in zip(fotos, ex.map(lambda f: carga(f["imagen"]), fotos)):
-                if r.startswith("fallo"):
-                    errores.append((f"la imagen no carga ({r[7:]})", f["id"]))
-                elif r != "ok":
-                    avisos.append((f"imagen {r}", f["id"]))
+    if "--enlaces" in args:
+        ids = {a for a in args if not a.startswith("--")}
+        elegidas = [f for f in fotos if not ids or f["id"] in ids]
+        resultados = cargas(elegidas)
+        print("Imágenes que cargan:", sum(r == "ok" for r in resultados.values()), "de", len(elegidas))
+        for i, r in resultados.items():
+            if r.startswith("fallo"):
+                errores.append((f"la imagen no carga ({r[7:]})", i))
+            elif r != "ok":
+                avisos.append((f"imagen {r}", i))
     resumen("ERRORES", errores)
     resumen("AVISOS", avisos)
     sys.exit(1 if errores else 0)

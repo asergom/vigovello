@@ -8,12 +8,16 @@
 
 ## En marcha: tanda de prueba del nuevo método
 
-Fuente: Internet Archive. Se prepara completa y se enseña antes de publicar. Al terminar, el usuario decide si el método se queda.
+Fuente: Internet Archive. Preparada (`CANDIDATAS.md`, 9), **pendiente del sí del usuario**: 2 imágenes nuevas y las 6 licencias del punto 1. Después, el usuario decide si el método se queda.
 
 ## Pendiente
 
-1. **6 fotos publicadas sin licencia confirmada** (`licencia: VER`): `commons-krapf-playa-1901`, `commons-krapf-casa-caridad`, `commons-hauser-berbes-1925`, `commons-escuela-obrera`, `commons-iln-atalanta-1880` y `commons-batalla-1832`. Mirar su ficha en Commons.
-2. Comprobar que cargan los 6 grabados de Rande y el resto de imágenes (`comprobar.py --enlaces`).
+1. **6 fotos publicadas sin licencia confirmada** (`licencia: VER`): `commons-krapf-playa-1901`, `commons-krapf-casa-caridad`, `commons-hauser-berbes-1925`, `commons-escuela-obrera`, `commons-iln-atalanta-1880` y `commons-batalla-1832`. Miradas en Commons el 23/12/2026; falta el sí para cambiar la etiqueta:
+   - Las dos de Krapf y la Escuela Obrera: `PDM`.
+   - Hauser y Menet: `PD` (Hauser murió en 1919 y Menet en 1927, según el blog Toledo Olvidado).
+   - Atalanta (1880): `PD`.
+   - Batalla de 1832: `CC BY 4.0`, autor «William John Huggins · Edward Duncan», Royal Museums Greenwich.
+2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 161 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
 4. Subir a Commons las fotos agrupadas (lo hace el usuario; `CANDIDATAS.md`, 1 y 2).
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
