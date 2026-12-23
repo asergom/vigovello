@@ -8,7 +8,7 @@
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
-2 imágenes de Internet Archive y las 6 licencias que faltaban. Queda que el usuario decida si el método se queda.
+2 imágenes de Internet Archive y las 6 licencias que faltaban. El usuario ha aprobado otra tanda más, de la Biblioteca Nacional (en marcha); después decidirá si el método se queda.
 
 ## Pendiente
 
