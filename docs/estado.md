@@ -12,6 +12,7 @@
 
 ## Pendiente
 
+0. **Las 2 imágenes de Internet Archive no cargan** desde las 23:50 UTC del 23/12/2026: su servicio de imágenes responde 404. Antes de publicarlas cargaban. Volver a mirar; si sigue igual, buscar otra dirección.
 1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 161 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
