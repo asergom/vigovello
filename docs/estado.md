@@ -3,16 +3,16 @@
 **Actualizado el 23/12/2026.** Solo la situación actual; una página como máximo.
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
-- 400 imágenes: 270 de Galiciana, 122 de Wikimedia Commons, 6 del Rijksmuseum y 2 de Internet Archive.
-- Ubicación: 2 confirmadas, 224 aproximadas y 174 sin confirmar.
+- 406 imágenes: 270 de Galiciana, 122 de Wikimedia Commons, 6 del Rijksmuseum, 6 de la Biblioteca Nacional y 2 de Internet Archive.
+- Ubicación: 2 confirmadas, 228 aproximadas y 176 sin confirmar.
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
-2 imágenes de Internet Archive y las 6 licencias que faltaban. El usuario ha aprobado otra tanda más, de la Biblioteca Nacional (en marcha); después decidirá si el método se queda.
+2 imágenes de Internet Archive y las 6 licencias que faltaban. El usuario ha aprobado otra tanda más, de la Biblioteca Nacional (6 imágenes, publicada el 24/12/2026); falta que decida si el método se queda.
 
 ## Pendiente
 
-0. **Las 2 imágenes de Internet Archive no cargan** desde las 23:50 UTC del 23/12/2026: su servicio de imágenes responde 404. Antes de publicarlas cargaban. Volver a mirar; si sigue igual, buscar otra dirección.
+0. **Las 2 imágenes de Internet Archive no cargan** desde las 23:50 UTC del 23/12/2026: su servicio de imágenes responde 404. Antes de publicarlas cargaban. Se ha propuesto al usuario pasarlas a Wikimedia Commons; falta su respuesta.
 1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 161 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.

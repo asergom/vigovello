@@ -128,20 +128,9 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 | Esperando la llegada de los barcos de pesca | Misma página |
 | «Vigo: Bay and Town», pintura de la portada, sin firma identificada | https://archive.org/details/spainrevisitedsu00hartrich/page/n9/mode/1up |
 
-## 10. Biblioteca Nacional de España: segunda tanda (23/12/2026)
+## 10. Biblioteca Nacional de España: lo que quedó fuera (23/12/2026)
 
-Buscado a través de Europeana, porque la web de la BNE rechaza programas (y su `robots.txt` lo pide): no insistir. Sin comprobar que las imágenes se puedan enlazar: `https://bdh-rd.bne.es/pdf.raw?query=id:<número>&page=1&jpeg=true`. Las obras son antiguas, pero Europeana las marca CC BY-NC-SA 4.0: publicarlas necesita el sí del usuario.
-
-| Obra | Año | Autor | Ficha |
-|---|---|---|---|
-| Vigo, vista desde el Castillo | 1890 | Hauser y Menet | https://bdh-rd.bne.es/viewer.vm?id=0000055994 |
-| Vigo, vista desde el Camino de San Juan | 1892 | Hauser y Menet | https://bdh-rd.bne.es/viewer.vm?id=0000027972 |
-| Vigo, vista cerca del Castillo | 1892 | Hauser y Menet | https://bdh-rd.bne.es/viewer.vm?id=0000056152 |
-| Vista de Vigo con la ría al fondo (acuarela) | 1847 | Atribuida a Sandalio de Sancha | https://bdh-rd.bne.es/viewer.vm?id=0000054009 |
-| Bouzas (dibujo) | 1881 | Rafael Monleón (†1900) | https://bdh-rd.bne.es/viewer.vm?id=0000211957 |
-| Ejercicios de vela de la escuadra real, Vigo (acuarela) | 1881 | Rafael Monleón (†1900) | https://bdh-rd.bne.es/viewer.vm?id=0000184261 |
-
-Repetida: 0000027971 (1891) es la misma vista que la de 1890. Con derechos en España: Luis Ksado (†1972), Jaime Pacheco (†1954), marqués de Santa María del Villar (†1976) y Julio Prieto Nespereira (†1991).
+6 obras publicadas. Repetida: 0000027971 (1891) es la misma vista que la de 1890. Con derechos en España: Luis Ksado (†1972), Jaime Pacheco (†1954), marqués de Santa María del Villar (†1976) y Julio Prieto Nespereira (†1991).
 
 ## Descartadas
 

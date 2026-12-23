@@ -16385,6 +16385,252 @@
      "descripcion": "Le fond de la ria, avec les îles de San Simón et San Antón et la sortie vers la mer. Aquarelle d'Edgar T. A. Wigram pour son livre « Northern Spain » (1906)."
     }
    }
+  },
+  {
+   "id": "bne-0000055994",
+   "titulo": "Vigo desde el Castillo, 1890",
+   "lugar": "Vista general desde el Castro",
+   "anio": 1890,
+   "aproximada": false,
+   "descripcion": "La ciudad, el puerto y el monte de A Guía vistos desde el Castro. Biblioteca Nacional de España.",
+   "lat": 42.2336,
+   "lng": -8.7233,
+   "ubicacion": "aproximada",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000055994&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000055994%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000055994%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Hauser y Menet",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000055994",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vigo desde el Castillo, 1890",
+     "descripcion": "La ciudad, el puerto y el monte de A Guía vistos desde el Castro. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Vigo dende o Castelo, 1890",
+     "descripcion": "A cidade, o porto e o monte da Guía vistos dende o Castro. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "Vigo from the Castle, 1890",
+     "descripcion": "The city, the harbour and A Guía hill seen from O Castro. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Vigo visto do Castelo, 1890",
+     "descripcion": "A cidade, o porto e o monte da Guía vistos do Castro. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Vigo depuis le château, 1890",
+     "descripcion": "La ville, le port et le mont d'A Guía vus depuis O Castro. Biblioteca Nacional de España."
+    }
+   }
+  },
+  {
+   "id": "bne-0000027972",
+   "titulo": "Vigo desde el camino de San Juan, 1892",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1892,
+   "aproximada": false,
+   "descripcion": "La ciudad y la bahía vistas desde el camino de San Juan. Biblioteca Nacional de España.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000027972&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000027972%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000027972%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Hauser y Menet",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000027972",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vigo desde el camino de San Juan, 1892",
+     "descripcion": "La ciudad y la bahía vistas desde el camino de San Juan. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Vigo dende o camiño de San Xoán, 1892",
+     "descripcion": "A cidade e a baía vistas dende o camiño de San Xoán. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "Vigo from the San Juan road, 1892",
+     "descripcion": "The city and the bay seen from the San Juan road. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Vigo visto do caminho de San Juan, 1892",
+     "descripcion": "A cidade e a baía vistas do caminho de San Juan. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Vigo depuis le chemin de San Juan, 1892",
+     "descripcion": "La ville et la baie vues depuis le chemin de San Juan. Biblioteca Nacional de España."
+    }
+   }
+  },
+  {
+   "id": "bne-0000056152",
+   "titulo": "Vista cerca del Castillo, 1892",
+   "lugar": "Vista general desde el Castro",
+   "anio": 1892,
+   "aproximada": false,
+   "descripcion": "Huertas y árboles cerca del Castro, con la ría al fondo. Biblioteca Nacional de España.",
+   "lat": 42.2336,
+   "lng": -8.7233,
+   "ubicacion": "aproximada",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000056152&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000056152%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000056152%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Hauser y Menet",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000056152",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vista cerca del Castillo, 1892",
+     "descripcion": "Huertas y árboles cerca del Castro, con la ría al fondo. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Vista preto do Castelo, 1892",
+     "descripcion": "Hortas e árbores preto do Castro, coa ría ao fondo. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "View near the Castle, 1892",
+     "descripcion": "Vegetable plots and trees near O Castro, with the ria behind. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Vista perto do Castelo, 1892",
+     "descripcion": "Hortas e árvores perto do Castro, com a ria ao fundo. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Vue près du château, 1892",
+     "descripcion": "Potagers et arbres près d'O Castro, avec la ria au fond. Biblioteca Nacional de España."
+    }
+   }
+  },
+  {
+   "id": "bne-0000054009",
+   "titulo": "Vista de Vigo con la ría al fondo, 1847 (acuarela)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1847,
+   "aproximada": false,
+   "descripcion": "Casas y tejados de la ciudad con la ría detrás, en julio de 1847. Biblioteca Nacional de España.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000054009&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000054009%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000054009%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Sandalio de Sancha (atribuida)",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000054009",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vista de Vigo con la ría al fondo, 1847 (acuarela)",
+     "descripcion": "Casas y tejados de la ciudad con la ría detrás, en julio de 1847. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Vista de Vigo coa ría ao fondo, 1847 (acuarela)",
+     "descripcion": "Casas e tellados da cidade coa ría detrás, en xullo de 1847. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "View of Vigo with the ria behind, 1847 (watercolour)",
+     "descripcion": "Houses and rooftops with the ria behind, in July 1847. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Vista de Vigo com a ria ao fundo, 1847 (aguarela)",
+     "descripcion": "Casas e telhados da cidade com a ria atrás, em julho de 1847. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Vue de Vigo avec la ria au fond, 1847 (aquarelle)",
+     "descripcion": "Maisons et toits de la ville avec la ria derrière, en juillet 1847. Biblioteca Nacional de España."
+    }
+   }
+  },
+  {
+   "id": "bne-0000211957",
+   "titulo": "Bouzas, 1881 (dibujo)",
+   "lugar": "Bouzas",
+   "anio": 1881,
+   "aproximada": false,
+   "descripcion": "Bouzas visto desde el mar, con la iglesia a la derecha. Dibujo a lápiz. Biblioteca Nacional de España.",
+   "lat": 42.2345,
+   "lng": -8.752,
+   "ubicacion": "aproximada",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000211957&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000211957%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000211957%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Rafael Monleón y Torres",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000211957",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Bouzas, 1881 (dibujo)",
+     "descripcion": "Bouzas visto desde el mar, con la iglesia a la derecha. Dibujo a lápiz. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Bouzas, 1881 (debuxo)",
+     "descripcion": "Bouzas visto dende o mar, coa igrexa á dereita. Debuxo a lapis. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "Bouzas, 1881 (drawing)",
+     "descripcion": "Bouzas from the sea, with the church on the right. Pencil drawing. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Bouzas, 1881 (desenho)",
+     "descripcion": "Bouzas visto do mar, com a igreja à direita. Desenho a lápis. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Bouzas, 1881 (dessin)",
+     "descripcion": "Bouzas vu de la mer, avec l'église à droite. Dessin au crayon. Biblioteca Nacional de España."
+    }
+   }
+  },
+  {
+   "id": "bne-0000184261",
+   "titulo": "Ejercicios de vela de la escuadra real, 1881 (acuarela)",
+   "lugar": "Ría de Vigo",
+   "anio": 1881,
+   "aproximada": false,
+   "descripcion": "Barcos de la escuadra real navegando a vela. Vigo, agosto de 1881. Biblioteca Nacional de España.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://bdh-rd.bne.es/pdf.raw?query=id:0000184261&page=1&jpeg=true",
+   "miniatura": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000184261%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "original": "https://api.europeana.eu/thumbnail/v2/url.json?uri=http%3A%2F%2Fbdh-rd.bne.es%2Fpdf.raw%3Fquery%3Did%3A0000184261%26page%3D1%26jpeg%3Dtrue&type=IMAGE&size=w400",
+   "autor": "Rafael Monleón y Torres",
+   "fuente": "Biblioteca Nacional de España",
+   "url_fuente": "https://bdh-rd.bne.es/viewer.vm?id=0000184261",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Ejercicios de vela de la escuadra real, 1881 (acuarela)",
+     "descripcion": "Barcos de la escuadra real navegando a vela. Vigo, agosto de 1881. Biblioteca Nacional de España."
+    },
+    "gl": {
+     "titulo": "Exercicios de vela da escuadra real, 1881 (acuarela)",
+     "descripcion": "Barcos da escuadra real navegando a vela. Vigo, agosto de 1881. Biblioteca Nacional de España."
+    },
+    "en": {
+     "titulo": "Sailing exercises of the royal squadron, 1881 (watercolour)",
+     "descripcion": "Ships of the royal squadron under sail. Vigo, August 1881. Biblioteca Nacional de España."
+    },
+    "pt": {
+     "titulo": "Exercícios de vela da esquadra real, 1881 (aguarela)",
+     "descripcion": "Navios da esquadra real a navegar à vela. Vigo, agosto de 1881. Biblioteca Nacional de España."
+    },
+    "fr": {
+     "titulo": "Exercices à la voile de l'escadre royale, 1881 (aquarelle)",
+     "descripcion": "Navires de l'escadre royale sous voiles. Vigo, août 1881. Biblioteca Nacional de España."
+    }
+   }
   }
  ]
 }
