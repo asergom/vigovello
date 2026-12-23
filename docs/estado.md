@@ -3,20 +3,16 @@
 **Actualizado el 23/12/2026.** Solo la situación actual; una página como máximo.
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
-- 398 imágenes: 270 de Galiciana, 122 de Wikimedia Commons y 6 del Rijksmuseum.
-- Ubicación: 2 confirmadas, 222 aproximadas y 174 sin confirmar.
+- 400 imágenes: 270 de Galiciana, 122 de Wikimedia Commons, 6 del Rijksmuseum y 2 de Internet Archive.
+- Ubicación: 2 confirmadas, 224 aproximadas y 174 sin confirmar.
 
-## En marcha: tanda de prueba del nuevo método
+## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
-Fuente: Internet Archive. Preparada (`CANDIDATAS.md`, 9), **pendiente del sí del usuario**: 2 imágenes nuevas y las 6 licencias del punto 1. Después, el usuario decide si el método se queda.
+2 imágenes de Internet Archive y las 6 licencias que faltaban. Queda que el usuario decida si el método se queda.
 
 ## Pendiente
 
-1. **6 fotos publicadas sin licencia confirmada** (`licencia: VER`): `commons-krapf-playa-1901`, `commons-krapf-casa-caridad`, `commons-hauser-berbes-1925`, `commons-escuela-obrera`, `commons-iln-atalanta-1880` y `commons-batalla-1832`. Miradas en Commons el 23/12/2026; falta el sí para cambiar la etiqueta:
-   - Las dos de Krapf y la Escuela Obrera: `PDM`.
-   - Hauser y Menet: `PD` (Hauser murió en 1919 y Menet en 1927, según el blog Toledo Olvidado).
-   - Atalanta (1880): `PD`.
-   - Batalla de 1832: `CC BY 4.0`, autor «William John Huggins · Edward Duncan», Royal Museums Greenwich.
+1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 161 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
 4. Subir a Commons las fotos agrupadas (lo hace el usuario; `CANDIDATAS.md`, 1 y 2).

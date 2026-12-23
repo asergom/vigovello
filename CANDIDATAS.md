@@ -120,13 +120,6 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 
 ## 9. Internet Archive: tanda de prueba (23/12/2026)
 
-**Listas, a falta del sí del usuario:**
-
-| Imagen | Derechos en España | Ficha |
-|---|---|---|
-| El Berbés desde el muelle, h. 1911. Foto de José Gil (su nombre está impreso en ella) | Murió en 1937: libre desde 2018 | https://archive.org/details/spainrevisitedsu00hartrich/page/n370/mode/1up |
-| Ensenada de San Simón, h. 1906. Acuarela de Edgar T. A. Wigram | Murió en 1935: libre desde 2016 | https://archive.org/details/northernspain00wigruoft/page/n214/mode/1up |
-
 **Dudosas:** el libro (Hartley, 1911) cita a varios fotógrafos sin decir cuál hizo cada foto. Uno, Albert F. Calvert (†1946), tiene derechos hasta el 31/12/2026; de otro, «Señor Blanco, de Vigo», no se conoce la fecha de muerte.
 
 | Imagen | Ficha |

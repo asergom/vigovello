@@ -19,6 +19,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 31/10/2026 | PK Porthcurno: usar sus fotos como uso educativo con crédito. | Vigente; Claude recomienda escribirles antes de publicar |
 | 08/11/2026 | Se añaden los 6 grabados de la batalla de Rande del Rijksmuseum. | Vigente |
 | 23/12/2026 | Tanda de prueba del nuevo método: memoria en este repositorio, comprobación de datos y una tanda buscada y preparada sin permiso en cada paso. Publicarla necesita el sí del usuario. Solo vale para esta tanda. | Vigente |
+| 23/12/2026 | Publicar la tanda de Internet Archive (2 imágenes) y corregir las 6 licencias pendientes. Las dudosas quedan como candidatas. | Vigente |
 
 ## Descartado (no volver a proponer)
 

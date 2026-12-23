@@ -13,7 +13,7 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | Nationaal Archief | Una foto del Mundial 82, pendiente de subir a Commons. |
 | Royal Museums Greenwich (31/10/2026) | 12 fichas. Falta la dirección de las imágenes: pide crear un usuario. |
 | PK Porthcurno (31/10/2026) | Parcial. 2 fotos preparadas. Desde la sesión solo se abren las fichas cuyo enlace pasa el usuario. |
-| Internet Archive (23/12/2026) | 2 imágenes listas y 2 dudosas (`CANDIDATAS.md`, 9), todas de libros de viajes. Mirados: Hartley 1911, Wigram 1906, Wood 1910, «The Story of Santiago» 1912, Meakin 1909, Bell 1922, búsquedas de imágenes con «Vigo» y las postales Tuck de la Newberry. «Viaje de SS. MM. y AA.» (1860) y Taboada (1840): sin mirar sus láminas. |
+| Internet Archive (23/12/2026) | 2 imágenes en el mapa y 3 dudosas (`CANDIDATAS.md`, 9), todas de libros de viajes. Mirados: Hartley 1911, Wigram 1906, Wood 1910, «The Story of Santiago» 1912, Meakin 1909, Bell 1922, búsquedas de imágenes con «Vigo» y las postales Tuck de la Newberry. «Viaje de SS. MM. y AA.» (1860) y Taboada (1840): sin mirar sus láminas. |
 | Library of Congress | No accesible desde la sesión; sin resultados. |
 
 ## Sin revisar

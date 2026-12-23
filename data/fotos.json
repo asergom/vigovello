@@ -216,7 +216,7 @@
    "autor": "Eugenio Krapf · Luis Taboada",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:EN_LA_PLAYA_DE_VIGO,_Eugenio_Krapf,_Luis_Taboada,_1901.jpg",
-   "licencia": "VER",
+   "licencia": "PDM",
    "textos": {
     "es": {
      "titulo": "En la playa de Vigo",
@@ -256,7 +256,7 @@
    "autor": "Eugenio Krapf",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:Vigo,_LA_CASA_DE_CARIDAD,_Eugenio_Krapf.jpg",
-   "licencia": "VER",
+   "licencia": "PDM",
    "textos": {
     "es": {
      "titulo": "La Casa de Caridad",
@@ -296,7 +296,7 @@
    "autor": "Hauser y Menet",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:Fuente_de_la_Ribera_del_Berb%C3%A9s,_Hauser_y_Menet,_1925.jpg",
-   "licencia": "VER",
+   "licencia": "PD",
    "textos": {
     "es": {
      "titulo": "Fuente de la Ribera del Berbés",
@@ -376,7 +376,7 @@
    "autor": "",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:Mercedes_de_la_Escalera_entregando_diplomas_de_la_Escuela_Obrera_de_Vigo.jpg",
-   "licencia": "VER",
+   "licencia": "PDM",
    "textos": {
     "es": {
      "titulo": "Entrega de diplomas de la Escuela Obrera",
@@ -416,7 +416,7 @@
    "autor": "The Illustrated London News",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:An_Incident_during_the_Search_for_HMS_Atalanta_ILN-1880-0508-0014_(cropped).jpg",
-   "licencia": "VER",
+   "licencia": "PD",
    "textos": {
     "es": {
      "titulo": "Búsqueda del HMS Atalanta (grabado)",
@@ -453,10 +453,10 @@
    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Batalla_de_Vigo_oct_1832_coloreada.jpg/1280px-Batalla_de_Vigo_oct_1832_coloreada.jpg",
    "miniatura": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Batalla_de_Vigo_oct_1832_coloreada.jpg/500px-Batalla_de_Vigo_oct_1832_coloreada.jpg",
    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Batalla_de_Vigo_oct_1832_coloreada.jpg",
-   "autor": "",
+   "autor": "William John Huggins · Edward Duncan · Royal Museums Greenwich",
    "fuente": "Wikimedia Commons",
    "url_fuente": "https://commons.wikimedia.org/wiki/File:Batalla_de_Vigo_oct_1832_coloreada.jpg",
-   "licencia": "VER",
+   "licencia": "CC BY 4.0",
    "textos": {
     "es": {
      "titulo": "Batalla de Vigo, 1832 (ilustración coloreada)",
@@ -16301,6 +16301,88 @@
     "fr": {
      "titulo": "Prise et incendie des navires à Rande, 1702 (gravure)",
      "descripcion": "Scène détaillée de la capture et de l'incendie des navires français et espagnols, avec une carte de la côte dans un cartouche. Rijksmuseum, Amsterdam."
+    }
+   }
+  },
+  {
+   "id": "ia-hartley-gil-berbes",
+   "titulo": "El Berbés desde el muelle, hacia 1911",
+   "lugar": "O Berbés",
+   "anio": 1911,
+   "aproximada": true,
+   "descripcion": "Pescadores y vendedoras en la rampa del muelle, con las casas del Berbés al fondo. Foto de José Gil publicada en «Spain Revisited» (1911), de C. Gasquoine Hartley.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/spainrevisitedsu00hartrich%2Fspainrevisitedsu00hartrich_jp2.zip%2Fspainrevisitedsu00hartrich_jp2%2Fspainrevisitedsu00hartrich_0377.jp2/256,546,1300,2040/,1280/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/spainrevisitedsu00hartrich%2Fspainrevisitedsu00hartrich_jp2.zip%2Fspainrevisitedsu00hartrich_jp2%2Fspainrevisitedsu00hartrich_0377.jp2/256,546,1300,2040/,500/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/spainrevisitedsu00hartrich%2Fspainrevisitedsu00hartrich_jp2.zip%2Fspainrevisitedsu00hartrich_jp2%2Fspainrevisitedsu00hartrich_0377.jp2/256,546,1300,2040/max/90/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Internet Archive",
+   "url_fuente": "https://archive.org/details/spainrevisitedsu00hartrich/page/n370/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El Berbés desde el muelle, hacia 1911",
+     "descripcion": "Pescadores y vendedoras en la rampa del muelle, con las casas del Berbés al fondo. Foto de José Gil publicada en «Spain Revisited» (1911), de C. Gasquoine Hartley."
+    },
+    "gl": {
+     "titulo": "O Berbés dende o peirao, cara a 1911",
+     "descripcion": "Pescadores e vendedoras na rampla do peirao, coas casas do Berbés ao fondo. Foto de José Gil publicada en «Spain Revisited» (1911), de C. Gasquoine Hartley."
+    },
+    "en": {
+     "titulo": "O Berbés from the quay, c. 1911",
+     "descripcion": "Fishermen and women sellers on the quay ramp, with the houses of O Berbés behind. Photo by José Gil published in “Spain Revisited” (1911) by C. Gasquoine Hartley."
+    },
+    "pt": {
+     "titulo": "O Berbés visto do cais, por volta de 1911",
+     "descripcion": "Pescadores e vendedoras na rampa do cais, com as casas do Berbés ao fundo. Foto de José Gil publicada em «Spain Revisited» (1911), de C. Gasquoine Hartley."
+    },
+    "fr": {
+     "titulo": "O Berbés vu du quai, vers 1911",
+     "descripcion": "Pêcheurs et vendeuses sur la rampe du quai, avec les maisons du Berbés au fond. Photo de José Gil publiée dans « Spain Revisited » (1911), de C. Gasquoine Hartley."
+    }
+   }
+  },
+  {
+   "id": "ia-wigram-san-simon",
+   "titulo": "La ensenada de San Simón, hacia 1906 (pintura)",
+   "lugar": "Illa de San Simón",
+   "anio": 1906,
+   "aproximada": true,
+   "descripcion": "El fondo de la ría, con las islas de San Simón y San Antón y la salida al mar. Acuarela de Edgar T. A. Wigram para su libro «Northern Spain» (1906).",
+   "lat": 42.3075,
+   "lng": -8.6275,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/northernspain00wigruoft%2Fnorthernspain00wigruoft_jp2.zip%2Fnorthernspain00wigruoft_jp2%2Fnorthernspain00wigruoft_0215.jp2/450,408,1225,2272/,1280/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/northernspain00wigruoft%2Fnorthernspain00wigruoft_jp2.zip%2Fnorthernspain00wigruoft_jp2%2Fnorthernspain00wigruoft_0215.jp2/450,408,1225,2272/,500/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/northernspain00wigruoft%2Fnorthernspain00wigruoft_jp2.zip%2Fnorthernspain00wigruoft_jp2%2Fnorthernspain00wigruoft_0215.jp2/450,408,1225,2272/max/90/default.jpg",
+   "autor": "Edgar T. A. Wigram",
+   "fuente": "Internet Archive",
+   "url_fuente": "https://archive.org/details/northernspain00wigruoft/page/n214/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La ensenada de San Simón, hacia 1906 (pintura)",
+     "descripcion": "El fondo de la ría, con las islas de San Simón y San Antón y la salida al mar. Acuarela de Edgar T. A. Wigram para su libro «Northern Spain» (1906)."
+    },
+    "gl": {
+     "titulo": "A enseada de San Simón, cara a 1906 (pintura)",
+     "descripcion": "O fondo da ría, coas illas de San Simón e Santo Antón e a saída ao mar. Acuarela de Edgar T. A. Wigram para o seu libro «Northern Spain» (1906)."
+    },
+    "en": {
+     "titulo": "San Simón inlet, c. 1906 (painting)",
+     "descripcion": "The inner end of the ria, with the islands of San Simón and San Antón and the way out to sea. Watercolour by Edgar T. A. Wigram for his book “Northern Spain” (1906)."
+    },
+    "pt": {
+     "titulo": "A enseada de San Simón, por volta de 1906 (pintura)",
+     "descripcion": "O fundo da ria, com as ilhas de San Simón e San Antón e a saída para o mar. Aguarela de Edgar T. A. Wigram para o seu livro «Northern Spain» (1906)."
+    },
+    "fr": {
+     "titulo": "L'anse de San Simón, vers 1906 (peinture)",
+     "descripcion": "Le fond de la ria, avec les îles de San Simón et San Antón et la sortie vers la mer. Aquarelle d'Edgar T. A. Wigram pour son livre « Northern Spain » (1906)."
     }
    }
   }
