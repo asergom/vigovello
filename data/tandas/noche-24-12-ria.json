@@ -6518,6 +6518,1318 @@
      "descripcion": "Photo de J. Harris Stone publiée dans The English Illustrated Magazine en novembre 1910."
     }
    }
+  },
+  {
+   "id": "ia-byn-araujo-mercado",
+   "titulo": "Un mercado de Vigo (dibujo)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1894,
+   "aproximada": false,
+   "descripcion": "Obra de Joaquín Araujo reproducida en la revista Blanco y Negro en 1894.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro1401unse%2Fblancoynegro1401unse_jp2.zip%2Fblancoynegro1401unse_jp2%2Fblancoynegro1401unse_1094.jp2/182,1748,1156,1373/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro1401unse%2Fblancoynegro1401unse_jp2.zip%2Fblancoynegro1401unse_jp2%2Fblancoynegro1401unse_1094.jp2/182,1748,1156,1373/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro1401unse%2Fblancoynegro1401unse_jp2.zip%2Fblancoynegro1401unse_jp2%2Fblancoynegro1401unse_1094.jp2/182,1748,1156,1373/max/0/default.jpg",
+   "autor": "Joaquín Araujo",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro1401unse/page/n1021/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Un mercado de Vigo (dibujo)",
+     "descripcion": "Obra de Joaquín Araujo reproducida en la revista Blanco y Negro en 1894."
+    },
+    "gl": {
+     "titulo": "Un mercado de Vigo (debuxo)",
+     "descripcion": "Obra de Joaquín Araujo reproducida na revista Blanco y Negro en 1894."
+    },
+    "en": {
+     "titulo": "A market in Vigo (drawing)",
+     "descripcion": "Work by Joaquín Araujo, reproduced in the magazine Blanco y Negro in 1894."
+    },
+    "pt": {
+     "titulo": "Um mercado de Vigo (desenho)",
+     "descripcion": "Obra de Joaquín Araujo reproduzida na revista Blanco y Negro em 1894."
+    },
+    "fr": {
+     "titulo": "Un marché de Vigo (dessin)",
+     "descripcion": "Œuvre de Joaquín Araujo reproduite dans la revue Blanco y Negro en 1894."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-apuntes",
+   "titulo": "Apuntes de Vigo (dibujos)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1893,
+   "aproximada": false,
+   "descripcion": "Dibujos de Serafín Avendaño publicados en la revista Blanco y Negro en 1893.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro8713unse%2Fblancoynegro8713unse_jp2.zip%2Fblancoynegro8713unse_jp2%2Fblancoynegro8713unse_0601.jp2/127,520,2124,2834/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro8713unse%2Fblancoynegro8713unse_jp2.zip%2Fblancoynegro8713unse_jp2%2Fblancoynegro8713unse_0601.jp2/127,520,2124,2834/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro8713unse%2Fblancoynegro8713unse_jp2.zip%2Fblancoynegro8713unse_jp2%2Fblancoynegro8713unse_0601.jp2/127,520,2124,2834/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro8713unse/page/n582/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Apuntes de Vigo (dibujos)",
+     "descripcion": "Dibujos de Serafín Avendaño publicados en la revista Blanco y Negro en 1893."
+    },
+    "gl": {
+     "titulo": "Apuntamentos de Vigo (debuxos)",
+     "descripcion": "Debuxos de Serafín Avendaño publicados na revista Blanco y Negro en 1893."
+    },
+    "en": {
+     "titulo": "Sketches of Vigo (drawings)",
+     "descripcion": "Drawings by Serafín Avendaño, published in the magazine Blanco y Negro in 1893."
+    },
+    "pt": {
+     "titulo": "Apontamentos de Vigo (desenhos)",
+     "descripcion": "Desenhos de Serafín Avendaño publicados na revista Blanco y Negro em 1893."
+    },
+    "fr": {
+     "titulo": "Croquis de Vigo (dessins)",
+     "descripcion": "Dessins de Serafín Avendaño publiés dans la revue Blanco y Negro en 1893."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-bouzas",
+   "titulo": "La playa de Bouzas (pintura)",
+   "lugar": "Bouzas",
+   "anio": 1899,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en julio de 1899.",
+   "lat": 42.2345,
+   "lng": -8.752,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro4004unse%2Fblancoynegro4004unse_jp2.zip%2Fblancoynegro4004unse_jp2%2Fblancoynegro4004unse_0883.jp2/23,159,2112,3066/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro4004unse%2Fblancoynegro4004unse_jp2.zip%2Fblancoynegro4004unse_jp2%2Fblancoynegro4004unse_0883.jp2/23,159,2112,3066/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro4004unse%2Fblancoynegro4004unse_jp2.zip%2Fblancoynegro4004unse_jp2%2Fblancoynegro4004unse_0883.jp2/23,159,2112,3066/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro4004unse/page/n729/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La playa de Bouzas (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en julio de 1899."
+    },
+    "gl": {
+     "titulo": "A praia de Bouzas (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en xullo de 1899."
+    },
+    "en": {
+     "titulo": "Bouzas beach (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in July 1899."
+    },
+    "pt": {
+     "titulo": "A praia de Bouzas (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em julho de 1899."
+    },
+    "fr": {
+     "titulo": "La plage de Bouzas (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en juillet 1899."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-ribera-i",
+   "titulo": "La Ribera: una casa con soportales (pintura)",
+   "lugar": "O Berbés",
+   "anio": 1900,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1900. Es la mitad izquierda de una lámina doble.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0620.jp2/154,151,2352,2984/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0620.jp2/154,151,2352,2984/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0620.jp2/154,151,2352,2984/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro4525unse/page/n575/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La Ribera: una casa con soportales (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1900. Es la mitad izquierda de una lámina doble."
+    },
+    "gl": {
+     "titulo": "A Ribeira: unha casa con soportais (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en 1900. É a metade esquerda dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "The Ribera: a house with arcades (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in 1900. This is the left half of a double-page print."
+    },
+    "pt": {
+     "titulo": "A Ribeira: uma casa com arcadas (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em 1900. É a metade esquerda de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "La Ribera : une maison à arcades (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en 1900. C’est la moitié gauche d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-ribera-d",
+   "titulo": "La Ribera: el camino junto al mar (pintura)",
+   "lugar": "O Berbés",
+   "anio": 1900,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1900. Es la mitad derecha de una lámina doble.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0623.jp2/22,212,2275,2884/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0623.jp2/22,212,2275,2884/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro4525unse%2Fblancoynegro4525unse_jp2.zip%2Fblancoynegro4525unse_jp2%2Fblancoynegro4525unse_0623.jp2/22,212,2275,2884/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro4525unse/page/n576/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La Ribera: el camino junto al mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1900. Es la mitad derecha de una lámina doble."
+    },
+    "gl": {
+     "titulo": "A Ribeira: o camiño a carón do mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en 1900. É a metade dereita dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "The Ribera: the path by the sea (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in 1900. This is the right half of a double-page print."
+    },
+    "pt": {
+     "titulo": "A Ribeira: o caminho junto ao mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em 1900. É a metade direita de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "La Ribera : le chemin au bord de la mer (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en 1900. C’est la moitié droite d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-arenal",
+   "titulo": "El Arenal, con las casas junto al mar (pintura)",
+   "lugar": "O Areal",
+   "anio": 1902,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en octubre de 1902.",
+   "lat": 42.2408,
+   "lng": -8.716,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro5576unse%2Fblancoynegro5576unse_jp2.zip%2Fblancoynegro5576unse_jp2%2Fblancoynegro5576unse_1118.jp2/233,336,2096,2937/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro5576unse%2Fblancoynegro5576unse_jp2.zip%2Fblancoynegro5576unse_jp2%2Fblancoynegro5576unse_1118.jp2/233,336,2096,2937/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro5576unse%2Fblancoynegro5576unse_jp2.zip%2Fblancoynegro5576unse_jp2%2Fblancoynegro5576unse_1118.jp2/233,336,2096,2937/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro5576unse/page/n1007/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El Arenal, con las casas junto al mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en octubre de 1902."
+    },
+    "gl": {
+     "titulo": "O Areal, coas casas a carón do mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en outubro de 1902."
+    },
+    "en": {
+     "titulo": "O Areal, with its houses by the sea (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in October 1902."
+    },
+    "pt": {
+     "titulo": "O Areal, com as casas junto ao mar (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em outubro de 1902."
+    },
+    "fr": {
+     "titulo": "O Areal et ses maisons au bord de la mer (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en octobre 1902."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-astillero",
+   "titulo": "Astillero al aire libre en el Arenal (pintura)",
+   "lugar": "O Areal",
+   "anio": 1903,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1903.",
+   "lat": 42.2408,
+   "lng": -8.716,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0349.jp2/168,242,2002,3086/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0349.jp2/168,242,2002,3086/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0349.jp2/168,242,2002,3086/max/90/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6096unse/page/n338/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Astillero al aire libre en el Arenal (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en 1903."
+    },
+    "gl": {
+     "titulo": "Estaleiro ao aire libre no Areal (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en 1903."
+    },
+    "en": {
+     "titulo": "Open-air shipyard at O Areal (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in 1903."
+    },
+    "pt": {
+     "titulo": "Estaleiro ao ar livre no Areal (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em 1903."
+    },
+    "fr": {
+     "titulo": "Chantier naval en plein air à O Areal (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en 1903."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-zagala-principe",
+   "titulo": "Fiesta en la calle del Príncipe con los bomberos de Oporto",
+   "lugar": "Rúa do Príncipe",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de Francisco Zagala publicada en la revista Blanco y Negro en junio de 1904.",
+   "lat": 42.2369,
+   "lng": -8.7208,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0531.jp2/144,1748,2012,1460/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0531.jp2/144,1748,2012,1460/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0531.jp2/144,1748,2012,1460/max/0/default.jpg",
+   "autor": "Francisco Zagala",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n500/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Fiesta en la calle del Príncipe con los bomberos de Oporto",
+     "descripcion": "Foto de Francisco Zagala publicada en la revista Blanco y Negro en junio de 1904."
+    },
+    "gl": {
+     "titulo": "Festa na rúa do Príncipe cos bombeiros do Porto",
+     "descripcion": "Foto de Francisco Zagala publicada na revista Blanco y Negro en xuño de 1904."
+    },
+    "en": {
+     "titulo": "Celebration in Príncipe street with the Porto firemen",
+     "descripcion": "Photo by Francisco Zagala, published in the magazine Blanco y Negro in June 1904."
+    },
+    "pt": {
+     "titulo": "Festa na rua do Príncipe com os bombeiros do Porto",
+     "descripcion": "Foto de Francisco Zagala publicada na revista Blanco y Negro em junho de 1904."
+    },
+    "fr": {
+     "titulo": "Fête dans la rue du Príncipe avec les pompiers de Porto",
+     "descripcion": "Photo de Francisco Zagala publiée dans la revue Blanco y Negro en juin 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-hm-vista",
+   "titulo": "Barcas ante el Berbés",
+   "lugar": "O Berbés",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1101,2311,1202,1006/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1101,2311,1202,1006/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1101,2311,1202,1006/max/0/default.jpg",
+   "autor": "Hauser y Menet",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n647/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Barcas ante el Berbés",
+     "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904."
+    },
+    "gl": {
+     "titulo": "Barcas diante do Berbés",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro en agosto de 1904."
+    },
+    "en": {
+     "titulo": "Boats off O Berbés",
+     "descripcion": "Photo by Hauser y Menet, published in the magazine Blanco y Negro in August 1904."
+    },
+    "pt": {
+     "titulo": "Barcas em frente ao Berbés",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro em agosto de 1904."
+    },
+    "fr": {
+     "titulo": "Barques devant O Berbés",
+     "descripcion": "Photo de Hauser y Menet publiée dans la revue Blanco y Negro en août 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-hm-carreta",
+   "titulo": "Una carreta, camino de Vigo",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/226,701,1832,957/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/226,701,1832,957/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/226,701,1832,957/max/0/default.jpg",
+   "autor": "Hauser y Menet",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n647/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Una carreta, camino de Vigo",
+     "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904."
+    },
+    "gl": {
+     "titulo": "Un carro, camiño de Vigo",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro en agosto de 1904."
+    },
+    "en": {
+     "titulo": "An ox cart on the way to Vigo",
+     "descripcion": "Photo by Hauser y Menet, published in the magazine Blanco y Negro in August 1904."
+    },
+    "pt": {
+     "titulo": "Um carro de bois a caminho de Vigo",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro em agosto de 1904."
+    },
+    "fr": {
+     "titulo": "Un char à bœufs en route vers Vigo",
+     "descripcion": "Photo de Hauser y Menet publiée dans la revue Blanco y Negro en août 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-hm-iris",
+   "titulo": "El vapor Iris, que unía Vigo y Baiona",
+   "lugar": "Ría de Vigo",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1357,299,880,522/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1357,299,880,522/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0680.jp2/1357,299,880,522/max/0/default.jpg",
+   "autor": "Hauser y Menet",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n647/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El vapor Iris, que unía Vigo y Baiona",
+     "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904."
+    },
+    "gl": {
+     "titulo": "O vapor Iris, que unía Vigo e Baiona",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro en agosto de 1904."
+    },
+    "en": {
+     "titulo": "The steamer Iris, which linked Vigo and Baiona",
+     "descripcion": "Photo by Hauser y Menet, published in the magazine Blanco y Negro in August 1904."
+    },
+    "pt": {
+     "titulo": "O vapor Iris, que ligava Vigo e Baiona",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro em agosto de 1904."
+    },
+    "fr": {
+     "titulo": "Le vapeur Iris, qui reliait Vigo et Baiona",
+     "descripcion": "Photo de Hauser y Menet publiée dans la revue Blanco y Negro en août 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-hm-espineiro",
+   "titulo": "La playa de O Espiñeiro (coloreada)",
+   "lugar": "Teis",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904.",
+   "lat": 42.2505,
+   "lng": -8.6985,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0681.jp2/430,462,1468,2561/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0681.jp2/430,462,1468,2561/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0681.jp2/430,462,1468,2561/max/90/default.jpg",
+   "autor": "Hauser y Menet",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n648/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La playa de O Espiñeiro (coloreada)",
+     "descripcion": "Foto de Hauser y Menet publicada en la revista Blanco y Negro en agosto de 1904."
+    },
+    "gl": {
+     "titulo": "A praia do Espiñeiro (coloreada)",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro en agosto de 1904."
+    },
+    "en": {
+     "titulo": "O Espiñeiro beach (coloured)",
+     "descripcion": "Photo by Hauser y Menet, published in the magazine Blanco y Negro in August 1904."
+    },
+    "pt": {
+     "titulo": "A praia do Espiñeiro (colorida)",
+     "descripcion": "Foto de Hauser y Menet publicada na revista Blanco y Negro em agosto de 1904."
+    },
+    "fr": {
+     "titulo": "La plage d’O Espiñeiro (colorisée)",
+     "descripcion": "Photo de Hauser y Menet publiée dans la revue Blanco y Negro en août 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-rusa-almirante",
+   "titulo": "El almirante ruso Rozhéstvenski embarca en su falúa",
+   "lugar": "Puerto de Vigo",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón.",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/150,364,2000,1066/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/150,364,2000,1066/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/150,364,2000,1066/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n858/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El almirante ruso Rozhéstvenski embarca en su falúa",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón."
+    },
+    "gl": {
+     "titulo": "O almirante ruso Rozhéstvenski embarca na súa falúa",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en novembro de 1904. A escuadra rusa do Báltico parou en Vigo de camiño á guerra co Xapón."
+    },
+    "en": {
+     "titulo": "The Russian admiral Rozhestvensky boards his launch",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in November 1904. The Russian Baltic fleet called at Vigo on its way to the war with Japan."
+    },
+    "pt": {
+     "titulo": "O almirante russo Rozhestvensky embarca na sua falua",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em novembro de 1904. A esquadra russa do Báltico parou em Vigo a caminho da guerra com o Japão."
+    },
+    "fr": {
+     "titulo": "L’amiral russe Rojestvenski embarque dans sa vedette",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en novembre 1904. La flotte russe de la Baltique fit escale à Vigo en route vers la guerre contre le Japon."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-rusa-orel",
+   "titulo": "El acorazado ruso Orel cargando carbón",
+   "lugar": "Ría de Vigo",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/166,1767,1191,1468/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/166,1767,1191,1468/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0891.jp2/166,1767,1191,1468/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n858/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El acorazado ruso Orel cargando carbón",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón."
+    },
+    "gl": {
+     "titulo": "O acoirazado ruso Orel cargando carbón",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en novembro de 1904. A escuadra rusa do Báltico parou en Vigo de camiño á guerra co Xapón."
+    },
+    "en": {
+     "titulo": "The Russian battleship Orel taking on coal",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in November 1904. The Russian Baltic fleet called at Vigo on its way to the war with Japan."
+    },
+    "pt": {
+     "titulo": "O couraçado russo Orel a carregar carvão",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em novembro de 1904. A esquadra russa do Báltico parou em Vigo a caminho da guerra com o Japão."
+    },
+    "fr": {
+     "titulo": "Le cuirassé russe Orel chargeant du charbon",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en novembre 1904. La flotte russe de la Baltique fit escale à Vigo en route vers la guerre contre le Japon."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-rusa-suvaroff",
+   "titulo": "El acorazado ruso Suvórov en la ría",
+   "lugar": "Ría de Vigo",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,223,2061,957/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,223,2061,957/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,223,2061,957/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n859/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El acorazado ruso Suvórov en la ría",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón."
+    },
+    "gl": {
+     "titulo": "O acoirazado ruso Suvórov na ría",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en novembro de 1904. A escuadra rusa do Báltico parou en Vigo de camiño á guerra co Xapón."
+    },
+    "en": {
+     "titulo": "The Russian battleship Suvorov in the ría",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in November 1904. The Russian Baltic fleet called at Vigo on its way to the war with Japan."
+    },
+    "pt": {
+     "titulo": "O couraçado russo Suvorov na ria",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em novembro de 1904. A esquadra russa do Báltico parou em Vigo a caminho da guerra com o Japão."
+    },
+    "fr": {
+     "titulo": "Le cuirassé russe Souvorov dans la ria",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en novembre 1904. La flotte russe de la Baltique fit escale à Vigo en route vers la guerre contre le Japon."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-rusa-borodino",
+   "titulo": "El acorazado ruso Borodinó, rodeado de barcas",
+   "lugar": "Ría de Vigo",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,1680,2061,1637/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,1680,2061,1637/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_0892.jp2/223,1680,2061,1637/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n859/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El acorazado ruso Borodinó, rodeado de barcas",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en noviembre de 1904. La escuadra rusa del Báltico paró en Vigo de camino a la guerra con Japón."
+    },
+    "gl": {
+     "titulo": "O acoirazado ruso Borodinó, rodeado de barcas",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en novembro de 1904. A escuadra rusa do Báltico parou en Vigo de camiño á guerra co Xapón."
+    },
+    "en": {
+     "titulo": "The Russian battleship Borodino surrounded by boats",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in November 1904. The Russian Baltic fleet called at Vigo on its way to the war with Japan."
+    },
+    "pt": {
+     "titulo": "O couraçado russo Borodino, rodeado de barcas",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em novembro de 1904. A esquadra russa do Báltico parou em Vigo a caminho da guerra com o Japão."
+    },
+    "fr": {
+     "titulo": "Le cuirassé russe Borodino entouré de barques",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en novembre 1904. La flotte russe de la Baltique fit escale à Vigo en route vers la guerre contre le Japon."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-teis",
+   "titulo": "Camino de Teis (pintura)",
+   "lugar": "Teis",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en diciembre de 1904.",
+   "lat": 42.251,
+   "lng": -8.695,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_1037.jp2/232,326,1917,2914/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_1037.jp2/232,326,1917,2914/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6617unse%2Fblancoynegro6617unse_jp2.zip%2Fblancoynegro6617unse_jp2%2Fblancoynegro6617unse_1037.jp2/232,326,1917,2914/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6617unse/page/n1000/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Camino de Teis (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en diciembre de 1904."
+    },
+    "gl": {
+     "titulo": "Camiño de Teis (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en decembro de 1904."
+    },
+    "en": {
+     "titulo": "On the way to Teis (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in December 1904."
+    },
+    "pt": {
+     "titulo": "Caminho de Teis (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em dezembro de 1904."
+    },
+    "fr": {
+     "titulo": "Sur le chemin de Teis (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en décembre 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-ria",
+   "titulo": "La ría de Vigo (pintura)",
+   "lugar": "Ría de Vigo",
+   "anio": 1905,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en junio de 1905.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7147unse%2Fblancoynegro7147unse_jp2.zip%2Fblancoynegro7147unse_jp2%2Fblancoynegro7147unse_0511.jp2/246,834,2010,1176/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7147unse%2Fblancoynegro7147unse_jp2.zip%2Fblancoynegro7147unse_jp2%2Fblancoynegro7147unse_0511.jp2/246,834,2010,1176/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7147unse%2Fblancoynegro7147unse_jp2.zip%2Fblancoynegro7147unse_jp2%2Fblancoynegro7147unse_0511.jp2/246,834,2010,1176/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7147unse/page/n468/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La ría de Vigo (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en junio de 1905."
+    },
+    "gl": {
+     "titulo": "A ría de Vigo (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en xuño de 1905."
+    },
+    "en": {
+     "titulo": "The Ría de Vigo (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in June 1905."
+    },
+    "pt": {
+     "titulo": "A ria de Vigo (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em junho de 1905."
+    },
+    "fr": {
+     "titulo": "La ria de Vigo (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en juin 1905."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-materiales",
+   "titulo": "Barca con materiales en la bahía (pintura)",
+   "lugar": "Ría de Vigo",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en marzo de 1906. Es la mitad derecha de una lámina doble.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0325.jp2/0,278,2135,2997/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0325.jp2/0,278,2135,2997/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0325.jp2/0,278,2135,2997/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n294/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Barca con materiales en la bahía (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en marzo de 1906. Es la mitad derecha de una lámina doble."
+    },
+    "gl": {
+     "titulo": "Barca con materiais na baía (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en marzo de 1906. É a metade dereita dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "Boat carrying materials in the bay (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in March 1906. This is the right half of a double-page print."
+    },
+    "pt": {
+     "titulo": "Barca com materiais na baía (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em março de 1906. É a metade direita de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "Barque chargée de matériaux dans la baie (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en mars 1906. C’est la moitié droite d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-cap-roca",
+   "titulo": "El naufragio del vapor Cap Roca",
+   "lugar": "Ría de Vigo",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en marzo de 1906. Las líneas blancas las dibujó la revista: marcan el rumbo del barco.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0329.jp2/45,303,2028,1210/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0329.jp2/45,303,2028,1210/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0329.jp2/45,303,2028,1210/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n298/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El naufragio del vapor Cap Roca",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en marzo de 1906. Las líneas blancas las dibujó la revista: marcan el rumbo del barco."
+    },
+    "gl": {
+     "titulo": "O naufraxio do vapor Cap Roca",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en marzo de 1906. As liñas brancas debuxounas a revista: marcan o rumbo do barco."
+    },
+    "en": {
+     "titulo": "The wreck of the steamer Cap Roca",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in March 1906. The white lines were drawn by the magazine to show the ship’s course."
+    },
+    "pt": {
+     "titulo": "O naufrágio do vapor Cap Roca",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em março de 1906. As linhas brancas foram desenhadas pela revista: marcam o rumo do navio."
+    },
+    "fr": {
+     "titulo": "Le naufrage du vapeur Cap Roca",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en mars 1906. Les lignes blanches, tracées par la revue, indiquent la route du navire."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-infanta-continental",
+   "titulo": "Llegada de la infanta Isabel al hotel Continental",
+   "lugar": "A Laxe",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Foto de Faro de Vigo publicada en la revista Blanco y Negro en julio de 1906.",
+   "lat": 42.2398,
+   "lng": -8.7232,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,392,1435,746/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,392,1435,746/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,392,1435,746/max/0/default.jpg",
+   "autor": "Faro de Vigo",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n718/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Llegada de la infanta Isabel al hotel Continental",
+     "descripcion": "Foto de Faro de Vigo publicada en la revista Blanco y Negro en julio de 1906."
+    },
+    "gl": {
+     "titulo": "Chegada da infanta Isabel ao hotel Continental",
+     "descripcion": "Foto de Faro de Vigo publicada na revista Blanco y Negro en xullo de 1906."
+    },
+    "en": {
+     "titulo": "Infanta Isabel arrives at the Continental hotel",
+     "descripcion": "Photo by Faro de Vigo, published in the magazine Blanco y Negro in July 1906."
+    },
+    "pt": {
+     "titulo": "Chegada da infanta Isabel ao hotel Continental",
+     "descripcion": "Foto de Faro de Vigo publicada na revista Blanco y Negro em julho de 1906."
+    },
+    "fr": {
+     "titulo": "Arrivée de l’infante Isabelle à l’hôtel Continental",
+     "descripcion": "Photo de Faro de Vigo publiée dans la revue Blanco y Negro en juillet 1906."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-infanta-calles",
+   "titulo": "La infanta Isabel en carruaje por Vigo",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/591,1188,1452,728/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/591,1188,1452,728/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/591,1188,1452,728/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n718/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La infanta Isabel en carruaje por Vigo",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906."
+    },
+    "gl": {
+     "titulo": "A infanta Isabel en carruaxe por Vigo",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en xullo de 1906."
+    },
+    "en": {
+     "titulo": "Infanta Isabel in a carriage in Vigo",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in July 1906."
+    },
+    "pt": {
+     "titulo": "A infanta Isabel de carruagem em Vigo",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em julho de 1906."
+    },
+    "fr": {
+     "titulo": "L’infante Isabelle en voiture dans Vigo",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en juillet 1906."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-av-redondela",
+   "titulo": "Camino de Redondela (pintura)",
+   "lugar": "Redondela",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en marzo de 1906. Es la mitad izquierda de una lámina doble.",
+   "lat": 42.2848,
+   "lng": -8.6091,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0250.jp2/157,279,2299,2996/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0250.jp2/157,279,2299,2996/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0250.jp2/157,279,2299,2996/max/0/default.jpg",
+   "autor": "Serafín Avendaño",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n227/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Camino de Redondela (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida en la revista Blanco y Negro en marzo de 1906. Es la mitad izquierda de una lámina doble."
+    },
+    "gl": {
+     "titulo": "Camiño de Redondela (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproducida na revista Blanco y Negro en marzo de 1906. É a metade esquerda dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "On the way to Redondela (painting)",
+     "descripcion": "Painting by Serafín Avendaño, reproduced in the magazine Blanco y Negro in March 1906. This is the left half of a double-page print."
+    },
+    "pt": {
+     "titulo": "Caminho de Redondela (pintura)",
+     "descripcion": "Pintura de Serafín Avendaño reproduzida na revista Blanco y Negro em março de 1906. É a metade esquerda de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "Sur le chemin de Redondela (peinture)",
+     "descripcion": "Peinture de Serafín Avendaño reproduite dans la revue Blanco y Negro en mars 1906. C’est la moitié gauche d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-infanta-monterreal",
+   "titulo": "La infanta Isabel en el parque de Monterreal",
+   "lugar": "Castelo de Monterreal",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906.",
+   "lat": 42.125,
+   "lng": -8.8493,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,2040,1132,1137/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,2040,1132,1137/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/70,2040,1132,1137/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n718/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La infanta Isabel en el parque de Monterreal",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906."
+    },
+    "gl": {
+     "titulo": "A infanta Isabel no parque de Monterreal",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en xullo de 1906."
+    },
+    "en": {
+     "titulo": "Infanta Isabel in the park of Monterreal",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in July 1906."
+    },
+    "pt": {
+     "titulo": "A infanta Isabel no parque de Monterreal",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em julho de 1906."
+    },
+    "fr": {
+     "titulo": "L’infante Isabelle dans le parc de Monterreal",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en juillet 1906."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-monterreal-comedor",
+   "titulo": "El comedor del palacio de Monterreal",
+   "lugar": "Castelo de Monterreal",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906.",
+   "lat": 42.125,
+   "lng": -8.8493,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/1275,2370,796,791/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/1275,2370,796,791/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro7668unse%2Fblancoynegro7668unse_jp2.zip%2Fblancoynegro7668unse_jp2%2Fblancoynegro7668unse_0791.jp2/1275,2370,796,791/max/0/default.jpg",
+   "autor": "José Gil",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro7668unse/page/n718/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El comedor del palacio de Monterreal",
+     "descripcion": "Foto de José Gil publicada en la revista Blanco y Negro en julio de 1906."
+    },
+    "gl": {
+     "titulo": "O comedor do pazo de Monterreal",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro en xullo de 1906."
+    },
+    "en": {
+     "titulo": "The dining room of the Monterreal palace",
+     "descripcion": "Photo by José Gil, published in the magazine Blanco y Negro in July 1906."
+    },
+    "pt": {
+     "titulo": "A sala de jantar do palácio de Monterreal",
+     "descripcion": "Foto de José Gil publicada na revista Blanco y Negro em julho de 1906."
+    },
+    "fr": {
+     "titulo": "La salle à manger du palais de Monterreal",
+     "descripcion": "Photo de José Gil publiée dans la revue Blanco y Negro en juillet 1906."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-baiona-toldo",
+   "titulo": "Veraneantes bajo un toldo",
+   "lugar": "Baiona",
+   "anio": 1903,
+   "aproximada": false,
+   "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1580,355,750,561/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1580,355,750,561/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1580,355,750,561/max/0/default.jpg",
+   "autor": "",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6096unse/page/n637/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Veraneantes bajo un toldo",
+     "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903."
+    },
+    "gl": {
+     "titulo": "Veraneantes baixo un toldo",
+     "descripcion": "Foto publicada sen sinatura na revista Blanco y Negro en 1903."
+    },
+    "en": {
+     "titulo": "Summer visitors under an awning",
+     "descripcion": "Unsigned photo published in the magazine Blanco y Negro in 1903."
+    },
+    "pt": {
+     "titulo": "Veraneantes debaixo de um toldo",
+     "descripcion": "Foto publicada sem assinatura na revista Blanco y Negro em 1903."
+    },
+    "fr": {
+     "titulo": "Estivants sous un auvent",
+     "descripcion": "Photo non signée publiée dans la revue Blanco y Negro en 1903."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-baiona-casas",
+   "titulo": "Casas nuevas frente al mar",
+   "lugar": "Baiona",
+   "anio": 1903,
+   "aproximada": false,
+   "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1221,1167,765,552/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1221,1167,765,552/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/1221,1167,765,552/max/0/default.jpg",
+   "autor": "",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6096unse/page/n637/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Casas nuevas frente al mar",
+     "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903."
+    },
+    "gl": {
+     "titulo": "Casas novas fronte ao mar",
+     "descripcion": "Foto publicada sen sinatura na revista Blanco y Negro en 1903."
+    },
+    "en": {
+     "titulo": "New houses facing the sea",
+     "descripcion": "Unsigned photo published in the magazine Blanco y Negro in 1903."
+    },
+    "pt": {
+     "titulo": "Casas novas em frente ao mar",
+     "descripcion": "Foto publicada sem assinatura na revista Blanco y Negro em 1903."
+    },
+    "fr": {
+     "titulo": "Maisons neuves face à la mer",
+     "descripcion": "Photo non signée publiée dans la revue Blanco y Negro en 1903."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-baiona-paseo",
+   "titulo": "El paseo junto al muro del puerto",
+   "lugar": "Baiona",
+   "anio": 1903,
+   "aproximada": false,
+   "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/680,1781,765,537/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/680,1781,765,537/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/680,1781,765,537/max/0/default.jpg",
+   "autor": "",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6096unse/page/n637/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El paseo junto al muro del puerto",
+     "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903."
+    },
+    "gl": {
+     "titulo": "O paseo a carón do muro do porto",
+     "descripcion": "Foto publicada sen sinatura na revista Blanco y Negro en 1903."
+    },
+    "en": {
+     "titulo": "The promenade by the harbour wall",
+     "descripcion": "Unsigned photo published in the magazine Blanco y Negro in 1903."
+    },
+    "pt": {
+     "titulo": "O passeio junto ao muro do porto",
+     "descripcion": "Foto publicada sem assinatura na revista Blanco y Negro em 1903."
+    },
+    "fr": {
+     "titulo": "La promenade le long du mur du port",
+     "descripcion": "Photo non signée publiée dans la revue Blanco y Negro en 1903."
+    }
+   }
+  },
+  {
+   "id": "ia-byn-baiona-playa",
+   "titulo": "Veraneantes mirando al mar",
+   "lugar": "Baiona",
+   "anio": 1903,
+   "aproximada": false,
+   "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/317,2566,761,498/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/317,2566,761,498/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/blancoynegro6096unse%2Fblancoynegro6096unse_jp2.zip%2Fblancoynegro6096unse_jp2%2Fblancoynegro6096unse_0662.jp2/317,2566,761,498/max/0/default.jpg",
+   "autor": "",
+   "fuente": "Blanco y Negro · Internet Archive",
+   "url_fuente": "https://archive.org/details/blancoynegro6096unse/page/n637/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Veraneantes mirando al mar",
+     "descripcion": "Foto publicada sin firma en la revista Blanco y Negro en 1903."
+    },
+    "gl": {
+     "titulo": "Veraneantes mirando ao mar",
+     "descripcion": "Foto publicada sen sinatura na revista Blanco y Negro en 1903."
+    },
+    "en": {
+     "titulo": "Summer visitors looking out to sea",
+     "descripcion": "Unsigned photo published in the magazine Blanco y Negro in 1903."
+    },
+    "pt": {
+     "titulo": "Veraneantes a olhar para o mar",
+     "descripcion": "Foto publicada sem assinatura na revista Blanco y Negro em 1903."
+    },
+    "fr": {
+     "titulo": "Estivants regardant la mer",
+     "descripcion": "Photo non signée publiée dans la revue Blanco y Negro en 1903."
+    }
+   }
+  },
+  {
+   "id": "commons-almanaque-1898",
+   "titulo": "El Berbés desde el agua",
+   "lugar": "O Berbés",
+   "anio": 1898,
+   "aproximada": false,
+   "descripcion": "Foto sin firma publicada en el Almanaque Gallego para 1898.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/90/Almanaque_Gallego%2C_1898%2C_p._47%2C_Vista_de_Vigo%2C_lado_del_poniente.jpg",
+   "miniatura": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Almanaque_Gallego%2C_1898%2C_p._47%2C_Vista_de_Vigo%2C_lado_del_poniente.jpg/500px-Almanaque_Gallego%2C_1898%2C_p._47%2C_Vista_de_Vigo%2C_lado_del_poniente.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Almanaque_Gallego%2C_1898%2C_p._47%2C_Vista_de_Vigo%2C_lado_del_poniente.jpg",
+   "autor": "",
+   "fuente": "Wikimedia Commons",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Almanaque_Gallego%2C_1898%2C_p._47%2C_Vista_de_Vigo%2C_lado_del_poniente.jpg",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El Berbés desde el agua",
+     "descripcion": "Foto sin firma publicada en el Almanaque Gallego para 1898."
+    },
+    "gl": {
+     "titulo": "O Berbés dende a auga",
+     "descripcion": "Foto sen sinatura publicada no Almanaque Gallego para 1898."
+    },
+    "en": {
+     "titulo": "O Berbés from the water",
+     "descripcion": "Unsigned photo published in the Almanaque Gallego for 1898."
+    },
+    "pt": {
+     "titulo": "O Berbés visto da água",
+     "descripcion": "Foto sem assinatura publicada no Almanaque Gallego para 1898."
+    },
+    "fr": {
+     "titulo": "O Berbés depuis l’eau",
+     "descripcion": "Photo non signée publiée dans l’Almanaque Gallego pour 1898."
+    }
+   }
+  },
+  {
+   "id": "commons-afcec-detalle",
+   "titulo": "Casas de piedra junto a una cala",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": null,
+   "aproximada": false,
+   "descripcion": "Placa de vidrio del Centre Excursionista de Catalunya, sin firma, de principios del siglo XX.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Detall_de_la_ciutat_de_Vigo.jpeg",
+   "miniatura": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Detall_de_la_ciutat_de_Vigo.jpeg/500px-Detall_de_la_ciutat_de_Vigo.jpeg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Detall_de_la_ciutat_de_Vigo.jpeg",
+   "autor": "",
+   "fuente": "Centre Excursionista de Catalunya · Wikimedia Commons",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Detall_de_la_ciutat_de_Vigo.jpeg",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Casas de piedra junto a una cala",
+     "descripcion": "Placa de vidrio del Centre Excursionista de Catalunya, sin firma, de principios del siglo XX."
+    },
+    "gl": {
+     "titulo": "Casas de pedra a carón dunha cala",
+     "descripcion": "Placa de vidro do Centre Excursionista de Catalunya, sen sinatura, de principios do século XX."
+    },
+    "en": {
+     "titulo": "Stone houses by a cove",
+     "descripcion": "Unsigned glass plate from the Centre Excursionista de Catalunya, early 20th century."
+    },
+    "pt": {
+     "titulo": "Casas de pedra junto a uma enseada",
+     "descripcion": "Placa de vidro do Centre Excursionista de Catalunya, sem assinatura, do início do século XX."
+    },
+    "fr": {
+     "titulo": "Maisons de pierre au bord d’une crique",
+     "descripcion": "Plaque de verre non signée du Centre Excursionista de Catalunya, début du XXe siècle."
+    }
+   }
+  },
+  {
+   "id": "commons-afcec-vista",
+   "titulo": "La ciudad y A Guía desde el Castro",
+   "lugar": "Vista general desde el Castro",
+   "anio": null,
+   "aproximada": false,
+   "descripcion": "Placa de vidrio del Centre Excursionista de Catalunya, sin firma, de principios del siglo XX.",
+   "lat": 42.2336,
+   "lng": -8.7233,
+   "ubicacion": "aproximada",
+   "imagen": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vista_general_de_Vigo.jpeg",
+   "miniatura": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Vista_general_de_Vigo.jpeg/500px-Vista_general_de_Vigo.jpeg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vista_general_de_Vigo.jpeg",
+   "autor": "",
+   "fuente": "Centre Excursionista de Catalunya · Wikimedia Commons",
+   "url_fuente": "https://commons.wikimedia.org/wiki/File:Vista_general_de_Vigo.jpeg",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La ciudad y A Guía desde el Castro",
+     "descripcion": "Placa de vidrio del Centre Excursionista de Catalunya, sin firma, de principios del siglo XX."
+    },
+    "gl": {
+     "titulo": "A cidade e a Guía dende o Castro",
+     "descripcion": "Placa de vidro do Centre Excursionista de Catalunya, sen sinatura, de principios do século XX."
+    },
+    "en": {
+     "titulo": "The city and A Guía from O Castro",
+     "descripcion": "Unsigned glass plate from the Centre Excursionista de Catalunya, early 20th century."
+    },
+    "pt": {
+     "titulo": "A cidade e A Guía vistas do Castro",
+     "descripcion": "Placa de vidro do Centre Excursionista de Catalunya, sem assinatura, do início do século XX."
+    },
+    "fr": {
+     "titulo": "La ville et A Guía depuis O Castro",
+     "descripcion": "Plaque de verre non signée du Centre Excursionista de Catalunya, début du XXe siècle."
+    }
+   }
   }
  ]
 }
