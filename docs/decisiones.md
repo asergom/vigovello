@@ -39,6 +39,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Publicar la segunda tanda entera: 209 fotos. El mapa pasa a incluir los pueblos de la ría (Baiona, Nigrán, Redondela, Cangas, Moaña, Soutomaior y O Porriño). | Vigente |
 | 24/12/2026 | Publicar 14 imágenes de Vigo de revistas y libros antiguos (1872-1926, dominio público), con copia en `fotos/`. | Vigente |
 | 24/12/2026 | Se guarda en `fotos/` copia de otras 49 imágenes de Internet Archive (dominio público), porque su servicio falló esa noche. | Vigente |
+| 24/12/2026 | Las 5 fotos que quedaban en el centro se reparten con el mismo criterio que las 111. La Casa de Caridad y el convento de San Francisco pasan a su sitio real (San Francisco, 69). | Vigente |
 
 ## Descartado (no volver a proponer)
 

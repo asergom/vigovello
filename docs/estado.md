@@ -5,7 +5,7 @@
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
 - 863 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`) y 49 de otros archivos y museos. Incluye los pueblos de la ría.
 - Diseño nuevo publicado el 24/12/2026, con mapa de OpenFreeMap, logo «Postal turística», buscador, «Cerca de mí» y «Ver cómo está hoy». `editor.html` sigue con el diseño y el mapa anteriores.
-- Ubicación: 163 confirmadas, 533 aproximadas y 167 sin confirmar. En el círculo «Vigo (sin ubicar)» quedan 5.
+- Ubicación: 163 confirmadas, 533 aproximadas y 167 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
@@ -24,7 +24,7 @@ El Arquivo Dixital pide a veces una comprobación automática y no entrega la im
 3. 188 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
 4. Fotos que esperaban a que el usuario las subiera a Commons (`CANDIDATAS.md`, 1 y 2): no las va a subir a mano; buscar otra vía.
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
-6. Situar mejor Casa de Caridad y Escuela Obrera (h. 1900) y las que siguen sin confirmar, por tandas. Dudosas: «Tipos populares» (1906) y «Baile popular» (1905) pueden no ser de Vigo; el retrato de Francisco López Carballo (alcalde de Santiago) quizá sobre; «Pablo Iglesias y Heraclio Botana» lleva la fecha 1925 y sería de 1910 o 1915.
+6. Situar mejor Escuela Obrera (h. 1900) y las que siguen sin confirmar, por tandas. Dudosas: «Tipos populares» (1906) y «Baile popular» (1905) pueden no ser de Vigo; el retrato de Francisco López Carballo (alcalde de Santiago) quizá sobre; «Pablo Iglesias y Heraclio Botana» lleva la fecha 1925 y sería de 1910 o 1915.
 7. Agrupar postales duplicadas: 110 fotos comparten título con otra.
 8. Pedir permiso al Concello: Archivo Pacheco y postales municipales.
 9. Ramas antiguas `importacion-*` (7): no afectan a la web; borrarlas necesita el sí del usuario.
