@@ -287,6 +287,8 @@
     'Praia da Concheira': { es: 'Playa de A Concheira', gl: 'Praia da Concheira', en: 'A Concheira beach', pt: 'Praia da Concheira', fr: 'Plage d’A Concheira' },
     'Virxe da Rocha': { es: 'Virgen de la Roca', gl: 'Virxe da Rocha', en: 'Virgin of the Rock', pt: 'Virgem da Rocha', fr: 'Vierge de la Roche' },
     'Castelo de Soutomaior': { es: 'Castillo de Soutomaior', gl: 'Castelo de Soutomaior', en: 'Soutomaior Castle', pt: 'Castelo de Soutomaior', fr: 'Château de Soutomaior' },
+    'Camino de Circunvalación': { es: 'Camino de Circunvalación', gl: 'Camiño de Circunvalación', en: 'Circunvalación road', pt: 'Caminho de Circunvalación', fr: 'Chemin de Circunvalación' },
+    'Ensenada de San Simón': { es: 'Ensenada de San Simón', gl: 'Enseada de San Simón', en: 'San Simón cove', pt: 'Enseada de San Simón', fr: 'Anse de San Simón' },
     'Praia de San Sebastián': { es: 'Playa de San Sebastián', gl: 'Praia de San Sebastián', en: 'San Sebastián beach', pt: 'Praia de San Sebastián', fr: 'Plage de San Sebastián' },
     'Escola de Artes e Oficios': { es: 'Escuela de Artes y Oficios', gl: 'Escola de Artes e Oficios', en: 'School of Arts and Crafts', pt: 'Escola de Artes e Ofícios', fr: 'École des Arts et Métiers' },
     'Banco de Vigo': { es: 'Banco de Vigo', gl: 'Banco de Vigo', en: 'Bank of Vigo', pt: 'Banco de Vigo', fr: 'Banque de Vigo' },

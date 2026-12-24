@@ -23,7 +23,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 23/12/2026 | Nuevo método: aprobada solo otra tanda más, de la Biblioteca Nacional de España. Se busca y prepara sin pedir permiso en cada paso; publicarla necesita el sí del usuario. | Vigente |
 | 23/12/2026 | Publicar 6 obras de la Biblioteca Nacional (1847–1892), libres por antigüedad. Europeana las marca CC BY-NC-SA 4.0; la web es no comercial y cita la fuente. | Vigente |
 | 24/12/2026 | El usuario no hace pasos a mano, tampoco subir a Commons: Claude busca una vía que pueda hacer entera. | Vigente |
-| 24/12/2026 | Excepción a «la web es un visor»: se guarda en `fotos/` copia de las 2 imágenes de Internet Archive (dominio público), porque su servicio falla. Solo para estas 2. | Vigente |
+| 24/12/2026 | Excepción a «la web es un visor»: se guarda en `fotos/` copia de las 2 imágenes de Internet Archive (dominio público), porque su servicio falla. Solo para estas 2. | Vigente; ampliada a 49 más el 24/12/2026 |
 | 24/12/2026 | La frase de «Acerca de» sobre que la web no guarda fotografías se deja como está, pese a las 2 copias. | Revocada el 24/12/2026 |
 | 24/12/2026 | «Acerca de» dice que la web es un visor y que solo guarda copia de alguna imagen de dominio público. | Vigente |
 | 24/12/2026 | Mapa base: OpenFreeMap, como en las otras webs del usuario, en tonos pastel. Sustituye a las teselas de OpenStreetMap. | Vigente |
@@ -35,7 +35,9 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Galiciana, Arquivo Dixital de Galicia: se acepta su licencia CC BY-NC-ND 4.0 (sin uso comercial y sin modificar las imágenes). | Vigente |
 | 24/12/2026 | Las 111 fotos que estaban juntas en el centro se reparten por zonas según su contenido, aunque no esté confirmado. «Aproximada» solo si el lugar se lee en la foto o su ficha o se reconoce el edificio (35); el resto (76) sigue «sin confirmar». Las escenas de campo sin sitio reconocible van a «Vigo rural (zona orientativa)». | Vigente |
 | 24/12/2026 | Se corrige el punto de 34 lugares que estaban corridos en el mapa (unos 200 m la mayoría; Bouzas, Coia y A Guía, casi 1 km). Se mueven también las fotos nuevas de esos lugares, y Hospital Xeral y Pazo da Pastora, para que cada lugar tenga un solo punto. | Vigente |
-| 24/12/2026 | Segunda tanda nocturna (209 fotos: 44 de Vigo y 165 de los pueblos de la ría): no se publica por ahora. | Vigente |
+| 24/12/2026 | Segunda tanda nocturna (209 fotos: 44 de Vigo y 165 de los pueblos de la ría): no se publica por ahora. | Revocada el 24/12/2026 |
+| 24/12/2026 | Publicar la segunda tanda entera: 209 fotos. El mapa pasa a incluir los pueblos de la ría (Baiona, Nigrán, Redondela, Cangas, Moaña, Soutomaior y O Porriño). | Vigente |
+| 24/12/2026 | Se guarda en `fotos/` copia de otras 49 imágenes de Internet Archive (dominio público), porque su servicio falló esa noche. | Vigente |
 
 ## Descartado (no volver a proponer)
 
