@@ -262,7 +262,24 @@
     'Casco Vello': { es: 'Casco Vello', gl: 'Casco Vello', en: 'Old Town (Casco Vello)', pt: 'Casco Vello (centro histórico)', fr: 'Vieille ville (Casco Vello)' },
     'Monte do Castro': { es: 'Monte do Castro', gl: 'Monte do Castro', en: 'O Castro hill', pt: 'Monte do Castro', fr: 'Colline du Castro' },
     'Illas Cíes': { es: 'Islas Cíes', gl: 'Illas Cíes', en: 'Cíes Islands', pt: 'Ilhas Cíes', fr: 'Îles Cíes' },
-    'Praia de Samil': { es: 'Playa de Samil', gl: 'Praia de Samil', en: 'Samil beach', pt: 'Praia de Samil', fr: 'Plage de Samil' }
+    'Praia de Samil': { es: 'Playa de Samil', gl: 'Praia de Samil', en: 'Samil beach', pt: 'Praia de Samil', fr: 'Plage de Samil' },
+    'Praia de San Sebastián': { es: 'Playa de San Sebastián', gl: 'Praia de San Sebastián', en: 'San Sebastián beach', pt: 'Praia de San Sebastián', fr: 'Plage de San Sebastián' },
+    'Escola de Artes e Oficios': { es: 'Escuela de Artes y Oficios', gl: 'Escola de Artes e Oficios', en: 'School of Arts and Crafts', pt: 'Escola de Artes e Ofícios', fr: 'École des Arts et Métiers' },
+    'Banco de Vigo': { es: 'Banco de Vigo', gl: 'Banco de Vigo', en: 'Bank of Vigo', pt: 'Banco de Vigo', fr: 'Banque de Vigo' },
+    'Pazo da Pastora': { es: 'Pazo de la Pastora', gl: 'Pazo da Pastora', en: 'Pazo da Pastora manor', pt: 'Paço da Pastora', fr: 'Manoir de la Pastora' },
+    'Río Lagares en Sárdoma': { es: 'Río Lagares en Sárdoma', gl: 'Río Lagares en Sárdoma', en: 'River Lagares at Sárdoma', pt: 'Rio Lagares em Sárdoma', fr: 'Le Lagares à Sárdoma' },
+    'Praia da Foz': { es: 'Playa de la Foz', gl: 'Praia da Foz', en: 'A Foz beach', pt: 'Praia da Foz', fr: 'Plage de la Foz' },
+    'Camiño de San Xoán': { es: 'Camino de San Juan', gl: 'Camiño de San Xoán', en: 'San Xoán road', pt: 'Caminho de San Xoán', fr: 'Chemin de San Xoán' },
+    'Vigo desde el mar': { es: 'Vigo desde el mar', gl: 'Vigo desde o mar', en: 'Vigo from the sea', pt: 'Vigo visto do mar', fr: 'Vigo vu de la mer' },
+    'Puerto pesquero': { es: 'Puerto pesquero', gl: 'Porto pesqueiro', en: 'Fishing port', pt: 'Porto de pesca', fr: 'Port de pêche' },
+    'Ladera del Castro': { es: 'Ladera del Castro', gl: 'Ladeira do Castro', en: 'O Castro hillside', pt: 'Encosta do Castro', fr: 'Versant du Castro' },
+    'Antigua ribera de Coia': { es: 'Antigua ribera de Coia', gl: 'Antiga ribeira de Coia', en: 'Old Coia shoreline', pt: 'Antiga ribeira de Coia', fr: 'Ancien rivage de Coia' },
+    'Vigo rural (zona orientativa)': { es: 'Vigo rural (zona orientativa)', gl: 'Vigo rural (zona orientativa)', en: 'Rural Vigo (approximate area)', pt: 'Vigo rural (zona orientativa)', fr: 'Vigo rural (zone indicative)' },
+    'Panificadora de Vigo': { es: 'Panificadora de Vigo', gl: 'Panificadora de Vigo', en: 'Vigo Panificadora (bread factory)', pt: 'Panificadora de Vigo', fr: 'Panificadora de Vigo (boulangerie industrielle)' },
+    'Casa del Pueblo': { es: 'Casa del Pueblo', gl: 'Casa do Pobo', en: 'Casa del Pueblo (workers’ centre)', pt: 'Casa do Povo', fr: 'Maison du peuple' },
+    'Parque de Las Cabañas': { es: 'Parque de Las Cabañas', gl: 'Parque das Cabanas', en: 'Las Cabañas park', pt: 'Parque de Las Cabañas', fr: 'Parc de Las Cabañas' },
+    'Cemiterio de Pereiró': { es: 'Cementerio de Pereiró', gl: 'Cemiterio de Pereiró', en: 'Pereiró cemetery', pt: 'Cemitério de Pereiró', fr: 'Cimetière de Pereiró' },
+    'Campo del Relleno': { es: 'Campo del Relleno', gl: 'Campo do Recheo', en: 'El Relleno ground', pt: 'Campo do Relleno', fr: 'Terrain du Relleno' }
   };
 
   const CLAVE = 'vigovello-idioma';

@@ -9,8 +9,8 @@
         "la ribera",
         "escabecheiras"
       ],
-      "lat": 42.2388,
-      "lng": -8.7264,
+      "lat": 42.2378,
+      "lng": -8.7286,
       "ubicacion": "aproximada"
     },
     {
@@ -20,8 +20,8 @@
         "porta do sol",
         "sireno"
       ],
-      "lat": 42.237,
-      "lng": -8.723,
+      "lat": 42.2378,
+      "lng": -8.7252,
       "ubicacion": "aproximada"
     },
     {
@@ -29,8 +29,8 @@
       "claves": [
         "principe"
       ],
-      "lat": 42.2369,
-      "lng": -8.7208,
+      "lat": 42.2366,
+      "lng": -8.7223,
       "ubicacion": "aproximada"
     },
     {
@@ -49,8 +49,8 @@
         "constitucion",
         "plaza de la constitucion"
       ],
-      "lat": 42.2389,
-      "lng": -8.7248,
+      "lat": 42.23848,
+      "lng": -8.72603,
       "ubicacion": "aproximada"
     },
     {
@@ -79,8 +79,8 @@
         "laxe",
         "la laje"
       ],
-      "lat": 42.2398,
-      "lng": -8.7232,
+      "lat": 42.2403,
+      "lng": -8.7269,
       "ubicacion": "aproximada"
     },
     {
@@ -89,8 +89,8 @@
         "canovas del castillo",
         "canovas"
       ],
-      "lat": 42.2396,
-      "lng": -8.7215,
+      "lat": 42.24,
+      "lng": -8.7273,
       "ubicacion": "aproximada"
     },
     {
@@ -98,8 +98,8 @@
       "claves": [
         "gamboa"
       ],
-      "lat": 42.2378,
-      "lng": -8.7258,
+      "lat": 42.239,
+      "lng": -8.7249,
       "ubicacion": "aproximada"
     },
     {
@@ -107,8 +107,8 @@
       "claves": [
         "elduayen"
       ],
-      "lat": 42.2372,
-      "lng": -8.7242,
+      "lat": 42.23762,
+      "lng": -8.7277,
       "ubicacion": "aproximada"
     },
     {
@@ -117,8 +117,8 @@
         "paseo de alfonso",
         "alfonso xii"
       ],
-      "lat": 42.2382,
-      "lng": -8.7275,
+      "lat": 42.2361,
+      "lng": -8.7283,
       "ubicacion": "aproximada"
     },
     {
@@ -126,8 +126,8 @@
       "claves": [
         "policarpo sanz"
       ],
-      "lat": 42.2381,
-      "lng": -8.7203,
+      "lat": 42.23753,
+      "lng": -8.7231,
       "ubicacion": "aproximada"
     },
     {
@@ -135,8 +135,8 @@
       "claves": [
         "garcia barbon"
       ],
-      "lat": 42.2374,
-      "lng": -8.7181,
+      "lat": 42.23794,
+      "lng": -8.72341,
       "ubicacion": "aproximada"
     },
     {
@@ -144,8 +144,8 @@
       "claves": [
         "colon"
       ],
-      "lat": 42.2362,
-      "lng": -8.7178,
+      "lat": 42.2367,
+      "lng": -8.7203,
       "ubicacion": "aproximada"
     },
     {
@@ -153,8 +153,8 @@
       "claves": [
         "urzaiz"
       ],
-      "lat": 42.233,
-      "lng": -8.716,
+      "lat": 42.23548,
+      "lng": -8.71905,
       "ubicacion": "aproximada"
     },
     {
@@ -162,8 +162,8 @@
       "claves": [
         "velazquez moreno"
       ],
-      "lat": 42.2365,
-      "lng": -8.7195,
+      "lat": 42.23652,
+      "lng": -8.72196,
       "ubicacion": "aproximada"
     },
     {
@@ -202,8 +202,8 @@
       "claves": [
         "castrelos"
       ],
-      "lat": 42.214,
-      "lng": -8.723,
+      "lat": 42.21326,
+      "lng": -8.72756,
       "ubicacion": "aproximada"
     },
     {
@@ -211,8 +211,8 @@
       "claves": [
         "bouzas"
       ],
-      "lat": 42.2345,
-      "lng": -8.752,
+      "lat": 42.226,
+      "lng": -8.7533,
       "ubicacion": "aproximada"
     },
     {
@@ -221,8 +221,8 @@
         "coia",
         "coya"
       ],
-      "lat": 42.227,
-      "lng": -8.742,
+      "lat": 42.2185,
+      "lng": -8.7455,
       "ubicacion": "aproximada"
     },
     {
@@ -266,8 +266,8 @@
       "claves": [
         "calvario"
       ],
-      "lat": 42.227,
-      "lng": -8.705,
+      "lat": 42.23115,
+      "lng": -8.70185,
       "ubicacion": "aproximada"
     },
     {
@@ -297,8 +297,8 @@
         "emigrante",
         "estacion maritima"
       ],
-      "lat": 42.241,
-      "lng": -8.7235,
+      "lat": 42.2416,
+      "lng": -8.72851,
       "ubicacion": "aproximada"
     },
     {
@@ -309,8 +309,8 @@
         "casco viejo",
         "barrio viejo"
       ],
-      "lat": 42.2383,
-      "lng": -8.7242,
+      "lat": 42.2386,
+      "lng": -8.7264,
       "ubicacion": "sin_confirmar"
     },
     {
