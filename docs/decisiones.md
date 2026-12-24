@@ -35,6 +35,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Galiciana, Arquivo Dixital de Galicia: se acepta su licencia CC BY-NC-ND 4.0 (sin uso comercial y sin modificar las imágenes). | Vigente |
 | 24/12/2026 | Las 111 fotos que estaban juntas en el centro se reparten por zonas según su contenido, aunque no esté confirmado. «Aproximada» solo si el lugar se lee en la foto o su ficha o se reconoce el edificio (35); el resto (76) sigue «sin confirmar». Las escenas de campo sin sitio reconocible van a «Vigo rural (zona orientativa)». | Vigente |
 | 24/12/2026 | Se corrige el punto de 34 lugares que estaban corridos en el mapa (unos 200 m la mayoría; Bouzas, Coia y A Guía, casi 1 km). Se mueven también las fotos nuevas de esos lugares, y Hospital Xeral y Pazo da Pastora, para que cada lugar tenga un solo punto. | Vigente |
+| 24/12/2026 | Segunda tanda nocturna (209 fotos: 44 de Vigo y 165 de los pueblos de la ría): no se publica por ahora. | Vigente |
 
 ## Descartado (no volver a proponer)
 
