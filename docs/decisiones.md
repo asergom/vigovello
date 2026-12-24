@@ -4,7 +4,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente |
+| 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente; el dibujo cambia el 24/12/2026 |
 | 14/10/2026 | La web es un visor: enlaza las fotos desde su origen y no las guarda. | Vigente |
 | 14/10/2026 | No crear ni automatizar nada en GitHub sin permiso. | Vigente |
 | 14/10/2026 | Las fotos sin lugar conocido se sitúan en un punto razonable, con la etiqueta «Ubicación sin confirmar», y los visitantes pueden proponer otra. | Vigente |
@@ -28,6 +28,8 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | «Acerca de» dice que la web es un visor y que solo guarda copia de alguna imagen de dominio público. | Vigente |
 | 24/12/2026 | Mapa base: OpenFreeMap, como en las otras webs del usuario, en tonos pastel. Sustituye a las teselas de OpenStreetMap. | Vigente |
 | 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente |
+| 24/12/2026 | Logo «Postal turística»: la doble V y el nombre con letra de postal antigua (tipo Oleo Script, de licencia libre). El usuario lo eligió entre tres; el del mapa plegado lo descartó por feo. | Vigente |
+| 24/12/2026 | Se añaden el buscador, «Cerca de mí» y «Ver cómo está hoy» (Google Street View), y una foto de portada elegida a mano en 33 lugares (`portadas` en `js/config.js`). | Vigente |
 
 ## Descartado (no volver a proponer)
 

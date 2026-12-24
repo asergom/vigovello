@@ -19,7 +19,8 @@ js/app.js                  lógica del mapa, línea del tiempo, panel y visor
 js/i18n.js                 idiomas de la web (es, gl, en, pt, fr): textos, banderas y nombres de lugar
 scripts/textos_fotos.py    título y descripción de cada foto en los cinco idiomas
 data/fotos.json            las fotos que salen en el mapa
-img/logo-vv.svg            logo (aquí no se guardan fotos)
+img/logo-vv.svg            logo: icono con la doble V (aquí no se guardan fotos)
+img/logo-nombre.svg        logo: el nombre rotulado
 scripts/importar_commons.py  importa fotos antiguas de Wikimedia Commons
 scripts/fuentes.json       colecciones de Commons que se importan
 scripts/lugares.json       lugares de Vigo para situar fotos sin coordenadas
