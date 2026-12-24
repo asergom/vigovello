@@ -4,7 +4,7 @@ Mapa de fotografías históricas de Vigo, al estilo de [OldNYC](https://www.oldn
 
 Es una web estática (HTML, CSS y JavaScript, sin compilar nada), así que se publica gratis con **GitHub Pages**.
 
-**VigoVello no almacena fotografías.** Es solo un visor: `data/fotos.json` guarda, para cada foto, la dirección de la imagen en la web donde está alojada (Wikimedia Commons, archivos, bibliotecas…), su página de origen, su ubicación y sus datos. El navegador carga cada imagen directamente desde su origen, y el visor enlaza siempre a esa página.
+**VigoVello es un visor.** Solo guarda copia de 2 imágenes de dominio público (`fotos/`), porque su web de origen falla. Para las demás, `data/fotos.json` guarda la dirección de la imagen en la web donde está alojada (Wikimedia Commons, archivos, bibliotecas…), su página de origen, su ubicación y sus datos. El navegador carga cada imagen directamente desde su origen, y el visor enlaza siempre a esa página.
 
 ## Estructura
 
@@ -76,7 +76,7 @@ Para que varias fotos se agrupen en el mismo punto (como en OldNYC), haz clic so
 
 ### Fotos de otras webs
 
-En el editor pulsa **+ Añadir foto por URL** y pega la dirección de la imagen tal como está alojada en su web (y, si existe, la de una versión pequeña para la miniatura), junto con la página de origen. Solo se admiten direcciones `https://`: nunca se copian imágenes al repositorio.
+En el editor pulsa **+ Añadir foto por URL** y pega la dirección de la imagen tal como está alojada en su web (y, si existe, la de una versión pequeña para la miniatura), junto con la página de origen. Solo se admiten direcciones `https://`: no se copian imágenes al repositorio salvo decisión expresa (`docs/decisiones.md`).
 
 Algunas webs no permiten mostrar sus imágenes desde otros sitios. Si una imagen no carga, la web lo indica en su lugar y sigue ofreciendo el enlace a la página original. Antes de enlazar fotos de un archivo, comprueba sus condiciones de uso.
 
