@@ -23,7 +23,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 IDIOMAS = ("es", "gl", "en", "pt", "fr")
-LICENCIAS = re.compile(r"^(PD|PDM|CC0|CC BY(-SA)?( \d\.\d)?)$")
+LICENCIAS = re.compile(r"^(PD|PDM|CC0|CC BY(-SA|-NC-SA|-NC-ND)?( \d\.\d)?)$")
 UBICACIONES = {"confirmada", "aproximada", "sin_confirmar"}
 ANIO_MAX = 1982
 PAUSA = 1.5  # segundos entre dos peticiones a la misma web

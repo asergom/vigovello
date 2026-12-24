@@ -30,6 +30,9 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente |
 | 24/12/2026 | Logo «Postal turística»: la doble V y el nombre con letra de postal antigua (tipo Oleo Script, de licencia libre). El usuario lo eligió entre tres; el del mapa plegado lo descartó por feo. | Vigente |
 | 24/12/2026 | Se añaden el buscador, «Cerca de mí» y «Ver cómo está hoy» (Google Street View), y una foto de portada elegida a mano en 33 lugares (`portadas` en `js/config.js`). | Vigente |
+| 24/12/2026 | Búsqueda nocturna: permiso para mirar muchas webs con fotos de Vigo y preparar tandas sin preguntar en cada paso. Publicarlas sigue necesitando el sí del usuario. | Vigente |
+| 24/12/2026 | Publicar las 234 fotos de la primera tanda nocturna, enlazadas desde su origen. | Vigente |
+| 24/12/2026 | Galiciana, Arquivo Dixital de Galicia: se acepta su licencia CC BY-NC-ND 4.0 (sin uso comercial y sin modificar las imágenes). | Vigente |
 
 ## Descartado (no volver a proponer)
 
