@@ -11,9 +11,11 @@ Es una web estática (HTML, CSS y JavaScript, sin compilar nada), así que se pu
 ```
 index.html                 la web pública
 editor.html                herramienta para situar fotos en el mapa
-css/estilo.css             estilos
+css/web.css                estilos de la web
+css/estilo.css             estilos de editor.html
 js/config.js               ajustes (centro del mapa, enlace al repo…)
-js/app.js                  lógica del mapa, panel y visor
+js/mapa.js                 colores y nombres del mapa base
+js/app.js                  lógica del mapa, línea del tiempo, panel y visor
 js/i18n.js                 idiomas de la web (es, gl, en, pt, fr): textos, banderas y nombres de lugar
 scripts/textos_fotos.py    título y descripción de cada foto en los cinco idiomas
 data/fotos.json            las fotos que salen en el mapa
@@ -140,7 +142,7 @@ Usa solo fotos de dominio público, con licencia libre o con permiso expreso de 
 
 ## Créditos
 
-Mapa base © colaboradores de OpenStreetMap. Mapa interactivo con [Leaflet](https://leafletjs.com). Idea original: [OldNYC](https://www.oldnyc.org), de Dan Vanderkam.
+Mapa base de [OpenFreeMap](https://openfreemap.org), © OpenMapTiles, datos © colaboradores de OpenStreetMap. Mapa interactivo con [MapLibre](https://maplibre.org) (el editor usa [Leaflet](https://leafletjs.com)). Idea original: [OldNYC](https://www.oldnyc.org), de Dan Vanderkam.
 
 ## Licencia
 

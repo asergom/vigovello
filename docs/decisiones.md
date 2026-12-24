@@ -26,6 +26,8 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Excepción a «la web es un visor»: se guarda en `fotos/` copia de las 2 imágenes de Internet Archive (dominio público), porque su servicio falla. Solo para estas 2. | Vigente |
 | 24/12/2026 | La frase de «Acerca de» sobre que la web no guarda fotografías se deja como está, pese a las 2 copias. | Revocada el 24/12/2026 |
 | 24/12/2026 | «Acerca de» dice que la web es un visor y que solo guarda copia de alguna imagen de dominio público. | Vigente |
+| 24/12/2026 | Mapa base: OpenFreeMap, como en las otras webs del usuario, en tonos pastel. Sustituye a las teselas de OpenStreetMap. | Vigente |
+| 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente |
 
 ## Descartado (no volver a proponer)
 

@@ -1,9 +1,10 @@
 # Estado
 
-**Actualizado el 23/12/2026.** Solo la situación actual; una página como máximo.
+**Actualizado el 24/12/2026.** Solo la situación actual; una página como máximo.
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
 - 406 imágenes: 270 de Galiciana, 122 de Wikimedia Commons, 6 del Rijksmuseum, 6 de la Biblioteca Nacional y 2 de Internet Archive (copia guardada en `fotos/`).
+- Diseño nuevo publicado el 24/12/2026, con mapa de OpenFreeMap. `editor.html` sigue con el diseño y el mapa anteriores.
 - Ubicación: 2 confirmadas, 228 aproximadas y 176 sin confirmar.
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
