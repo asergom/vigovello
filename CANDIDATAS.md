@@ -128,6 +128,10 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 | Esperando la llegada de los barcos de pesca | Misma página |
 | «Vigo: Bay and Town», pintura de la portada, sin firma identificada | https://archive.org/details/spainrevisitedsu00hartrich/page/n9/mode/1up |
 
+## 10. Biblioteca Nacional de España: lo que quedó fuera (23/12/2026)
+
+6 obras publicadas. Repetida: 0000027971 (1891) es la misma vista que la de 1890. Con derechos en España: Luis Ksado (†1972), Jaime Pacheco (†1954), marqués de Santa María del Villar (†1976) y Julio Prieto Nespereira (†1991).
+
 ## Descartadas
 
 | Foto | Motivo |

@@ -64,7 +64,7 @@
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
-        '<p>VigoVello no almacena ninguna fotografía: es un visor. Cada imagen se carga desde la web donde está alojada, que se indica junto a la foto con su autor y licencia. Solo se usan imágenes de dominio público o con licencia libre.</p>' +
+        '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con licencia libre.</p>' +
         '<p>Las fotos con el borde discontinuo no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
     },
     gl: {
@@ -100,7 +100,7 @@
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
-        '<p>VigoVello non almacena ningunha fotografía: é un visor. Cada imaxe cárgase dende a web onde está aloxada, que se indica xunto á foto co seu autor e licenza. Só se usan imaxes de dominio público ou con licenza libre.</p>' +
+        '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou con licenza libre.</p>' +
         '<p>As fotos co bordo descontinuo non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
     },
     en: {
@@ -136,7 +136,7 @@
       acerca_titulo: 'About VigoVello',
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
-        '<p>VigoVello does not store any photographs: it is a viewer. Each image is loaded from the website where it is hosted, shown next to the photo with its author and licence. Only public-domain or freely licensed images are used.</p>' +
+        '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only public-domain or freely licensed images are used.</p>' +
         '<p>Photos with a dashed border do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
     },
     pt: {
@@ -172,7 +172,7 @@
       acerca_titulo: 'Sobre o VigoVello',
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
-        '<p>O VigoVello não armazena nenhuma fotografia: é um visualizador. Cada imagem é carregada a partir do site onde está alojada, indicado junto à foto com o seu autor e licença. Só se usam imagens de domínio público ou com licença livre.</p>' +
+        '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com licença livre.</p>' +
         '<p>As fotos com a margem tracejada não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
     },
     fr: {
@@ -208,7 +208,7 @@
       acerca_titulo: 'À propos de VigoVello',
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
-        '<p>VigoVello ne stocke aucune photographie : c’est une visionneuse. Chaque image est chargée depuis le site qui l’héberge, indiqué à côté de la photo avec son auteur et sa licence. Seules des images du domaine public ou sous licence libre sont utilisées.</p>' +
+        '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules des images du domaine public ou sous licence libre sont utilisées.</p>' +
         '<p>Les photos au bord en pointillés n’ont pas d’emplacement confirmé. Si vous savez où elles ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
     }
   };
