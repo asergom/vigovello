@@ -4,7 +4,7 @@ Mapa de fotografías históricas de Vigo, al estilo de [OldNYC](https://www.oldn
 
 Es una web estática (HTML, CSS y JavaScript, sin compilar nada), así que se publica gratis con **GitHub Pages**.
 
-**VigoVello es un visor.** Solo guarda copia de 2 imágenes de dominio público (`fotos/`), porque su web de origen falla. Para las demás, `data/fotos.json` guarda la dirección de la imagen en la web donde está alojada (Wikimedia Commons, archivos, bibliotecas…), su página de origen, su ubicación y sus datos. El navegador carga cada imagen directamente desde su origen, y el visor enlaza siempre a esa página.
+**VigoVello es un visor.** Solo guarda copia de 65 imágenes de dominio público de Internet Archive (`fotos/`), porque su web de origen falla. Para las demás, `data/fotos.json` guarda la dirección de la imagen en la web donde está alojada (Wikimedia Commons, archivos, bibliotecas…), su página de origen, su ubicación y sus datos. El navegador carga cada imagen directamente desde su origen, y el visor enlaza siempre a esa página.
 
 ## Estructura
 

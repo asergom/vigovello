@@ -13,7 +13,7 @@ Mapa web de fotos históricas de Vigo (hasta 1982). Este repositorio es la únic
 - **Permisos:** proponer primero y esperar el visto bueno. Excepción: lo que autorice una decisión vigente de `docs/decisiones.md`.
 - **Publicar** fotos o cambios visibles en la web necesita siempre el sí del usuario, tanda a tanda y después de ver la muestra.
 - **Siempre aparte, caso por caso:** crear automatismos en GitHub, borrar, escribir a un archivo o museo y aceptar una licencia dudosa.
-- **VigoVello es un visor:** las fotos se enlazan desde su origen; no se guardan copias. Única excepción: las 2 de `fotos/` (ver `docs/decisiones.md`).
+- **VigoVello es un visor:** las fotos se enlazan desde su origen; no se guardan copias. Única excepción: las 65 de dominio público de Internet Archive, en `fotos/` (ver `docs/decisiones.md`).
 - **Si algo puede ser ilegal, se avisa.**
 - **El repositorio es público:** aquí no van datos personales, claves ni correos con los archivos.
 - Si algo falla dos veces, se apunta el motivo y se sigue con otra cosa o se avisa.
