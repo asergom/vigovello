@@ -12,7 +12,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 14/10/2026 | Cine Royalty (Archivo Pacheco): se incluye; su ficha en Commons confirma CC BY-SA 4.0. | Vigente |
 | 15/10/2026 | El límite de fechas se amplía a 1982. | Vigente |
 | 15/10/2026 | Las fotos con dudas de licencia van a la lista de candidatas. | Vigente |
-| 15/10/2026 | Las subidas a Wikimedia Commons las hace el usuario, todas juntas, al acabar la búsqueda. | Vigente |
+| 15/10/2026 | Las subidas a Wikimedia Commons las hace el usuario, todas juntas, al acabar la búsqueda. | Revocada el 24/12/2026 |
 | 31/10/2026 | No hacer nada por cuenta propia: proponer primero y esperar el visto bueno. No repetir fuentes ya revisadas. | Vigente, con la excepción de la tanda de prueba |
 | 31/10/2026 | VigoVello es y será sin ánimo de lucro y sin anuncios. | Vigente |
 | 31/10/2026 | Royal Museums Greenwich: se aceptan sus condiciones no comerciales, enlazando las imágenes. | Vigente |
@@ -22,6 +22,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 23/12/2026 | Publicar la tanda de Internet Archive (2 imágenes) y corregir las 6 licencias pendientes. Las dudosas quedan como candidatas. | Vigente |
 | 23/12/2026 | Nuevo método: aprobada solo otra tanda más, de la Biblioteca Nacional de España. Se busca y prepara sin pedir permiso en cada paso; publicarla necesita el sí del usuario. | Vigente |
 | 23/12/2026 | Publicar 6 obras de la Biblioteca Nacional (1847–1892), libres por antigüedad. Europeana las marca CC BY-NC-SA 4.0; la web es no comercial y cita la fuente. | Vigente |
+| 24/12/2026 | El usuario no hace pasos a mano, tampoco subir a Commons: Claude busca una vía que pueda hacer entera. | Vigente |
 
 ## Descartado (no volver a proponer)
 
