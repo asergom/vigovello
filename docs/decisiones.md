@@ -33,6 +33,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Búsqueda nocturna: permiso para mirar muchas webs con fotos de Vigo y preparar tandas sin preguntar en cada paso. Publicarlas sigue necesitando el sí del usuario. | Vigente |
 | 24/12/2026 | Publicar las 234 fotos de la primera tanda nocturna, enlazadas desde su origen. | Vigente |
 | 24/12/2026 | Galiciana, Arquivo Dixital de Galicia: se acepta su licencia CC BY-NC-ND 4.0 (sin uso comercial y sin modificar las imágenes). | Vigente |
+| 24/12/2026 | Segunda tanda nocturna (209 fotos: 44 de Vigo y 165 de los pueblos de la ría): no se publica por ahora. | Vigente |
 
 ## Descartado (no volver a proponer)
 

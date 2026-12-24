@@ -17,7 +17,7 @@ Primera tanda, 234 fotos: publicada.
 
 ### Segunda tanda: 209 fotos preparadas, sin publicar (24/12/2026)
 
-En la rama `tanda-noche-24-12`, en `data/tandas/noche-24-12-ria.json`; esperan el sí del usuario. 165 son de los pueblos de la ría y 44 de Vigo: el usuario debe decidir si el mapa sale de Vigo. 111 son del Arquivo Dixital de Galicia (misma licencia que la primera) y 98 de dominio público. De estas, 49 son páginas de revistas de Internet Archive (*Blanco y Negro*, *La Ilustración Española y Americana* y *The English Illustrated Magazine*): conviene guardar copia, como en las otras 2, si el usuario lo acepta. Las láminas dobles (Avendaño y Pradilla) van en dos mitades; con copia se podrían unir.
+En la rama `tanda-noche-24-12`, en `data/tandas/noche-24-12-ria.json`; el usuario ha decidido no publicarlas por ahora (24/12/2026). 165 son de los pueblos de la ría y 44 de Vigo: el usuario debe decidir si el mapa sale de Vigo. 111 son del Arquivo Dixital de Galicia (misma licencia que la primera) y 98 de dominio público. De estas, 49 son páginas de revistas de Internet Archive (*Blanco y Negro*, *La Ilustración Española y Americana* y *The English Illustrated Magazine*): conviene guardar copia, como en las otras 2, si el usuario lo acepta. Las láminas dobles (Avendaño y Pradilla) van en dos mitades; con copia se podrían unir.
 
 ## Pendiente
 
