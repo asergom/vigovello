@@ -12,7 +12,10 @@ window.CONFIG = {
   // Enlace al repositorio de GitHub (para el botón "Colabora")
   repo: 'https://github.com/asergom/vigovello',
 
-  // Teselas del mapa base. OpenStreetMap estándar; el gris se aplica por CSS.
+  // Mapa de la web: OpenFreeMap (datos de OpenStreetMap). Los colores se cambian en js/mapa.js.
+  mapaEstilo: 'https://tiles.openfreemap.org/styles/positron',
+
+  // Solo para editor.html. Teselas del mapa base. OpenStreetMap estándar; el gris se aplica por CSS.
   teselas: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
   atribucion: '&copy; colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 };

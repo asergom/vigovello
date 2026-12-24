@@ -5,29 +5,22 @@
   const I = window.I18N;
   const t = (...a) => I.t(...a);
   const $ = (id) => document.getElementById(id);
+  const SIN_UBICAR = 'Vigo (sin ubicar)';   // nombre en data/fotos.json de las fotos sin lugar conocido
+  const ancho = window.matchMedia('(min-width: 761px)');
 
-  let fotos = [];          // todas las fotos
-  let lugares = new Map(); // clave "lat,lng" -> { lat, lng, nombre, fotos[] }
-  let capaPuntos = null;
-  let lugarAbierto = null; // clave del lugar abierto en el panel
-  let fotosVisor = [];     // fotos que recorre el visor
+  let fotos = [];           // todas las fotos
+  let lugares = new Map();  // clave "lat,lng" -> { lat, lng, nombre, fotos[] }
+  let pines = [];           // fotos sobre el mapa, una por lugar
+  let epoca = '';           // '' (todas), 'antes', una década (1900, 1910…) o 'sin' (sin fecha)
+  let lugarAbierto = null;  // clave del lugar abierto en el panel
+  let fotosVisor = [];      // fotos que recorre el visor
   let indiceVisor = 0;
-
-  // ---------- Mapa ----------
-  const mapa = L.map('mapa', {
-    center: C.centro,
-    zoom: C.zoom,
-    minZoom: C.zoomMin,
-    maxZoom: C.zoomMax,
-    zoomControl: false
-  });
-  L.control.zoom({ position: 'bottomright' }).addTo(mapa);
-  L.tileLayer(C.teselas, { attribution: C.atribucion, maxZoom: C.zoomMax, className: 'teselas-pastel' }).addTo(mapa);
 
   // ---------- Utilidades ----------
   const clave = (lat, lng) => lat.toFixed(5) + ',' + lng.toFixed(5);
-  const decada = (anio) => (anio ? Math.floor(anio / 10) * 10 : null);
   const sinConfirmar = (f) => f.ubicacion === 'sin_confirmar';
+  const epocaDe = (f) => (!f.anio ? 'sin' : f.anio < 1900 ? 'antes' : String(Math.floor(f.anio / 10) * 10));
+  const nombreLugar = (l) => (l.nombre ? I.lugar(l.nombre) : t('lugar_sin_nombre'));
 
   // Textos de una foto en el idioma actual (con el español como respaldo)
   function txt(f) {
@@ -46,23 +39,56 @@
     ));
   }
 
-  function imagenHTML(f, grande) {
-    const src = grande ? (f.imagen || f.miniatura) : (f.miniatura || f.imagen);
-    if (!src) {
-      return '<div class="sin-imagen"><span>' + escapar(txt(f).titulo) + '</span><small>' + escapar(t('imagen_pendiente')) + '</small></div>';
-    }
-    // La imagen se carga directamente desde la web donde está alojada; aquí no se guarda nada.
-    // Si la versión reducida falla, se prueba con el archivo original antes de rendirse.
-    const alt = f.original && f.original !== src ? ' data-original="' + escapar(f.original) + '"' : '';
-    return '<img src="' + escapar(src) + '" alt="' + escapar(txt(f).titulo) + '" loading="lazy" referrerpolicy="no-referrer"' +
-      alt + ' onerror="vvFalloImagen(this)">';
+  // En la dirección solo se guarda el lugar o la foto abierta
+  function enlace(h) {
+    try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch (e) {}
   }
 
-  window.vvFalloImagen = function (img) {
-    const orig = img.getAttribute('data-original');
-    if (orig) { img.removeAttribute('data-original'); img.src = orig; return; }
-    img.outerHTML = '<div class="sin-imagen"><span>' + escapar(t('no_carga')) + '</span><small>' + escapar(t('no_carga_det')) + '</small></div>';
-  };
+  // La imagen se carga directamente desde la web donde está alojada; aquí no se guarda nada.
+  // Si la versión reducida falla, se prueba con el archivo original antes de rendirse.
+  function ponerImagen(caja, f, grande, alFallar) {
+    const fuentes = [...new Set((grande ? [f.imagen, f.miniatura, f.original] : [f.miniatura, f.imagen, f.original]).filter(Boolean))];
+    const img = document.createElement('img');
+    img.alt = txt(f).titulo;
+    img.referrerPolicy = 'no-referrer';
+    if (!grande) img.loading = 'lazy';
+    img.onerror = () => {
+      if (fuentes.length) { img.src = fuentes.shift(); return; }
+      if (alFallar) { img.remove(); alFallar(); return; }
+      const d = document.createElement('div');
+      d.className = 'sin-imagen';
+      d.textContent = t('no_carga') + '. ' + t('no_carga_det') + '.';
+      img.replaceWith(d);
+    };
+    caja.prepend(img);
+    if (fuentes.length) img.src = fuentes.shift(); else img.onerror();
+    return img;
+  }
+
+  // ---------- Mapa ----------
+  let mapa = null;
+  const estiloListo = fetch(C.mapaEstilo).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  try {
+    mapa = new maplibregl.Map({
+      container: 'mapa',
+      style: { version: 8, sources: {}, layers: [{ id: 'fondo', type: 'background', paint: { 'background-color': '#b7d5de' } }] },
+      center: [C.centro[1], C.centro[0]],
+      zoom: C.zoom - 1,              // MapLibre cuenta un nivel menos que Leaflet
+      minZoom: C.zoomMin - 2, maxZoom: C.zoomMax - 1,
+      attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false
+    });
+    mapa.touchZoomRotate.disableRotation();
+    mapa.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
+    if (ancho.matches) mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+    estiloListo
+      .then((e) => mapa.setStyle(VVMapa.estilo(e, I.idioma), { diff: false }))
+      .catch((e) => console.error('Error cargando el mapa base', e));
+    mapa.on('zoom', repartir);
+    mapa.on('click', marcarPropuesta);
+  } catch (e) {
+    console.error(e);
+    $('mapa').innerHTML = '<p class="mapa-aviso">' + escapar(t('sin_mapa')) + '</p>';
+  }
 
   // ---------- Textos fijos de la página ----------
   function aplicarTextos() {
@@ -73,57 +99,22 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     $('acerca-cuerpo').innerHTML = t('acerca_html');
     $('enlace-repo').href = C.repo;
-    $('idioma-bandera').innerHTML = I.bandera(I.idioma);
-    $('idioma-codigo').textContent = I.idioma.toUpperCase();
-    $('btn-idioma').setAttribute('aria-label', t('idioma'));
-    pintarMenuIdioma();
   }
-
-  // ---------- Selector de idioma ----------
-  function pintarMenuIdioma() {
-    const ul = $('menu-idioma');
-    ul.innerHTML = '';
-    I.idiomas.forEach((l) => {
-      const li = document.createElement('li');
-      li.setAttribute('role', 'none');
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('role', 'menuitemradio');
-      b.setAttribute('aria-checked', String(l.code === I.idioma));
-      b.lang = l.code;
-      b.innerHTML = '<span class="bandera">' + I.bandera(l.code) + '</span><span>' + l.nombre + '</span>';
-      b.addEventListener('click', () => { cerrarMenuIdioma(); I.cambiar(l.code); });
-      li.appendChild(b);
-      ul.appendChild(li);
-    });
-  }
-  function abrirMenuIdioma() {
-    $('menu-idioma').hidden = false;
-    $('btn-idioma').setAttribute('aria-expanded', 'true');
-    const sel = $('menu-idioma').querySelector('[aria-checked="true"]');
-    if (sel) sel.focus();
-  }
-  function cerrarMenuIdioma() {
-    $('menu-idioma').hidden = true;
-    $('btn-idioma').setAttribute('aria-expanded', 'false');
-  }
-  $('btn-idioma').addEventListener('click', (e) => {
-    e.stopPropagation();
-    $('menu-idioma').hidden ? abrirMenuIdioma() : cerrarMenuIdioma();
+  I.idiomas.forEach((l) => {
+    const o = new Option(l.nombre, l.code);
+    o.lang = l.code;
+    $('sel-idioma').add(o);
   });
-  document.addEventListener('click', (e) => {
-    if (!$('menu-idioma').hidden && !e.target.closest('.idioma')) cerrarMenuIdioma();
-  });
+  $('sel-idioma').value = I.idioma;
+  $('sel-idioma').addEventListener('change', (e) => I.cambiar(e.target.value));
 
   I.alCambiar(() => {
     aplicarTextos();
-    prepararFiltro();
     pintar();
+    if (mapa && mapa.isStyleLoaded()) VVMapa.idioma(mapa, I.idioma);
     if (lugarAbierto && lugares.has(lugarAbierto)) abrirLugar(lugarAbierto, true);
-    if (!$('visor').hidden) mostrarFoto();
     if (propuesta) $('propuesta-texto').textContent = propuesta.latlng ? t('prop_marcado') : t('prop_clic', txt(propuesta.foto).titulo);
   });
-
   aplicarTextos();
 
   // ---------- Datos ----------
@@ -131,8 +122,6 @@
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((datos) => {
       fotos = (datos.fotos || datos).filter((f) => typeof f.lat === 'number' && typeof f.lng === 'number');
-      prepararFiltro();
-      $('filtro-decada').addEventListener('change', () => { cerrarPanel(); pintar(); });
       pintar();
       leerEnlace();
     })
@@ -141,117 +130,236 @@
       console.error('Error cargando', C.datos, e);
     });
 
-  function prepararFiltro() {
-    const sel = $('filtro-decada');
-    const valor = sel.value;
-    sel.innerHTML = '';
-    const add = (v, texto) => { const o = document.createElement('option'); o.value = v; o.textContent = texto; sel.appendChild(o); };
-    add('', t('todas'));
-    [...new Set(fotos.map((f) => decada(f.anio)).filter(Boolean))].sort().forEach((d) => add(d, t('decada', d)));
-    if (fotos.some((f) => !f.anio)) add('sin', t('sin_fecha'));
-    sel.value = valor;
-    if (sel.selectedIndex < 0) sel.value = '';
+  // ---------- Línea del tiempo ----------
+  function pintarTiempo() {
+    const n = {};
+    fotos.forEach((f) => { const e = epocaDe(f); n[e] = (n[e] || 0) + 1; });
+    const claves = ['antes'];
+    const ultima = Math.max(1900, ...Object.keys(n).map(Number).filter(Boolean));
+    for (let d = 1900; d <= ultima; d += 10) claves.push(String(d));
+    const max = Math.max(1, ...claves.map((k) => n[k] || 0));
+
+    const caja = $('barras');
+    const foco = caja.contains(document.activeElement) ? document.activeElement.dataset.epoca : null;
+    caja.innerHTML = '';
+    caja.setAttribute('aria-label', t('epoca'));
+    claves.forEach((k) => {
+      const b = document.createElement('button');
+      const total = n[k] || 0;
+      b.type = 'button';
+      b.className = 'barra';
+      b.dataset.epoca = k;
+      b.style.setProperty('--h', total / max);
+      b.setAttribute('aria-pressed', String(epoca === k));
+      b.setAttribute('aria-label', (k === 'antes' ? t('antes_de') : t('decada', k)) + ': ' + I.plural(total, 'foto', 'fotos'));
+      b.innerHTML = '<b>' + total + '</b><i></i><span>' + (k === 'antes' ? escapar(t('antes')) : k) + '</span>';
+      b.addEventListener('click', () => elegirEpoca(epoca === k ? '' : k));
+      caja.appendChild(b);
+      if (foco === k) b.focus();
+    });
+
+    const s = $('btn-sin-fecha');
+    s.hidden = !n.sin;
+    s.textContent = t('sin_fecha') + ' ' + (n.sin || 0);
+    s.setAttribute('aria-pressed', String(epoca === 'sin'));
+    $('btn-todas').hidden = !epoca;
   }
 
-  function fotosFiltradas() {
-    const v = $('filtro-decada').value;
-    if (!v) return fotos;
-    if (v === 'sin') return fotos.filter((f) => !f.anio);
-    return fotos.filter((f) => decada(f.anio) === Number(v));
+  function elegirEpoca(e) {
+    epoca = e;
+    cerrarPanel();
+    pintar();
   }
+  $('btn-todas').addEventListener('click', () => elegirEpoca(''));
+  $('btn-sin-fecha').addEventListener('click', () => elegirEpoca(epoca === 'sin' ? '' : 'sin'));
 
+  // ---------- Lugares ----------
   function pintar() {
-    if (capaPuntos) capaPuntos.remove();
+    const lista = epoca ? fotos.filter((f) => epocaDe(f) === epoca) : fotos;
     lugares = new Map();
-
-    fotosFiltradas().forEach((f) => {
+    lista.forEach((f) => {
       const k = clave(f.lat, f.lng);
-      if (!lugares.has(k)) lugares.set(k, { lat: f.lat, lng: f.lng, nombre: f.lugar || '', fotos: [] });
+      if (!lugares.has(k)) lugares.set(k, { lat: f.lat, lng: f.lng, nombre: '', fotos: [] });
       const l = lugares.get(k);
       l.fotos.push(f);
       if (!l.nombre && f.lugar) l.nombre = f.lugar;
     });
-
-    capaPuntos = L.layerGroup();
-    lugares.forEach((l, k) => {
+    lugares.forEach((l) => {
       l.fotos.sort((a, b) => (a.anio || 9999) - (b.anio || 9999));
-      const n = l.fotos.length;
       l.sinConfirmar = l.fotos.every(sinConfirmar);
-      const m = L.circleMarker([l.lat, l.lng], {
-        radius: 6 + Math.min(10, Math.sqrt(n) * 2),
-        className: 'punto' + (l.sinConfirmar ? ' punto-sin-confirmar' : ''),
-        weight: 1.5
-      });
-      m.bindTooltip((l.nombre ? I.lugar(l.nombre) : t('lugar_sin_nombre')) + ' · ' + I.plural(n, 'foto', 'fotos') +
-        (l.sinConfirmar ? ' · ' + t('ub_sin_corta') : ''), { direction: 'top', offset: [0, -6] });
-      m.on('click', () => abrirLugar(k));
-      m.addTo(capaPuntos);
     });
-    capaPuntos.addTo(mapa);
+    $('contador').textContent = I.plural(lista.length, 'foto', 'fotos') + ' ' + t('en_lugares') + ' ' + I.plural(lugares.size, 'lugar', 'lugares');
+    pintarTiempo();
+    pintarPines();
+  }
 
-    const total = fotosFiltradas().length;
-    $('contador').textContent = I.plural(total, 'foto', 'fotos') + ' · ' + I.plural(lugares.size, 'lugar', 'lugares');
+  // La foto que representa al lugar: mejor una fotografía que un grabado o una pintura.
+  // Si no carga, se prueba con la siguiente (tres como mucho).
+  function ponerPortada(p) {
+    const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
+    const lista = p.l.fotos.slice().sort((a, b) => dibujo(a) - dibujo(b)).slice(0, 3);
+    (function probar() {
+      const f = lista.shift();
+      if (f) ponerImagen(p.el.firstChild, f, false, probar).alt = '';
+      else { p.sinFoto = true; repartir(); }   // ninguna carga: se queda como punto
+    })();
+  }
+
+  function pintarPines() {
+    pines.forEach((p) => p.marcador.remove());
+    pines = [];
+    if (!mapa) return;
+    lugares.forEach((l, k) => {
+      const el = document.createElement('button');
+      const n = l.fotos.length;
+      const nombre = nombreLugar(l);
+      el.type = 'button';
+      el.className = 'pin pin-punto' + (l.sinConfirmar ? ' pin-duda' : '') + (k === lugarAbierto ? ' pin-abierto' : '');
+      const monton = l.nombre === SIN_UBICAR;
+      if (monton) { el.classList.replace('pin-punto', 'pin-monton'); }
+      el.title = nombre;
+      el.innerHTML = '<span class="pin-foto"></span><span class="pin-nombre">' + escapar(nombre) + '</span>';
+      if (n > 1) el.firstChild.innerHTML = '<span class="pin-num">' + n + '</span>';
+      el.addEventListener('click', (e) => { e.stopPropagation(); if (!propuesta) abrirLugar(k); });
+      const marcador = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([l.lng, l.lat]).addTo(mapa);
+      el.setAttribute('aria-label', nombre + ', ' + I.plural(n, 'foto', 'fotos') + (l.sinConfirmar ? ', ' + t('ub_sin_corta') : ''));
+      pines.push({ k, l, el, marcador, monton, grande: false });
+      if (monton) el.style.zIndex = 3;
+    });
+    pines.sort((a, b) => b.l.fotos.length - a.l.fotos.length);
+    repartir();
+  }
+
+  // Se ven como foto los lugares que caben sin taparse; el resto, como punto hasta acercar el mapa.
+  // Las que no tienen lugar conocido van juntas en un círculo con su número.
+  // Tienen preferencia los lugares confirmados con más fotos.
+  function repartir() {
+    if (!pines.length) return;
+    const medio = ancho.matches ? 42 : 34;
+    const escala = 512 * Math.pow(2, mapa.getZoom());
+    const puestos = [];
+    const libre = (a) => puestos.every((b) =>
+      Math.abs(a.x - b.x) >= a.lado + b.lado || a.y - a.arriba >= b.y + b.abajo || b.y - b.arriba >= a.y + a.abajo);
+    const orden = pines.slice().sort((a, b) => b.monton - a.monton ||
+      (b.k === lugarAbierto) - (a.k === lugarAbierto) || a.l.sinConfirmar - b.l.sinConfirmar || b.l.fotos.length - a.l.fotos.length);
+    orden.forEach((p) => {
+      const m = maplibregl.MercatorCoordinate.fromLngLat([p.l.lng, p.l.lat]);
+      const caja = { x: m.x * escala, y: m.y * escala, lado: medio + 9, arriba: medio + 4, abajo: medio + 38 };
+      if (p.monton) { puestos.push(Object.assign(caja, { lado: 34, arriba: 24, abajo: 58 })); return; }
+      const cabe = !p.sinFoto && libre(caja);
+      if (cabe) puestos.push(caja);
+      if (cabe === p.grande) return;
+      p.grande = cabe;
+      p.el.classList.toggle('pin-punto', !cabe);
+      p.el.style.zIndex = cabe ? 2 : 1;
+      if (cabe && !p.el.querySelector('img')) ponerPortada(p);
+    });
   }
 
   // ---------- Panel de un lugar ----------
-  function abrirLugar(k, sinHistorial) {
+  function abrirLugar(k, sinMover) {
     const l = lugares.get(k);
     if (!l) return;
     lugarAbierto = k;
-    $('panel-titulo').textContent = l.nombre ? I.lugar(l.nombre) : t('lugar_sin_nombre');
+    pines.forEach((p) => p.el.classList.toggle('pin-abierto', p.k === k));
+    if (mapa) repartir();
+    $('panel-titulo').textContent = nombreLugar(l);
     const anios = l.fotos.map((f) => f.anio).filter(Boolean);
-    const rango = anios.length ? (Math.min(...anios) === Math.max(...anios) ? Math.min(...anios) : Math.min(...anios) + '–' + Math.max(...anios)) : '';
-    $('panel-resumen').textContent = I.plural(l.fotos.length, 'fotografia', 'fotografias') + (rango ? ' · ' + rango : '') +
-      (l.sinConfirmar ? ' · ' + t('ub_sin_corta') : '');
+    const de = Math.min(...anios), a = Math.max(...anios);
+    $('panel-resumen').textContent = [
+      I.plural(l.fotos.length, 'fotografia', 'fotografias'),
+      anios.length ? (de === a ? de : de + '–' + a) : '',
+      l.sinConfirmar ? t('ub_sin_corta') : ''
+    ].filter(Boolean).join(', ');
 
-    const ul = $('panel-rejilla');
+    const ul = $('panel-galeria');
     ul.innerHTML = '';
     l.fotos.forEach((f, i) => {
       const li = document.createElement('li');
-      li.innerHTML =
-        '<button type="button" class="miniatura" title="' + escapar(txt(f).titulo) + '">' + imagenHTML(f, false) +
-        '<span class="pie">' + escapar(textoFecha(f)) + '</span></button>';
-      li.querySelector('button').addEventListener('click', () => abrirVisor(l.fotos, i));
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'foto';
+      b.innerHTML = '<span class="anio">' + escapar(textoFecha(f)) + '</span>';
+      const img = ponerImagen(b, f, false);
+      img.addEventListener('load', () => {
+        const r = img.naturalWidth / img.naturalHeight;
+        li.style.setProperty('--r', Math.min(2.6, Math.max(.6, r)).toFixed(3));
+      });
+      b.addEventListener('click', () => abrirVisor(l.fotos, i));
+      li.appendChild(b);
       ul.appendChild(li);
     });
 
-    $('panel').hidden = false;
+    $('panel').inert = false;
+    $('panel').scrollTop = 0;
     document.body.classList.add('con-panel');
-    if (!sinHistorial) {
-      mapa.panTo([l.lat, l.lng], { animate: true });
-      history.replaceState(null, '', '#lugar=' + k);
-    }
+    if (sinMover) return;
+    enlace('lugar=' + k);
+    centrar(l);
+  }
+
+  // Deja el lugar en la parte del mapa que no tapa el panel
+  function centrar(l, zoom) {
+    if (!mapa) return;
+    const dx = ancho.matches ? -230 : 0;
+    const dy = ancho.matches ? 0 : -innerHeight * .26;
+    mapa.easeTo({ center: [l.lng, l.lat], offset: [dx, dy], zoom: Math.max(mapa.getZoom(), zoom || 0) });
   }
 
   function cerrarPanel() {
-    $('panel').hidden = true;
+    if (!lugarAbierto) return;
+    $('panel').inert = true;
     document.body.classList.remove('con-panel');
     lugarAbierto = null;
-    history.replaceState(null, '', location.pathname + location.search);
+    pines.forEach((p) => p.el.classList.remove('pin-abierto'));
+    enlace('');
   }
   $('panel-cerrar').addEventListener('click', cerrarPanel);
+
+  // En el móvil, el panel también se cierra arrastrando su cabecera hacia abajo
+  (function () {
+    const cab = $('panel-cab'), panel = $('panel');
+    let y0 = null, t0 = 0, dy = 0;
+    cab.addEventListener('touchstart', (e) => { if (!ancho.matches) { y0 = e.touches[0].clientY; t0 = e.timeStamp; dy = 0; } }, { passive: true });
+    cab.addEventListener('touchmove', (e) => {
+      if (y0 === null) return;
+      dy = Math.max(0, e.touches[0].clientY - y0);
+      if (dy) e.preventDefault();
+      panel.style.transition = 'none';
+      panel.style.transform = 'translateY(' + dy + 'px)';
+    }, { passive: false });
+    const fin = (e) => {
+      if (y0 === null) return;
+      y0 = null;
+      panel.style.transition = panel.style.transform = '';
+      if (dy > 100 || (dy > 12 && dy / (e.timeStamp - t0) > .5)) cerrarPanel();
+    };
+    cab.addEventListener('touchend', fin);
+    cab.addEventListener('touchcancel', fin);
+  })();
 
   // ---------- Visor ----------
   function abrirVisor(lista, i) {
     fotosVisor = lista;
     indiceVisor = i;
+    if (!$('visor').open) $('visor').showModal();
     mostrarFoto();
-    $('visor').hidden = false;
-    document.querySelector('#visor .capa-cerrar').focus();
   }
 
   function mostrarFoto() {
     const f = fotosVisor[indiceVisor];
     const x = txt(f);
-    $('visor-imagen').innerHTML = imagenHTML(f, true);
+    $('visor-imagen').innerHTML = '';
+    ponerImagen($('visor-imagen'), f, true);
+    $('visor').scrollTop = 0;
+    $('visor-anio').textContent = textoFecha(f);
     $('visor-titulo').textContent = x.titulo;
-    $('visor-meta').textContent = [textoFecha(f), f.lugar ? I.lugar(f.lugar) : ''].filter(Boolean).join(' · ');
     $('visor-desc').textContent = x.descripcion;
     $('visor-desc').hidden = !x.descripcion;
 
     const aviso = f.ubicacion === 'sin_confirmar' ? t('ub_sin_confirmar') : f.ubicacion === 'aproximada' ? t('ub_aproximada') : '';
-    $('visor-ubicacion').hidden = !aviso;
-    $('visor-ubicacion').textContent = aviso;
+    $('visor-lugar').innerHTML = [f.lugar ? '<strong>' + escapar(I.lugar(f.lugar)) + '</strong>' : '', escapar(aviso)].filter(Boolean).join('<br>');
+    $('btn-proponer').classList.toggle('boton-claro', !sinConfirmar(f));
     $('btn-proponer').textContent = sinConfirmar(f) ? t('proponer') : t('proponer_otra');
 
     const partes = [escapar(f.autor || t('autor_desconocido'))];
@@ -259,7 +367,7 @@
       ? '<a href="' + escapar(f.url_fuente) + '" target="_blank" rel="noopener">' + escapar(f.fuente) + '</a>'
       : escapar(f.fuente));
     if (f.licencia) partes.push(escapar(I.licencia(f.licencia)));
-    $('visor-credito').innerHTML = partes.join(' · ');
+    $('visor-credito').innerHTML = partes.join('. ') + '.';
 
     const origen = f.url_fuente || f.imagen;
     $('visor-origen').hidden = !origen;
@@ -268,55 +376,80 @@
     const varias = fotosVisor.length > 1;
     document.querySelector('.visor-ant').hidden = !varias;
     document.querySelector('.visor-sig').hidden = !varias;
-    if (f.id) history.replaceState(null, '', '#foto=' + encodeURIComponent(f.id));
+    $('visor-posicion').hidden = !varias;
+    $('visor-posicion').textContent = (indiceVisor + 1) + ' ' + t('de') + ' ' + fotosVisor.length;
+    if (f.id) enlace('foto=' + encodeURIComponent(f.id));
   }
 
   function moverVisor(d) {
+    if (fotosVisor.length < 2) return;
     indiceVisor = (indiceVisor + d + fotosVisor.length) % fotosVisor.length;
     mostrarFoto();
   }
+  document.querySelector('.visor-ant').addEventListener('click', () => moverVisor(-1));
+  document.querySelector('.visor-sig').addEventListener('click', () => moverVisor(1));
+  $('visor').addEventListener('close', () => enlace(lugarAbierto ? 'lugar=' + lugarAbierto : ''));
+  $('visor').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') moverVisor(-1);
+    if (e.key === 'ArrowRight') moverVisor(1);
+  });
 
-  function cerrarCapa(id) {
-    $(id).hidden = true;
-    if (id === 'visor') {
-      history.replaceState(null, '', lugarAbierto ? '#lugar=' + lugarAbierto : location.pathname + location.search);
-    }
-  }
+  // Deslizar con el dedo sobre la foto para pasar a otra
+  (function () {
+    const z = $('visor-foto');
+    let x0 = null, y0 = 0;
+    z.addEventListener('touchstart', (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+    z.addEventListener('touchend', (e) => {
+      if (x0 === null || (window.visualViewport && visualViewport.scale > 1.05)) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) moverVisor(dx < 0 ? 1 : -1);
+    });
+  })();
+
+  $('btn-acerca').addEventListener('click', () => $('acerca').showModal());
+  document.querySelectorAll('dialog').forEach((d) => d.addEventListener('click', (e) => {
+    if (e.target === d || e.target.closest('[data-cerrar]')) d.close();
+  }));
 
   // ---------- Propuestas de ubicación ----------
   // El visitante marca un punto y se abre una propuesta (issue) en GitHub para validarla.
   // El texto de la propuesta va siempre en español: lo leen los responsables del proyecto.
-  let propuesta = null; // { foto, latlng }
-  const capaPropuesta = L.layerGroup().addTo(mapa);
+  let propuesta = null; // { foto, latlng, marcador }
 
   function iniciarPropuesta() {
     const f = fotosVisor[indiceVisor];
-    propuesta = { foto: f, latlng: null };
-    cerrarCapa('visor');
+    $('visor').close();
     cerrarPanel();
-    capaPropuesta.clearLayers();
+    propuesta = { foto: f, latlng: null, marcador: null };
     $('propuesta-texto').textContent = t('prop_clic', txt(f).titulo);
     $('propuesta-detalle').hidden = true;
+    $('propuesta-enviar').disabled = true;
     $('propuesta').hidden = false;
     document.body.classList.add('proponiendo');
   }
 
   function terminarPropuesta() {
+    if (propuesta && propuesta.marcador) propuesta.marcador.remove();
     propuesta = null;
-    capaPropuesta.clearLayers();
     $('propuesta').hidden = true;
     $('propuesta-comentario').value = '';
     document.body.classList.remove('proponiendo');
   }
 
-  mapa.on('click', (e) => {
+  function marcarPropuesta(e) {
     if (!propuesta) return;
-    propuesta.latlng = { lat: +e.latlng.lat.toFixed(6), lng: +e.latlng.lng.toFixed(6) };
-    capaPropuesta.clearLayers();
-    L.circleMarker([propuesta.latlng.lat, propuesta.latlng.lng], { radius: 9, className: 'punto-propuesta', weight: 2 }).addTo(capaPropuesta);
+    propuesta.latlng = { lat: +e.lngLat.lat.toFixed(6), lng: +e.lngLat.lng.toFixed(6) };
+    if (!propuesta.marcador) {
+      const el = document.createElement('div');
+      el.className = 'marca-propuesta';
+      propuesta.marcador = new maplibregl.Marker({ element: el }).setLngLat(e.lngLat).addTo(mapa);
+    }
+    propuesta.marcador.setLngLat(e.lngLat);
     $('propuesta-texto').textContent = t('prop_marcado');
     $('propuesta-detalle').hidden = false;
-  });
+    $('propuesta-enviar').disabled = false;
+  }
 
   function enviarPropuesta() {
     if (!propuesta || !propuesta.latlng) return;
@@ -344,52 +477,32 @@
   $('propuesta-enviar').addEventListener('click', enviarPropuesta);
   $('propuesta-cancelar').addEventListener('click', terminarPropuesta);
 
-  document.querySelector('.visor-ant').addEventListener('click', () => moverVisor(-1));
-  document.querySelector('.visor-sig').addEventListener('click', () => moverVisor(1));
-  document.querySelectorAll('[data-cerrar]').forEach((el) =>
-    el.addEventListener('click', () => cerrarCapa(el.closest('.capa').id)));
-
-  $('btn-acerca').addEventListener('click', () => { $('acerca').hidden = false; });
-
   document.addEventListener('keydown', (e) => {
-    if (!$('menu-idioma').hidden && e.key === 'Escape') {
-      cerrarMenuIdioma();
-      $('btn-idioma').focus();
-    } else if (!$('visor').hidden) {
-      if (e.key === 'ArrowLeft') moverVisor(-1);
-      else if (e.key === 'ArrowRight') moverVisor(1);
-      else if (e.key === 'Escape') cerrarCapa('visor');
-    } else if (!$('acerca').hidden && e.key === 'Escape') {
-      cerrarCapa('acerca');
-    } else if (propuesta && e.key === 'Escape') {
-      terminarPropuesta();
-    } else if (!$('panel').hidden && e.key === 'Escape') {
-      cerrarPanel();
-    }
+    if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
+    if (propuesta) terminarPropuesta();
+    else cerrarPanel();
   });
+
+  // ---------- Medidas que dependen de la pantalla ----------
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty('--alto-tiempo', $('tiempo').offsetHeight + 'px');
+  }).observe($('tiempo'));
+  ancho.addEventListener('change', () => { if (mapa) repartir(); });
 
   // ---------- Enlaces directos (#lugar=… / #foto=…) ----------
   window.addEventListener('hashchange', () => { if (fotos.length) leerEnlace(); });
   function leerEnlace() {
-    const h = decodeURIComponent(location.hash.slice(1));
-    if (h.startsWith('lugar=')) {
-      const k = h.slice(6);
-      if (lugares.has(k)) {
-        const l = lugares.get(k);
-        mapa.setView([l.lat, l.lng], Math.max(mapa.getZoom(), 16));
-        abrirLugar(k, true);
-      }
-    } else if (h.startsWith('foto=')) {
-      const f = fotos.find((x) => String(x.id) === h.slice(5));
-      if (f) {
-        $('filtro-decada').value = '';
-        pintar();
-        const k = clave(f.lat, f.lng);
-        mapa.setView([f.lat, f.lng], Math.max(mapa.getZoom(), 16));
-        abrirLugar(k, true);
-        const l = lugares.get(k);
-        abrirVisor(l.fotos, l.fotos.indexOf(f));
-      }
-    }
+    let h = '';
+    try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+    const id = h.startsWith('foto=') ? h.slice(5) : null;
+    const f = id && fotos.find((x) => String(x.id) === id);
+    const k = f ? clave(f.lat, f.lng) : h.startsWith('lugar=') ? h.slice(6) : null;
+    if (!k) return;
+    if (epoca) { epoca = ''; pintar(); }
+    const l = lugares.get(k);
+    if (!l) return;
+    abrirLugar(k, true);
+    centrar(l, 15);
+    if (f) abrirVisor(l.fotos, l.fotos.indexOf(f));
   }
 })();

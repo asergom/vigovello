@@ -32,6 +32,7 @@
 
   const T = {
     es: {
+      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'Tu navegador no puede mostrar el mapa.',
       titulo_pagina: 'VigoVello · El Vigo de antes en el mapa',
       meta_desc: 'Mapa de fotografías históricas de Vigo: recorre la ciudad de antes calle a calle.',
       subtitulo: 'La ciudad de antes, en su sitio',
@@ -62,11 +63,12 @@
       ley_conocida: 'Ubicación conocida', ley_sin: 'Sin confirmar',
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
-        '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada punto del mapa es un lugar: púlsalo para ver las imágenes tomadas allí.</p>' +
+        '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello no almacena ninguna fotografía: es un visor. Cada imagen se carga desde la web donde está alojada, que se indica junto a la foto con su autor y licencia. Solo se usan imágenes de dominio público o con licencia libre.</p>' +
-        '<p>Las fotos con el punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
+        '<p>Las fotos con el borde discontinuo no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
     },
     gl: {
+      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
       titulo_pagina: 'VigoVello · O Vigo de antes no mapa',
       meta_desc: 'Mapa de fotografías históricas de Vigo: percorre a cidade de antes rúa a rúa.',
       subtitulo: 'A cidade de antes, no seu sitio',
@@ -97,11 +99,12 @@
       ley_conocida: 'Localización coñecida', ley_sin: 'Sen confirmar',
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
-        '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada punto do mapa é un lugar: prémeo para ver as imaxes tomadas alí.</p>' +
+        '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello non almacena ningunha fotografía: é un visor. Cada imaxe cárgase dende a web onde está aloxada, que se indica xunto á foto co seu autor e licenza. Só se usan imaxes de dominio público ou con licenza libre.</p>' +
-        '<p>As fotos co punto oco non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
+        '<p>As fotos co bordo descontinuo non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
     },
     en: {
+      ver_todas: 'Show all', antes: 'Earlier', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
       titulo_pagina: 'VigoVello · Old Vigo on the map',
       meta_desc: 'A map of historical photographs of Vigo: explore the old city street by street.',
       subtitulo: 'The city of old, in its place',
@@ -132,11 +135,12 @@
       ley_conocida: 'Known location', ley_sin: 'Unconfirmed',
       acerca_titulo: 'About VigoVello',
       acerca_html:
-        '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each point on the map is a place: click it to see the images taken there.</p>' +
+        '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello does not store any photographs: it is a viewer. Each image is loaded from the website where it is hosted, shown next to the photo with its author and licence. Only public-domain or freely licensed images are used.</p>' +
-        '<p>Photos with a hollow point do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
+        '<p>Photos with a dashed border do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
     },
     pt: {
+      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
       titulo_pagina: 'VigoVello · A Vigo de antigamente no mapa',
       meta_desc: 'Mapa de fotografias históricas de Vigo: percorra a cidade de antigamente rua a rua.',
       subtitulo: 'A cidade de antigamente, no seu lugar',
@@ -167,11 +171,12 @@
       ley_conocida: 'Localização conhecida', ley_sin: 'Por confirmar',
       acerca_titulo: 'Sobre o VigoVello',
       acerca_html:
-        '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada ponto do mapa é um local: clique nele para ver as imagens tiradas ali.</p>' +
+        '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello não armazena nenhuma fotografia: é um visualizador. Cada imagem é carregada a partir do site onde está alojada, indicado junto à foto com o seu autor e licença. Só se usam imagens de domínio público ou com licença livre.</p>' +
-        '<p>As fotos com o ponto vazio não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
+        '<p>As fotos com a margem tracejada não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
     },
     fr: {
+      ver_todas: 'Tout voir', antes: 'Avant', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
       titulo_pagina: 'VigoVello · Le Vigo d’autrefois sur la carte',
       meta_desc: 'Carte de photographies historiques de Vigo : parcourez la ville d’autrefois rue par rue.',
       subtitulo: 'La ville d’autrefois, à sa place',
@@ -202,9 +207,9 @@
       ley_conocida: 'Emplacement connu', ley_sin: 'Non confirmé',
       acerca_titulo: 'À propos de VigoVello',
       acerca_html:
-        '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque point de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
+        '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello ne stocke aucune photographie : c’est une visionneuse. Chaque image est chargée depuis le site qui l’héberge, indiqué à côté de la photo avec son auteur et sa licence. Seules des images du domaine public ou sous licence libre sont utilisées.</p>' +
-        '<p>Les photos au point creux n’ont pas d’emplacement confirmé. Si vous savez où elles ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
+        '<p>Les photos au bord en pointillés n’ont pas d’emplacement confirmé. Si vous savez où elles ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
     }
   };
 
