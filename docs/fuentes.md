@@ -13,7 +13,7 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | Nationaal Archief | Una foto del Mundial 82, pendiente de subir a Commons. |
 | Royal Museums Greenwich (31/10/2026) | 12 fichas. Falta la dirección de las imágenes: pide crear un usuario. |
 | PK Porthcurno (31/10/2026) | Parcial. 2 fotos preparadas. Desde la sesión solo se abren las fichas cuyo enlace pasa el usuario. |
-| Internet Archive (23/12/2026) | 2 imágenes en el mapa y 3 dudosas (`CANDIDATAS.md`, 9), todas de libros de viajes. Mirados: Hartley 1911, Wigram 1906, Wood 1910, «The Story of Santiago» 1912, Meakin 1909, Bell 1922, búsquedas de imágenes con «Vigo» y las postales Tuck de la Newberry. «Viaje de SS. MM. y AA.» (1860) y Taboada (1840): sin mirar sus láminas. El 24/12/2026 se repitió la búsqueda con otras palabras: solo medallas de Rande, un cuadro de 1930 y dos postales de 1968 con derechos; nada publicable. Los libros no se pueden abrir desde la sesión, porque sus servidores de descarga no están permitidos. |
+| Internet Archive (23/12/2026) | 2 imágenes en el mapa y 3 dudosas (`CANDIDATAS.md`, 9), todas de libros de viajes. Mirados: Hartley 1911, Wigram 1906, Wood 1910, «The Story of Santiago» 1912, Meakin 1909, Bell 1922, búsquedas de imágenes con «Vigo» y las postales Tuck de la Newberry. Taboada (1840): sin mirar sus láminas. El 24/12/2026 se repitió la búsqueda con otras palabras: solo medallas de Rande, un cuadro de 1930 y dos postales de 1968 con derechos; nada publicable. Más tarde, esa noche, se encontró cómo leer los libros desde la sesión: el texto en `https://archive.org/stream/<ID>/<ID>_djvu.txt`, las páginas en `https://iiif.archive.org/iiif/3/<ID>/manifest.json` y la búsqueda dentro de todos los libros en `https://archive.org/services/search/beta/page_production/` (`service_backend=fts`, muy lenta). Mirados los pies de foto con «Vigo» de unos 735 libros de viajes de 1890 a 1932: 2 fotos nuevas de J. Harris Stone (*The English Illustrated Magazine*, noviembre de 1910) preparadas en la segunda tanda; 10 de Calvert (1911) y otras, en `CANDIDATAS.md`, 12. Sin fotos de Vigo útiles: Murguía «Galicia» (1888), Rada «Viaje de SS. MM. y AA.» (1860), Grandmontagne (1922), Insua (1889), revista *Galicia* de Montevideo (1929-1930). |
 | Biblioteca Nacional de España, a través de Europeana (23/12/2026) | 129 fichas con «Vigo»: 6 en el mapa; el resto, en `CANDIDATAS.md`, 10. Su web rechaza programas (y su `robots.txt` lo pide): no insistir. Las imágenes se enlazan con `https://bdh-rd.bne.es/pdf.raw?query=id:<número>&page=1&jpeg=true`; el usuario confirmó que se ven. |
 | Galiciana, Arquivo Dixital, a través de Europeana (24/12/2026) | 229 fichas con «Vigo» miradas; 204 preparadas: 79 aéreas (1961–1977), 52 de h. 1960, 51 de Loty (h. 1928) y 22 postales. CC BY-NC-ND 4.0: necesita el sí del usuario para esta fuente. Si se le piden muchas imágenes seguidas, contesta con una página de control en vez de la foto; la web usa entonces la copia de 400 px de Europeana. |
 | Royal Museums Greenwich, a través de Europeana (24/12/2026) | 9 grabados y dibujos preparados, con la copia de 400 px de Europeana. Las fotos de los años 30 no están en Europeana. |
@@ -23,10 +23,13 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | CSIC (Simurg), a través de Europeana (24/12/2026) | Solo dudosas: Ksado, Lladó y otros (`CANDIDATAS.md`, 11). |
 | Library of Congress | No accesible desde la sesión; sin resultados. |
 | Flickr, Finna, Gallica, Openverse, DigitaltMuseum, Atopo, Centro Português de Fotografia, E-Pics, Nationaal Archief, Nasjonalbiblioteket (24/12/2026) | No se abren desde la sesión o no dan resultados útiles. No insistir. |
+| Alrededores de Vigo en Galiciana, Arquivo Dixital, BNE y Memòria Digital de Catalunya, a través de Europeana (24/12/2026) | 157 fotos preparadas en la segunda tanda: Baiona 67, Redondela 39, Nigrán 23, Cangas y Moaña 16, Arcade, Soutomaior y O Porriño 10, y 2 de Vigo. Quedan agotadas para Vigo y la ría. |
+| Imperial War Museums, Historic England, The National Archives, docutren, Museo del Ferrocarril, IGN, Biblioteca Virtual de Defensa, Biblioteca Municipal de Angers, Trove, Digital NZ, Metropolitan Museum (24/12/2026) | No se abren desde la sesión: hace falta que el usuario permita la web. Lo que interesa de cada una, en `CANDIDATAS.md`, 12. |
+| Fotografía Patrimonial de Chile, «Vigo» (1913) | Todos los derechos reservados: descartada. |
 
 ## Sin revisar
 
-Imperial War Museums, Historic England y The National Archives.
+Las webs que aún no se abren desde la sesión: `CANDIDATAS.md`, 12.
 
 ## Colecciones localizadas
 

@@ -148,6 +148,27 @@ Ninguna se publica mientras no se aclare.
 
 Las fotos de Albert F. Calvert (apartado 9) quedan libres el 1/1/2027.
 
+## 12. Segunda búsqueda nocturna (24/12/2026)
+
+Ninguna se publica mientras no se resuelva lo que falta.
+
+| Qué es | Dónde | Qué falta |
+|---|---|---|
+| **10 fotos de Vigo de hacia 1910** (Berbés, la Alameda, Puerta del Sol, el puerto, vistas generales) | «Spain», de Albert F. Calvert (1911): [ficha](https://archive.org/details/spain0000albe), láminas anterior y posterior a la página 180 | Calvert murió en 1946: libres el **1/1/2027** si las hizo él. El libro no dice de quién es cada una; en otros suyos avisa de que también usó fotógrafos contratados. |
+| Las fotos más antiguas de la ría (1870, rescate de los galeones de Rande), atribuidas a Henri Durand-Brager (†1879) | Biblioteca Municipal de Angers, commulysse.angers.fr | Permitir la web y leer sus condiciones. Por antigüedad son de dominio público. |
+| Unas 24 fotos estereoscópicas de Vigo de 1900, de Aurélio Paz dos Reis (†1931) | Centro Português de Fotografia, PT-CPF-APR-001-001-002258 y siguientes | Permitir digitarq.cpf.arquivos.pt y leer sus condiciones. |
+| Fotos aéreas históricas (vuelos de 1945 y 1956) | Instituto Geográfico Nacional, CC BY 4.0 | Permitir ign.es y ver si se pueden enlazar. |
+| Barcos y Vigo en archivos militares | Biblioteca Virtual de Defensa | Permitir la web. |
+| Más de 20 fotos de Vigo de Ruth Matilda Anderson (†1983), 1924-1928 | Hispanic Society of America | Pedir permiso. |
+| Unas 40 fotos de tranvías de Vigo (1966, 1968 y 1973), de José A. Tartajo | Blog Electrovía | Saber qué licencia Creative Commons usa. |
+| 4 fotos de Vigo de W. E. Barr | *Photo-Era*, julio de 1931: [ficha](https://archive.org/details/sim_photo-era-magazine-the-american-journal-of-photography_1931-07_67_1) | Fecha de muerte del autor. |
+| 2 grabados: el lazareto de San Simón y el puerto | «A winter cruise in summer seas» (Atchison, 1891): [ficha](https://archive.org/details/wintercruiseinsu00atch), páginas 337 y 339 | Fecha de muerte del ilustrador. |
+| Una lámina de Vigo | «Picturesque Spain», de Kurt Hielscher (†1948), página 303 | Libre el 1/1/2029. |
+| Estación de Redondela (55318, 36463) y San Simón (55722, 54426, 39923, 36376, 36268), de Blasi i Vallespinosa (†1951) | Memòria Digital de Catalunya | Libres el 1/1/2032. |
+| III Congreso Patronal en San Simón, 1921 | Galiciana, 490808 | De Pacheco (†1954): derechos vivos. |
+| Baiona (11), Playa América, Moaña, O Porriño (2) y Redondela, de Ksado (†1972) | CSIC, Simurg | Derechos vivos. |
+| 33 fotos de Vigo de Otto Wunderlich (†1975) | IPCE | Derechos vivos. |
+
 ## Descartadas
 
 | Foto | Motivo |

@@ -276,7 +276,17 @@
     'Convento de San Francisco': { es: 'Convento de San Francisco', gl: 'Convento de San Francisco', en: 'Convent of San Francisco', pt: 'Convento de San Francisco', fr: 'Couvent de San Francisco' },
     'Edificio de la Mala Real Inglesa': { es: 'Edificio de la Mala Real Inglesa', gl: 'Edificio da Mala Real Inglesa', en: 'Royal Mail Lines building', pt: 'Edifício da Mala Real Inglesa', fr: 'Immeuble de la Royal Mail' },
     'Playas de Vigo': { es: 'Playas de Vigo', gl: 'Praias de Vigo', en: 'Vigo beaches', pt: 'Praias de Vigo', fr: 'Plages de Vigo' },
-    'Fondo de la ría': { es: 'Fondo de la ría', gl: 'Fondo da ría', en: 'Head of the estuary', pt: 'Fundo da ria', fr: 'Fond de la ria' }
+    'Fondo de la ría': { es: 'Fondo de la ría', gl: 'Fondo da ría', en: 'Head of the estuary', pt: 'Fundo da ria', fr: 'Fond de la ria' },
+    'Estación de Redondela': { es: 'Estación de Redondela', gl: 'Estación de Redondela', en: 'Redondela station', pt: 'Estação de Redondela', fr: 'Gare de Redondela' },
+    'Praia de Cesantes': { es: 'Playa de Cesantes', gl: 'Praia de Cesantes', en: 'Cesantes beach', pt: 'Praia de Cesantes', fr: 'Plage de Cesantes' },
+    'Ría de Aldán': { es: 'Ría de Aldán', gl: 'Ría de Aldán', en: 'Aldán inlet', pt: 'Ria de Aldán', fr: 'Ria d’Aldán' },
+    'Praia América': { es: 'Playa América', gl: 'Praia América', en: 'Praia América', pt: 'Praia América', fr: 'Playa América' },
+    'Templo Votivo do Mar': { es: 'Templo Votivo del Mar', gl: 'Templo Votivo do Mar', en: 'Votive Temple of the Sea', pt: 'Templo Votivo do Mar', fr: 'Temple votif de la Mer' },
+    'Praia de Patos': { es: 'Playa de Patos', gl: 'Praia de Patos', en: 'Patos beach', pt: 'Praia de Patos', fr: 'Plage de Patos' },
+    'Castelo de Monterreal': { es: 'Castillo de Monterreal', gl: 'Castelo de Monterreal', en: 'Monterreal Castle', pt: 'Castelo de Monterreal', fr: 'Château de Monterreal' },
+    'Praia da Concheira': { es: 'Playa de A Concheira', gl: 'Praia da Concheira', en: 'A Concheira beach', pt: 'Praia da Concheira', fr: 'Plage d’A Concheira' },
+    'Virxe da Rocha': { es: 'Virgen de la Roca', gl: 'Virxe da Rocha', en: 'Virgin of the Rock', pt: 'Virgem da Rocha', fr: 'Vierge de la Roche' },
+    'Castelo de Soutomaior': { es: 'Castillo de Soutomaior', gl: 'Castelo de Soutomaior', en: 'Soutomaior Castle', pt: 'Castelo de Soutomaior', fr: 'Château de Soutomaior' }
   };
 
   const CLAVE = 'vigovello-idioma';
