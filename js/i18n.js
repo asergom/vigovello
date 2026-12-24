@@ -289,6 +289,7 @@
     'Castelo de Soutomaior': { es: 'Castillo de Soutomaior', gl: 'Castelo de Soutomaior', en: 'Soutomaior Castle', pt: 'Castelo de Soutomaior', fr: 'Château de Soutomaior' },
     'Camino de Circunvalación': { es: 'Camino de Circunvalación', gl: 'Camiño de Circunvalación', en: 'Circunvalación road', pt: 'Caminho de Circunvalación', fr: 'Chemin de Circunvalación' },
     'Ensenada de San Simón': { es: 'Ensenada de San Simón', gl: 'Enseada de San Simón', en: 'San Simón cove', pt: 'Enseada de San Simón', fr: 'Anse de San Simón' },
+    'Rúa de Luis Taboada': { es: 'Calle de Luis Taboada', gl: 'Rúa de Luis Taboada', en: 'Rúa de Luis Taboada', pt: 'Rua de Luis Taboada', fr: 'Rue Luis Taboada' },
     'Praia de San Sebastián': { es: 'Playa de San Sebastián', gl: 'Praia de San Sebastián', en: 'San Sebastián beach', pt: 'Praia de San Sebastián', fr: 'Plage de San Sebastián' },
     'Escola de Artes e Oficios': { es: 'Escuela de Artes y Oficios', gl: 'Escola de Artes e Oficios', en: 'School of Arts and Crafts', pt: 'Escola de Artes e Ofícios', fr: 'École des Arts et Métiers' },
     'Banco de Vigo': { es: 'Banco de Vigo', gl: 'Banco de Vigo', en: 'Bank of Vigo', pt: 'Banco de Vigo', fr: 'Banque de Vigo' },

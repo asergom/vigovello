@@ -34794,6 +34794,580 @@
      "descripcion": "Gravure d’après une photo, publiée dans La Ilustración Española y Americana en 1886. Elle fut financée par le comte de Baiona, Manuel Misa."
     }
    }
+  },
+  {
+   "id": "ia-iln-escuadra-1872",
+   "titulo": "La escuadra inglesa del Canal ante Vigo (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1872,
+   "aproximada": false,
+   "descripcion": "Al fondo, el Castro y la ciudad. Publicado en The Illustrated London News el 23 de marzo de 1872.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/iln-escuadra-1872.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/iln-escuadra-1872-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/sim_illustrated-london-news_1872-03-23_60_1698%2Fsim_illustrated-london-news_1872-03-23_60_1698_jp2.zip%2Fsim_illustrated-london-news_1872-03-23_60_1698_jp2%2Fsim_illustrated-london-news_1872-03-23_60_1698_0008.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "The Illustrated London News · Internet Archive",
+   "url_fuente": "https://archive.org/details/sim_illustrated-london-news_1872-03-23_60_1698/page/n8/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La escuadra inglesa del Canal ante Vigo (grabado)",
+     "descripcion": "Al fondo, el Castro y la ciudad. Publicado en The Illustrated London News el 23 de marzo de 1872."
+    },
+    "gl": {
+     "titulo": "A escuadra inglesa da Canle ante Vigo (gravado)",
+     "descripcion": "Ao fondo, o Castro e a cidade. Publicado en The Illustrated London News o 23 de marzo de 1872."
+    },
+    "en": {
+     "titulo": "The British Channel Squadron off Vigo (engraving)",
+     "descripcion": "O Castro hill and the town in the background. Published in The Illustrated London News on 23 March 1872."
+    },
+    "pt": {
+     "titulo": "A esquadra inglesa do Canal diante de Vigo (gravura)",
+     "descripcion": "Ao fundo, o Castro e a cidade. Publicada em The Illustrated London News a 23 de março de 1872."
+    },
+    "fr": {
+     "titulo": "L’escadre anglaise de la Manche devant Vigo (gravure)",
+     "descripcion": "Au fond, le Castro et la ville. Publiée dans The Illustrated London News le 23 mars 1872."
+    }
+   }
+  },
+  {
+   "id": "ia-iln-regata-1874",
+   "titulo": "Regata de la escuadra inglesa en Vigo (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1874,
+   "aproximada": false,
+   "descripcion": "Se corrió entre el 31 de diciembre de 1873 y el 3 de enero de 1874. Dibujo de un maquinista del buque Agincourt.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/iln-regata-1874.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/iln-regata-1874-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/sim_illustrated-london-news_1874-01-24_64_1796%2Fsim_illustrated-london-news_1874-01-24_64_1796_jp2.zip%2Fsim_illustrated-london-news_1874-01-24_64_1796_jp2%2Fsim_illustrated-london-news_1874-01-24_64_1796_0020.jp2/full/max/0/default.jpg",
+   "autor": "G. H. Weekes (dibujo)",
+   "fuente": "The Illustrated London News · Internet Archive",
+   "url_fuente": "https://archive.org/details/sim_illustrated-london-news_1874-01-24_64_1796/page/n20/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Regata de la escuadra inglesa en Vigo (grabado)",
+     "descripcion": "Se corrió entre el 31 de diciembre de 1873 y el 3 de enero de 1874. Dibujo de un maquinista del buque Agincourt."
+    },
+    "gl": {
+     "titulo": "Regata da escuadra inglesa en Vigo (gravado)",
+     "descripcion": "Correuse entre o 31 de decembro de 1873 e o 3 de xaneiro de 1874. Debuxo dun maquinista do buque Agincourt."
+    },
+    "en": {
+     "titulo": "Regatta of the British fleet at Vigo (engraving)",
+     "descripcion": "Held from 31 December 1873 to 3 January 1874. Sketch by an engineer of HMS Agincourt."
+    },
+    "pt": {
+     "titulo": "Regata da esquadra inglesa em Vigo (gravura)",
+     "descripcion": "Realizou-se entre 31 de dezembro de 1873 e 3 de janeiro de 1874. Desenho de um maquinista do navio Agincourt."
+    },
+    "fr": {
+     "titulo": "Régate de l’escadre anglaise à Vigo (gravure)",
+     "descripcion": "Disputée du 31 décembre 1873 au 3 janvier 1874. Dessin d’un mécanicien du navire Agincourt."
+    }
+   }
+  },
+  {
+   "id": "ia-graphic-regata-1874",
+   "titulo": "La lancha del Sultan gana la copa del almirante (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1874,
+   "aproximada": false,
+   "descripcion": "Regata de la escuadra inglesa del Canal en Vigo. Publicado en The Graphic el 21 de febrero de 1874.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/graphic-regata-1874.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/graphic-regata-1874-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/dli.venugopal.841%2F583_jp2.tar%2F583_jp2%2F583_0185.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "The Graphic · Internet Archive",
+   "url_fuente": "https://archive.org/details/dli.venugopal.841/page/n185/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La lancha del Sultan gana la copa del almirante (grabado)",
+     "descripcion": "Regata de la escuadra inglesa del Canal en Vigo. Publicado en The Graphic el 21 de febrero de 1874."
+    },
+    "gl": {
+     "titulo": "A lancha do Sultan gaña a copa do almirante (gravado)",
+     "descripcion": "Regata da escuadra inglesa da Canle en Vigo. Publicado en The Graphic o 21 de febreiro de 1874."
+    },
+    "en": {
+     "titulo": "The pinnace of HMS Sultan wins the Admiral’s Cup (engraving)",
+     "descripcion": "Channel Fleet regatta at Vigo. Published in The Graphic on 21 February 1874."
+    },
+    "pt": {
+     "titulo": "A lancha do Sultan vence a taça do almirante (gravura)",
+     "descripcion": "Regata da esquadra inglesa do Canal em Vigo. Publicada em The Graphic a 21 de fevereiro de 1874."
+    },
+    "fr": {
+     "titulo": "La chaloupe du Sultan remporte la coupe de l’amiral (gravure)",
+     "descripcion": "Régate de l’escadre anglaise de la Manche à Vigo. Publiée dans The Graphic le 21 février 1874."
+    }
+   }
+  },
+  {
+   "id": "ia-nai-vigo-1899",
+   "titulo": "Vigo visto desde un barco inglés",
+   "lugar": "Vigo desde el mar",
+   "anio": 1899,
+   "aproximada": false,
+   "descripcion": "La revista decía que la escuadra del Canal visitaba mucho la ciudad. Foto publicada en junio de 1899.",
+   "lat": 42.2455,
+   "lng": -8.729,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/nai-vigo-1899.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/nai-vigo-1899-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/navyarmyillustratedvol8%2Fnavyarmyillustratedvol8_jp2.zip%2Fnavyarmyillustratedvol8_jp2%2Fnavyarmyillustratedvol8_0261.jp2/full/max/0/default.jpg",
+   "autor": "A. Debenham",
+   "fuente": "The Navy and Army Illustrated · Internet Archive",
+   "url_fuente": "https://archive.org/details/navyarmyillustratedvol8/page/n261/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vigo visto desde un barco inglés",
+     "descripcion": "La revista decía que la escuadra del Canal visitaba mucho la ciudad. Foto publicada en junio de 1899."
+    },
+    "gl": {
+     "titulo": "Vigo visto desde un barco inglés",
+     "descripcion": "A revista dicía que a escuadra da Canle visitaba moito a cidade. Foto publicada en xuño de 1899."
+    },
+    "en": {
+     "titulo": "Vigo seen from a British ship",
+     "descripcion": "The magazine said the Channel Squadron often visited the town. Photo published in June 1899."
+    },
+    "pt": {
+     "titulo": "Vigo visto de um navio inglês",
+     "descripcion": "A revista dizia que a esquadra do Canal visitava muito a cidade. Foto publicada em junho de 1899."
+    },
+    "fr": {
+     "titulo": "Vigo vu d’un navire anglais",
+     "descripcion": "Selon la revue, l’escadre de la Manche visitait souvent la ville. Photo publiée en juin 1899."
+    }
+   }
+  },
+  {
+   "id": "ia-nai-puente-1899",
+   "titulo": "Un puente viejo en las afueras de Vigo",
+   "lugar": "Vigo rural (zona orientativa)",
+   "anio": 1899,
+   "aproximada": false,
+   "descripcion": "Punto de encuentro de ciclistas y pescadores, según la revista. No dice qué puente es. Foto publicada en junio de 1899.",
+   "lat": 42.205,
+   "lng": -8.687,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://asergom.github.io/vigovello/fotos/nai-puente-1899.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/nai-puente-1899-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/navyarmyillustratedvol8%2Fnavyarmyillustratedvol8_jp2.zip%2Fnavyarmyillustratedvol8_jp2%2Fnavyarmyillustratedvol8_0261.jp2/full/max/0/default.jpg",
+   "autor": "A. Debenham",
+   "fuente": "The Navy and Army Illustrated · Internet Archive",
+   "url_fuente": "https://archive.org/details/navyarmyillustratedvol8/page/n261/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Un puente viejo en las afueras de Vigo",
+     "descripcion": "Punto de encuentro de ciclistas y pescadores, según la revista. No dice qué puente es. Foto publicada en junio de 1899."
+    },
+    "gl": {
+     "titulo": "Unha ponte vella nas aforas de Vigo",
+     "descripcion": "Punto de encontro de ciclistas e pescadores, segundo a revista. Non di que ponte é. Foto publicada en xuño de 1899."
+    },
+    "en": {
+     "titulo": "An old bridge outside Vigo",
+     "descripcion": "A meeting place for cyclists and anglers, says the magazine, which does not name the bridge. Published in June 1899."
+    },
+    "pt": {
+     "titulo": "Uma ponte velha nos arredores de Vigo",
+     "descripcion": "Ponto de encontro de ciclistas e pescadores, segundo a revista, que não diz que ponte é. Foto publicada em junho de 1899."
+    },
+    "fr": {
+     "titulo": "Un vieux pont aux environs de Vigo",
+     "descripcion": "Rendez-vous des cyclistes et des pêcheurs, selon la revue, qui ne nomme pas le pont. Photo publiée en juin 1899."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-principe-1901",
+   "titulo": "La calle del Príncipe engalanada",
+   "lugar": "Rúa do Príncipe",
+   "anio": 1901,
+   "aproximada": false,
+   "descripcion": "La diana durante la visita de más de dos mil excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901.",
+   "lat": 42.2366,
+   "lng": -8.7223,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-principe-1901.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-principe-1901-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_0011.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149/page/n11/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La calle del Príncipe engalanada",
+     "descripcion": "La diana durante la visita de más de dos mil excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901."
+    },
+    "gl": {
+     "titulo": "A rúa do Príncipe engalanada",
+     "descripcion": "A alborada durante a visita de máis de dous mil excursionistas portugueses. Publicada na revista arxentina Caras y Caretas en agosto de 1901."
+    },
+    "en": {
+     "titulo": "Calle del Príncipe decked with flags",
+     "descripcion": "Morning music during the visit of more than two thousand Portuguese day-trippers. Published in the Argentine magazine Caras y Caretas in August 1901."
+    },
+    "pt": {
+     "titulo": "A rua do Príncipe engalanada",
+     "descripcion": "A alvorada durante a visita de mais de dois mil excursionistas portugueses. Publicada na revista argentina Caras y Caretas em agosto de 1901."
+    },
+    "fr": {
+     "titulo": "La rue del Príncipe pavoisée",
+     "descripcion": "L’aubade lors de la visite de plus de deux mille excursionnistes portugais. Publiée dans la revue argentine Caras y Caretas en août 1901."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-romeria-1901",
+   "titulo": "Romería al Campo Grande, con el Castro al fondo",
+   "lugar": "Ladera del Castro",
+   "anio": 1901,
+   "aproximada": false,
+   "descripcion": "En honor de los excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901.",
+   "lat": 42.2315,
+   "lng": -8.7229,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-romeria-1901.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-romeria-1901-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_0011.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149/page/n11/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Romería al Campo Grande, con el Castro al fondo",
+     "descripcion": "En honor de los excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901."
+    },
+    "gl": {
+     "titulo": "Romaría ao Campo Grande, co Castro ao fondo",
+     "descripcion": "En honra dos excursionistas portugueses. Publicada na revista arxentina Caras y Caretas en agosto de 1901."
+    },
+    "en": {
+     "titulo": "Festival at Campo Grande, with O Castro behind",
+     "descripcion": "Held in honour of the Portuguese visitors. Published in the Argentine magazine Caras y Caretas in August 1901."
+    },
+    "pt": {
+     "titulo": "Romaria ao Campo Grande, com o Castro ao fundo",
+     "descripcion": "Em honra dos excursionistas portugueses. Publicada na revista argentina Caras y Caretas em agosto de 1901."
+    },
+    "fr": {
+     "titulo": "Fête au Campo Grande, avec le Castro au fond",
+     "descripcion": "En l’honneur des excursionnistes portugais. Publiée dans la revue argentine Caras y Caretas en août 1901."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-vapor-1901",
+   "titulo": "Un vapor lleva a las bandas portuguesas por la ría",
+   "lugar": "Ría de Vigo",
+   "anio": 1901,
+   "aproximada": false,
+   "descripcion": "Paseo por mar durante la visita de los excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-vapor-1901.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-vapor-1901-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_jp2%2FCaras_y_Caretas_Buenos_Aires_1901-08-10_N_149_0013.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1901-08-10_N_149/page/n13/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Un vapor lleva a las bandas portuguesas por la ría",
+     "descripcion": "Paseo por mar durante la visita de los excursionistas portugueses. Publicada en la revista argentina Caras y Caretas en agosto de 1901."
+    },
+    "gl": {
+     "titulo": "Un vapor leva as bandas portuguesas pola ría",
+     "descripcion": "Paseo por mar durante a visita dos excursionistas portugueses. Publicada na revista arxentina Caras y Caretas en agosto de 1901."
+    },
+    "en": {
+     "titulo": "A steamer carrying Portuguese bands around the ría",
+     "descripcion": "Boat trip during the visit of the Portuguese day-trippers. Published in the Argentine magazine Caras y Caretas in August 1901."
+    },
+    "pt": {
+     "titulo": "Um vapor leva as bandas portuguesas pela ria",
+     "descripcion": "Passeio por mar durante a visita dos excursionistas portugueses. Publicada na revista argentina Caras y Caretas em agosto de 1901."
+    },
+    "fr": {
+     "titulo": "Un vapeur promène les fanfares portugaises sur la ria",
+     "descripcion": "Promenade en mer lors de la visite des excursionnistes portugais. Publiée dans la revue argentine Caras y Caretas en août 1901."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-taboada-1904",
+   "titulo": "Banquete en honor del escritor Luis Taboada",
+   "lugar": "Casco Vello",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Vigo, su ciudad natal, homenajeó al autor festivo más popular de la época. Publicada en la revista argentina Caras y Caretas en octubre de 1904.",
+   "lat": 42.2386,
+   "lng": -8.7264,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-taboada-1904.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-taboada-1904-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1904-10-01_N_313%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_jp2%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_0009.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1904-10-01_N_313/page/n9/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Banquete en honor del escritor Luis Taboada",
+     "descripcion": "Vigo, su ciudad natal, homenajeó al autor festivo más popular de la época. Publicada en la revista argentina Caras y Caretas en octubre de 1904."
+    },
+    "gl": {
+     "titulo": "Banquete en honra do escritor Luis Taboada",
+     "descripcion": "Vigo, a súa cidade natal, homenaxeou o autor festivo máis popular da época. Publicada na revista arxentina Caras y Caretas en outubro de 1904."
+    },
+    "en": {
+     "titulo": "Banquet for the writer Luis Taboada",
+     "descripcion": "Vigo, his home town, honoured the most popular humorist of the day. Published in the Argentine magazine Caras y Caretas in October 1904."
+    },
+    "pt": {
+     "titulo": "Banquete em honra do escritor Luis Taboada",
+     "descripcion": "Vigo, a sua cidade natal, homenageou o autor humorístico mais popular da época. Publicada na revista argentina Caras y Caretas em outubro de 1904."
+    },
+    "fr": {
+     "titulo": "Banquet en l’honneur de l’écrivain Luis Taboada",
+     "descripcion": "Vigo, sa ville natale, rendit hommage à l’humoriste le plus populaire de l’époque. Publiée dans la revue argentine Caras y Caretas en octobre 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-placa-taboada",
+   "titulo": "La placa de la calle de Luis Taboada",
+   "lugar": "Rúa de Luis Taboada",
+   "anio": 1904,
+   "aproximada": false,
+   "descripcion": "Se pagó por suscripción popular. Publicada en la revista argentina Caras y Caretas en octubre de 1904.",
+   "lat": 42.2399,
+   "lng": -8.7229,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-placa-taboada.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-placa-taboada-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1904-10-01_N_313%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_jp2%2FCaras_y_Caretas_Buenos_Aires_1904-10-01_N_313_0009.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1904-10-01_N_313/page/n9/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La placa de la calle de Luis Taboada",
+     "descripcion": "Se pagó por suscripción popular. Publicada en la revista argentina Caras y Caretas en octubre de 1904."
+    },
+    "gl": {
+     "titulo": "A placa da rúa de Luis Taboada",
+     "descripcion": "Pagouse por subscrición popular. Publicada na revista arxentina Caras y Caretas en outubro de 1904."
+    },
+    "en": {
+     "titulo": "The Luis Taboada street sign",
+     "descripcion": "Paid for by public subscription. Published in the Argentine magazine Caras y Caretas in October 1904."
+    },
+    "pt": {
+     "titulo": "A placa da rua de Luis Taboada",
+     "descripcion": "Foi paga por subscrição popular. Publicada na revista argentina Caras y Caretas em outubro de 1904."
+    },
+    "fr": {
+     "titulo": "La plaque de la rue Luis Taboada",
+     "descripcion": "Elle fut payée par souscription populaire. Publiée dans la revue argentine Caras y Caretas en octobre 1904."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-repatriados-1906",
+   "titulo": "El monumento a los repatriados de Cuba, recién inaugurado",
+   "lugar": "Cemiterio de Pereiró",
+   "anio": 1906,
+   "aproximada": false,
+   "descripcion": "Recuerda a los soldados que volvieron de la guerra de Cuba y murieron en Vigo. Publicada en la revista argentina Caras y Caretas en diciembre de 1906.",
+   "lat": 42.20845,
+   "lng": -8.73343,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-repatriados-1906.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-repatriados-1906-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1906-12-08_N_427%2FCaras_y_Caretas_Buenos_Aires_1906-12-08_N_427_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1906-12-08_N_427_jp2%2FCaras_y_Caretas_Buenos_Aires_1906-12-08_N_427_0009.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1906-12-08_N_427/page/n9/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El monumento a los repatriados de Cuba, recién inaugurado",
+     "descripcion": "Recuerda a los soldados que volvieron de la guerra de Cuba y murieron en Vigo. Publicada en la revista argentina Caras y Caretas en diciembre de 1906."
+    },
+    "gl": {
+     "titulo": "O monumento aos repatriados de Cuba, acabado de inaugurar",
+     "descripcion": "Lembra os soldados que volveron da guerra de Cuba e morreron en Vigo. Publicada na revista arxentina Caras y Caretas en decembro de 1906."
+    },
+    "en": {
+     "titulo": "The monument to the soldiers brought home from Cuba, just unveiled",
+     "descripcion": "It remembers the soldiers who came back from the war in Cuba and died in Vigo. Published in the Argentine magazine Caras y Caretas in December 1906."
+    },
+    "pt": {
+     "titulo": "O monumento aos repatriados de Cuba, recém-inaugurado",
+     "descripcion": "Recorda os soldados que voltaram da guerra de Cuba e morreram em Vigo. Publicada na revista argentina Caras y Caretas em dezembro de 1906."
+    },
+    "fr": {
+     "titulo": "Le monument aux rapatriés de Cuba, tout juste inauguré",
+     "descripcion": "Il rappelle les soldats revenus de la guerre de Cuba et morts à Vigo. Publiée dans la revue argentine Caras y Caretas en décembre 1906."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-varela-1907",
+   "titulo": "Banquete en el Hotel Continental",
+   "lugar": "A Laxe",
+   "anio": 1907,
+   "aproximada": false,
+   "descripcion": "Los periodistas de Vigo reciben al periodista argentino Luis Varela. Publicada en la revista argentina Caras y Caretas en septiembre de 1907.",
+   "lat": 42.2403,
+   "lng": -8.7269,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-varela-1907.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-varela-1907-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1907-09-14_N_467%2FCaras_y_Caretas_Buenos_Aires_1907-09-14_N_467_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1907-09-14_N_467_jp2%2FCaras_y_Caretas_Buenos_Aires_1907-09-14_N_467_0003.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1907-09-14_N_467/page/n3/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Banquete en el Hotel Continental",
+     "descripcion": "Los periodistas de Vigo reciben al periodista argentino Luis Varela. Publicada en la revista argentina Caras y Caretas en septiembre de 1907."
+    },
+    "gl": {
+     "titulo": "Banquete no Hotel Continental",
+     "descripcion": "Os xornalistas de Vigo reciben o xornalista arxentino Luis Varela. Publicada na revista arxentina Caras y Caretas en setembro de 1907."
+    },
+    "en": {
+     "titulo": "Banquet at the Hotel Continental",
+     "descripcion": "The journalists of Vigo welcome their Argentine colleague Luis Varela. Published in the Argentine magazine Caras y Caretas in September 1907."
+    },
+    "pt": {
+     "titulo": "Banquete no Hotel Continental",
+     "descripcion": "Os jornalistas de Vigo recebem o jornalista argentino Luis Varela. Publicada na revista argentina Caras y Caretas em setembro de 1907."
+    },
+    "fr": {
+     "titulo": "Banquet à l’hôtel Continental",
+     "descripcion": "Les journalistes de Vigo reçoivent leur confrère argentin Luis Varela. Publiée dans la revue argentine Caras y Caretas en septembre 1907."
+    }
+   }
+  },
+  {
+   "id": "ia-jousset-bahia",
+   "titulo": "La bahía de Vigo desde el Castro",
+   "lugar": "Vista general desde el Castro",
+   "anio": 1912,
+   "aproximada": true,
+   "descripcion": "Foto publicada hacia 1912 en un libro francés de Paul Jousset; puede ser de años antes.",
+   "lat": 42.2336,
+   "lng": -8.7233,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/jousset-bahia.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/jousset-bahia-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/LEspagneEtLePortugal%2FL%27Espagne-Et-Le-Portugal_jp2.zip%2FL%27Espagne-Et-Le-Portugal_jp2%2FL%27Espagne-Et-Le-Portugal_0262.jp2/full/max/0/default.jpg",
+   "autor": "Hauser y Menet",
+   "fuente": "L’Espagne et le Portugal · Internet Archive",
+   "url_fuente": "https://archive.org/details/LEspagneEtLePortugal/page/n262/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La bahía de Vigo desde el Castro",
+     "descripcion": "Foto publicada hacia 1912 en un libro francés de Paul Jousset; puede ser de años antes."
+    },
+    "gl": {
+     "titulo": "A baía de Vigo desde o Castro",
+     "descripcion": "Foto publicada cara a 1912 nun libro francés de Paul Jousset; pode ser de anos antes."
+    },
+    "en": {
+     "titulo": "Vigo bay from O Castro hill",
+     "descripcion": "Published about 1912 in a French book by Paul Jousset; it may be some years older."
+    },
+    "pt": {
+     "titulo": "A baía de Vigo vista do Castro",
+     "descripcion": "Foto publicada por volta de 1912 num livro francês de Paul Jousset; pode ser de anos antes."
+    },
+    "fr": {
+     "titulo": "La baie de Vigo vue du Castro",
+     "descripcion": "Photo publiée vers 1912 dans un livre français de Paul Jousset ; elle peut être plus ancienne."
+    }
+   }
+  },
+  {
+   "id": "ia-cyc-singerman-1926",
+   "titulo": "La actriz Berta Singerman en el Castro",
+   "lugar": "Monte do Castro",
+   "anio": 1926,
+   "aproximada": false,
+   "descripcion": "La recitadora argentina visitó Vigo en marzo de 1926. La acompaña el representante consular de su país. Publicada en la revista argentina Caras y Caretas en junio de 1926.",
+   "lat": 42.2335,
+   "lng": -8.7245,
+   "ubicacion": "aproximada",
+   "imagen": "https://asergom.github.io/vigovello/fotos/cyc-singerman-1926.jpg",
+   "miniatura": "https://asergom.github.io/vigovello/fotos/cyc-singerman-1926-mini.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/Caras_y_Caretas_Buenos_Aires_1926-06-12_N_1445%2FCaras_y_Caretas_Buenos_Aires_1926-06-12_N_1445_jp2.zip%2FCaras_y_Caretas_Buenos_Aires_1926-06-12_N_1445_jp2%2FCaras_y_Caretas_Buenos_Aires_1926-06-12_N_1445_0055.jp2/full/max/0/default.jpg",
+   "autor": null,
+   "fuente": "Caras y Caretas · Internet Archive",
+   "url_fuente": "https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1926-06-12_N_1445/page/n55/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La actriz Berta Singerman en el Castro",
+     "descripcion": "La recitadora argentina visitó Vigo en marzo de 1926. La acompaña el representante consular de su país. Publicada en la revista argentina Caras y Caretas en junio de 1926."
+    },
+    "gl": {
+     "titulo": "A actriz Berta Singerman no Castro",
+     "descripcion": "A recitadora arxentina visitou Vigo en marzo de 1926. Acompáñaa o representante consular do seu país. Publicada na revista arxentina Caras y Caretas en xuño de 1926."
+    },
+    "en": {
+     "titulo": "The actress Berta Singerman on O Castro hill",
+     "descripcion": "The Argentine reciter visited Vigo in March 1926. With her is her country’s consular representative. Published in the Argentine magazine Caras y Caretas in June 1926."
+    },
+    "pt": {
+     "titulo": "A atriz Berta Singerman no Castro",
+     "descripcion": "A declamadora argentina visitou Vigo em março de 1926. Acompanha-a o representante consular do seu país. Publicada na revista argentina Caras y Caretas em junho de 1926."
+    },
+    "fr": {
+     "titulo": "L’actrice Berta Singerman au Castro",
+     "descripcion": "La récitante argentine visita Vigo en mars 1926. Le représentant consulaire de son pays l’accompagne. Publiée dans la revue argentine Caras y Caretas en juin 1926."
+    }
+   }
   }
  ]
 }

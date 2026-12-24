@@ -37,6 +37,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | Se corrige el punto de 34 lugares que estaban corridos en el mapa (unos 200 m la mayoría; Bouzas, Coia y A Guía, casi 1 km). Se mueven también las fotos nuevas de esos lugares, y Hospital Xeral y Pazo da Pastora, para que cada lugar tenga un solo punto. | Vigente |
 | 24/12/2026 | Segunda tanda nocturna (209 fotos: 44 de Vigo y 165 de los pueblos de la ría): no se publica por ahora. | Revocada el 24/12/2026 |
 | 24/12/2026 | Publicar la segunda tanda entera: 209 fotos. El mapa pasa a incluir los pueblos de la ría (Baiona, Nigrán, Redondela, Cangas, Moaña, Soutomaior y O Porriño). | Vigente |
+| 24/12/2026 | Publicar 14 imágenes de Vigo de revistas y libros antiguos (1872-1926, dominio público), con copia en `fotos/`. | Vigente |
 | 24/12/2026 | Se guarda en `fotos/` copia de otras 49 imágenes de Internet Archive (dominio público), porque su servicio falló esa noche. | Vigente |
 
 ## Descartado (no volver a proponer)
