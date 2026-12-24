@@ -65,6 +65,48 @@
     return img;
   }
 
+  // Aviso breve, abajo; se quita solo
+  let relojAviso = 0;
+  function avisar(texto) {
+    clearTimeout(relojAviso);
+    $('aviso').textContent = texto;
+    $('aviso').hidden = false;
+    relojAviso = setTimeout(() => { $('aviso').hidden = true; }, 6000);
+  }
+
+  // ---------- Cerca de mí ----------
+  // La posición solo se usa para mover el mapa: no se guarda ni se envía.
+  let botonCerca = null, marcaYo = null;
+  function crearBotonCerca() {
+    const caja = document.createElement('div');
+    caja.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    botonCerca = document.createElement('button');
+    botonCerca.type = 'button';
+    botonCerca.className = 'boton-cerca';
+    botonCerca.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="5.5"/><circle cx="10" cy="10" r="1.6" class="lleno"/><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3"/></svg>';
+    botonCerca.addEventListener('click', irCerca);
+    caja.appendChild(botonCerca);
+    return caja;
+  }
+  function irCerca() {
+    if (!navigator.geolocation) { avisar(t('cerca_error')); return; }
+    botonCerca.disabled = true;
+    navigator.geolocation.getCurrentPosition((p) => {
+      botonCerca.disabled = false;
+      const aqui = new maplibregl.LngLat(p.coords.longitude, p.coords.latitude);
+      if (aqui.distanceTo(new maplibregl.LngLat(C.centro[1], C.centro[0])) > 25000) { avisar(t('cerca_lejos')); return; }
+      if (!marcaYo) {
+        const el = document.createElement('div');
+        el.className = 'marca-yo';
+        marcaYo = new maplibregl.Marker({ element: el }).setLngLat(aqui).addTo(mapa);
+      }
+      marcaYo.setLngLat(aqui);
+      marcaYo.getElement().title = t('cerca_aqui');
+      cerrarPanel();
+      mapa.easeTo({ center: aqui, zoom: Math.max(mapa.getZoom(), 15.5) });
+    }, () => { botonCerca.disabled = false; avisar(t('cerca_error')); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 10000 });
+  }
+
   // ---------- Mapa ----------
   let mapa = null;
   const estiloListo = fetch(C.mapaEstilo).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
@@ -79,10 +121,16 @@
     });
     mapa.touchZoomRotate.disableRotation();
     mapa.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
+    mapa.addControl({ onAdd: crearBotonCerca, onRemove() {} }, 'bottom-right');
     if (ancho.matches) mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
     estiloListo
       .then((e) => mapa.setStyle(VVMapa.estilo(e, I.idioma), { diff: false }))
       .catch((e) => console.error('Error cargando el mapa base', e));
+    // En pantallas pequeñas los créditos del mapa se pliegan en su botón a los 5 segundos
+    if (!ancho.matches) setTimeout(() => {
+      const c = document.querySelector('.maplibregl-ctrl-attrib');
+      if (c) { c.classList.remove('maplibregl-compact-show'); c.removeAttribute('open'); }
+    }, 5000);
     mapa.on('zoom', repartir);
     mapa.on('click', marcarPropuesta);
   } catch (e) {
@@ -94,6 +142,9 @@
   function aplicarTextos() {
     document.documentElement.lang = I.idioma;
     document.title = t('titulo_pagina');
+    $('buscar-texto').placeholder = t('buscar_pista');
+    $('buscar-texto').setAttribute('aria-label', t('buscar'));
+    if (botonCerca) { botonCerca.title = t('cerca'); botonCerca.setAttribute('aria-label', t('cerca')); }
     document.querySelector('meta[name="description"]').content = t('meta_desc');
     document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
@@ -196,8 +247,9 @@
   // La foto que representa al lugar: mejor una fotografía que un grabado o una pintura.
   // Si no carga, se prueba con la siguiente (tres como mucho).
   function ponerPortada(p) {
+    const elegida = (f) => C.portadas.includes(f.id);
     const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
-    const lista = p.l.fotos.slice().sort((a, b) => dibujo(a) - dibujo(b)).slice(0, 3);
+    const lista = p.l.fotos.slice().sort((a, b) => elegida(b) - elegida(a) || dibujo(a) - dibujo(b)).slice(0, 3);
     (function probar() {
       const f = lista.shift();
       if (f) ponerImagen(p.el.firstChild, f, false, probar).alt = '';
@@ -359,6 +411,10 @@
 
     const aviso = f.ubicacion === 'sin_confirmar' ? t('ub_sin_confirmar') : f.ubicacion === 'aproximada' ? t('ub_aproximada') : '';
     $('visor-lugar').innerHTML = [f.lugar ? '<strong>' + escapar(I.lugar(f.lugar)) + '</strong>' : '', escapar(aviso)].filter(Boolean).join('<br>');
+    // Google Street View en ese punto. Solo si el lugar se conoce, aunque sea aproximado.
+    $('visor-hoy').hidden = sinConfirmar(f);
+    $('visor-hoy').href = 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=' + f.lat + ',' + f.lng;
+
     $('btn-proponer').classList.toggle('boton-claro', !sinConfirmar(f));
     $('btn-proponer').textContent = sinConfirmar(f) ? t('proponer') : t('proponer_otra');
 
@@ -411,6 +467,87 @@
   document.querySelectorAll('dialog').forEach((d) => d.addEventListener('click', (e) => {
     if (e.target === d || e.target.closest('[data-cerrar]')) d.close();
   }));
+
+  // ---------- Buscador ----------
+  const llano = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  let hallados = [], elegido = 0;
+
+  function buscar() {
+    const palabras = llano($('buscar-texto').value).split(/\s+/).filter(Boolean);
+    const vale = (texto) => palabras.every((p) => texto.includes(p));
+    // Los lugares se buscan por su nombre en el idioma elegido y por el original
+    const porLugar = new Map();
+    fotos.forEach((f) => {
+      const k = clave(f.lat, f.lng);
+      if (!porLugar.has(k)) porLugar.set(k, { nombres: new Set(), n: 0 });
+      const l = porLugar.get(k);
+      l.n++;
+      if (f.lugar) l.nombres.add(f.lugar);
+    });
+    const sitios = [];
+    porLugar.forEach((l, k) => l.nombres.forEach((nombre) => {
+      if (vale(llano(I.lugar(nombre) + ' ' + nombre))) sitios.push({ k, texto: I.lugar(nombre), dato: I.plural(l.n, 'foto', 'fotos'), n: l.n });
+    }));
+    sitios.sort((a, b) => (palabras.length ? llano(b.texto).startsWith(palabras[0]) - llano(a.texto).startsWith(palabras[0]) : 0) || b.n - a.n);
+    const sueltas = !palabras.length ? [] : fotos
+      .filter((f) => { const x = txt(f); return vale(llano(x.titulo + ' ' + x.descripcion + ' ' + (f.autor || '') + ' ' + (f.anio || ''))); })
+      .slice(0, 40).map((f) => ({ f, texto: txt(f).titulo, dato: textoFecha(f) }));
+    hallados = sitios.concat(sueltas);
+    elegido = 0;
+
+    const ul = $('buscar-lista');
+    ul.innerHTML = '';
+    const linea = (clase, texto, rol) => {
+      const li = document.createElement('li');
+      li.className = clase;
+      li.setAttribute('role', rol);
+      li.textContent = texto;
+      ul.appendChild(li);
+      return li;
+    };
+    hallados.forEach((h, i) => {
+      if (i === 0 && sitios.length) linea('buscar-grupo', t('grupo_lugares'), 'presentation');
+      if (i === sitios.length) linea('buscar-grupo', t('grupo_fotos'), 'presentation');
+      const li = linea('buscar-opcion', h.texto, 'option');
+      li.id = 'hallado-' + i;
+      const s = document.createElement('span');
+      s.textContent = h.dato;
+      li.appendChild(s);
+      li.addEventListener('click', () => irA(i));
+    });
+    if (!hallados.length) linea('buscar-nada', t('sin_resultados', $('buscar-texto').value.trim()), 'presentation');
+    ul.scrollTop = 0;
+    marcarElegido();
+  }
+
+  function marcarElegido() {
+    document.querySelectorAll('.buscar-opcion').forEach((li, i) => li.setAttribute('aria-selected', String(i === elegido)));
+    const li = $('hallado-' + elegido);
+    if (li) { $('buscar-texto').setAttribute('aria-activedescendant', li.id); li.scrollIntoView({ block: 'nearest' }); }
+    else $('buscar-texto').removeAttribute('aria-activedescendant');
+  }
+
+  function irA(i) {
+    const h = hallados[i];
+    if (!h) return;
+    $('buscador').close();
+    abrirEn(h.f ? clave(h.f.lat, h.f.lng) : h.k, h.f);
+  }
+
+  $('btn-buscar').addEventListener('click', () => {
+    $('buscar-texto').value = '';
+    $('buscador').showModal();
+    buscar();
+    $('buscar-texto').focus();
+  });
+  $('buscar-texto').addEventListener('input', buscar);
+  $('buscar-texto').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); irA(elegido); }
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    elegido = Math.max(0, Math.min(hallados.length - 1, elegido + (e.key === 'ArrowDown' ? 1 : -1)));
+    marcarElegido();
+  });
 
   // ---------- Propuestas de ubicación ----------
   // El visitante marca un punto y se abre una propuesta (issue) en GitHub para validarla.
@@ -497,11 +634,16 @@
     const id = h.startsWith('foto=') ? h.slice(5) : null;
     const f = id && fotos.find((x) => String(x.id) === id);
     const k = f ? clave(f.lat, f.lng) : h.startsWith('lugar=') ? h.slice(6) : null;
-    if (!k) return;
+    if (k) abrirEn(k, f);
+  }
+
+  // Abre un lugar y, si se indica, una de sus fotos, aunque haya una década elegida
+  function abrirEn(k, f) {
     if (epoca) { epoca = ''; pintar(); }
     const l = lugares.get(k);
     if (!l) return;
     abrirLugar(k, true);
+    enlace('lugar=' + k);
     centrar(l, 15);
     if (f) abrirVisor(l.fotos, l.fotos.indexOf(f));
   }

@@ -32,7 +32,11 @@
 
   const T = {
     es: {
-      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'Tu navegador no puede mostrar el mapa.',
+      ver_todas: 'Ver todas', antes: 'Hasta 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'Tu navegador no puede mostrar el mapa.',
+      buscar: 'Buscar', buscar_pista: 'Calle, lugar o foto', sin_resultados: (q) => 'No hay nada con «' + q + '»',
+      grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver cómo está hoy',
+      cerca: 'Cerca de mí', cerca_error: 'No se pudo saber dónde estás. Revisa el permiso de ubicación del navegador.',
+      cerca_lejos: 'Estás lejos de Vigo: aquí solo hay fotos de la ciudad y la ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · El Vigo de antes en el mapa',
       meta_desc: 'Mapa de fotografías históricas de Vigo: recorre la ciudad de antes calle a calle.',
       subtitulo: 'La ciudad de antes, en su sitio',
@@ -68,7 +72,11 @@
         '<p>Las fotos con el borde discontinuo no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
     },
     gl: {
-      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
+      ver_todas: 'Ver todas', antes: 'Ata 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
+      buscar: 'Buscar', buscar_pista: 'Rúa, lugar ou foto', sin_resultados: (q) => 'Non hai nada con «' + q + '»',
+      grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoxe',
+      cerca: 'Preto de min', cerca_error: 'Non se puido saber onde estás. Revisa o permiso de localización do navegador.',
+      cerca_lejos: 'Estás lonxe de Vigo: aquí só hai fotos da cidade e da ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · O Vigo de antes no mapa',
       meta_desc: 'Mapa de fotografías históricas de Vigo: percorre a cidade de antes rúa a rúa.',
       subtitulo: 'A cidade de antes, no seu sitio',
@@ -104,7 +112,11 @@
         '<p>As fotos co bordo descontinuo non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
     },
     en: {
-      ver_todas: 'Show all', antes: 'Earlier', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
+      ver_todas: 'Show all', antes: 'Pre-1900', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
+      buscar: 'Search', buscar_pista: 'Street, place or photo', sin_resultados: (q) => 'Nothing found for “' + q + '”',
+      grupo_lugares: 'Places', grupo_fotos: 'Photos', ver_hoy: 'See it today',
+      cerca: 'Near me', cerca_error: 'Your location could not be found. Check the browser’s location permission.',
+      cerca_lejos: 'You are far from Vigo: there are only photos of the city and the ria here.', cerca_aqui: 'You are here',
       titulo_pagina: 'VigoVello · Old Vigo on the map',
       meta_desc: 'A map of historical photographs of Vigo: explore the old city street by street.',
       subtitulo: 'The city of old, in its place',
@@ -140,7 +152,11 @@
         '<p>Photos with a dashed border do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
     },
     pt: {
-      ver_todas: 'Ver todas', antes: 'Antes', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
+      ver_todas: 'Ver todas', antes: 'Até 1899', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
+      buscar: 'Procurar', buscar_pista: 'Rua, local ou foto', sin_resultados: (q) => 'Não há nada com «' + q + '»',
+      grupo_lugares: 'Locais', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoje',
+      cerca: 'Perto de mim', cerca_error: 'Não foi possível saber onde está. Verifique a permissão de localização do navegador.',
+      cerca_lejos: 'Está longe de Vigo: aqui só há fotos da cidade e da ria.', cerca_aqui: 'Está aqui',
       titulo_pagina: 'VigoVello · A Vigo de antigamente no mapa',
       meta_desc: 'Mapa de fotografias históricas de Vigo: percorra a cidade de antigamente rua a rua.',
       subtitulo: 'A cidade de antigamente, no seu lugar',
@@ -176,7 +192,11 @@
         '<p>As fotos com a margem tracejada não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
     },
     fr: {
-      ver_todas: 'Tout voir', antes: 'Avant', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
+      ver_todas: 'Tout voir', antes: 'Avant 1900', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
+      buscar: 'Rechercher', buscar_pista: 'Rue, lieu ou photo', sin_resultados: (q) => 'Aucun résultat pour « ' + q + ' »',
+      grupo_lugares: 'Lieux', grupo_fotos: 'Photos', ver_hoy: 'Voir aujourd’hui',
+      cerca: 'Près de moi', cerca_error: 'Impossible de savoir où vous êtes. Vérifiez l’autorisation de localisation du navigateur.',
+      cerca_lejos: 'Vous êtes loin de Vigo : il n’y a ici que des photos de la ville et de la ria.', cerca_aqui: 'Vous êtes ici',
       titulo_pagina: 'VigoVello · Le Vigo d’autrefois sur la carte',
       meta_desc: 'Carte de photographies historiques de Vigo : parcourez la ville d’autrefois rue par rue.',
       subtitulo: 'La ville d’autrefois, à sa place',

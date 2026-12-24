@@ -22,11 +22,12 @@
     <div class="marca">
       <img src="img/logo-vv.svg" alt="" width="36" height="36">
       <div>
-        <h1>VigoVello</h1>
+        <h1><img src="img/logo-nombre.svg" alt="VigoVello" width="124" height="29"></h1>
         <p data-i18n="subtitulo"></p>
       </div>
     </div>
     <div class="ajustes">
+      <button id="btn-buscar" class="boton-redondo" type="button" data-i18n-aria="buscar"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.2"/><path d="M12.6 12.6L17 17"/></svg></button>
       <label class="idioma"><span class="oculto" data-i18n="idioma"></span><select id="sel-idioma"></select></label>
       <button id="btn-acerca" class="boton-redondo" type="button" data-i18n-aria="acerca"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 9v5.5M10 5.6v.1"/></svg></button>
     </div>
@@ -69,6 +70,7 @@
       <p id="visor-lugar" class="visor-lugar"></p>
       <div class="visor-acciones">
         <button id="btn-proponer" class="boton" type="button"></button>
+        <a id="visor-hoy" class="boton boton-claro" target="_blank" rel="noopener" data-i18n="ver_hoy"></a>
         <a id="visor-origen" class="boton boton-claro" target="_blank" rel="noopener" data-i18n="ver_original"></a>
       </div>
       <p id="visor-credito" class="credito"></p>
@@ -88,6 +90,17 @@
       <button id="propuesta-enviar" class="boton" type="button" data-i18n="enviar" disabled></button>
     </div>
   </div>
+
+  <!-- Buscador de lugares y fotos -->
+  <dialog id="buscador" class="buscador" data-i18n-aria="buscar">
+    <div class="buscador-cab">
+      <input id="buscar-texto" type="search" role="combobox" aria-expanded="true" aria-controls="buscar-lista" autocomplete="off" enterkeyhint="go">
+      <button class="boton-redondo" type="button" data-i18n-aria="cerrar" data-cerrar><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    </div>
+    <ul id="buscar-lista" role="listbox" data-i18n-aria="buscar"></ul>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
 
   <!-- Acerca de -->
   <dialog id="acerca" class="acerca" aria-labelledby="acerca-titulo">

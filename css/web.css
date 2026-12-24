@@ -72,7 +72,7 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .cabecera > * { pointer-events: auto; background: var(--c-surface); border-radius: 16px; box-shadow: var(--e-card); }
 .marca { display: flex; align-items: center; gap: 10px; padding: 6px var(--space-4) 6px 6px; min-width: 0; }
 .marca img { display: block; flex: none; }
-.marca h1 { font-size: 26px; }
+.marca h1 img { width: auto; height: 29px; }
 .marca p { font-size: 13px; line-height: 1.1; color: var(--c-text-2); white-space: nowrap; }
 .ajustes { display: flex; align-items: center; padding: 2px; }
 .ajustes .boton-redondo { border-radius: 14px; }
@@ -81,7 +81,8 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 /* Fotos sobre el mapa */
 .pin { position: absolute; width: var(--pin); padding: 0; border: 0; background: none; text-align: center; }
 .pin-foto { position: relative; display: block; width: var(--pin); height: var(--pin); padding: 3px; background: var(--c-surface); border-radius: var(--r-image); box-shadow: var(--e-foto); transform-origin: 50% 100%; transition: transform .18s var(--ease-out); }
-.pin-foto img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 2px; background: var(--c-surface-2); }
+/* El recorte se acerca un poco para dejar fuera los márgenes negros de los escaneos */
+.pin-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-view-box: inset(9%); border-radius: 2px; background: var(--c-surface-2); }
 .pin-num { position: absolute; top: -8px; right: -8px; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 12px; background: var(--c-accent); color: var(--c-on-accent); font: 600 14px/24px var(--f-body); font-variant-numeric: tabular-nums; }
 .pin-nombre { display: block; margin: 7px -16px 0; font: 700 16px/1 var(--f-display); color: var(--c-text); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 4px #fff, 0 0 5px #fff; text-wrap: balance; }
 .pin-duda .pin-foto { outline: 2px dashed var(--c-accent); outline-offset: 2px; }
@@ -95,11 +96,17 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .pin-abierto .pin-foto { box-shadow: 0 0 0 4px var(--c-accent), var(--e-foto); }
 .marca-propuesta { width: 26px; height: 26px; border-radius: 50%; background: var(--c-accent); border: 4px solid var(--c-surface); box-shadow: var(--e-foto); }
 
+.marca-yo { width: 22px; height: 22px; border-radius: 50%; background: #1a73e8; border: 4px solid var(--c-surface); box-shadow: 0 0 0 8px rgb(26 115 232 / .22), var(--e-foto); z-index: 4; }
+.maplibregl-ctrl-group button.boton-cerca { display: grid; place-items: center; width: var(--tap); height: var(--tap); }
+.maplibregl-ctrl-group button.boton-cerca:disabled { opacity: .5; }
+.boton-cerca svg { width: 22px; height: 22px; fill: none; stroke: var(--c-text); stroke-width: 2; stroke-linecap: round; }
+.boton-cerca .lleno { fill: var(--c-text); stroke: none; }
+
 /* Línea del tiempo */
 .tiempo { position: fixed; z-index: 10; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); max-width: 620px; margin-inline: auto; padding: var(--space-2) var(--space-3) var(--space-1); background: var(--c-surface); border-radius: var(--r-card); box-shadow: var(--e-card); }
 .tiempo-cab { display: flex; align-items: center; gap: var(--space-2); min-height: 36px; }
 #contador { flex: 1; min-width: 0; padding-left: var(--space-1); font-size: 15px; font-weight: 600; line-height: 1.15; }
-.barras { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; margin-top: var(--space-1); }
+.barras { display: grid; grid-auto-flow: column; grid-template-columns: minmax(0, 1.75fr); grid-auto-columns: minmax(0, 1fr); gap: 3px; margin-top: var(--space-1); }
 .barra { display: flex; flex-direction: column; justify-content: flex-end; height: 86px; padding: 0; border: 0; background: none; text-align: center; border-radius: 8px; }
 .barra i { display: block; height: calc(var(--h) * 44px); min-height: 3px; border-radius: 3px 3px 0 0; background: var(--c-bar); transition: height .24s var(--ease-out), background-color .16s; }
 .barra b { font: 500 13px/18px var(--f-body); color: var(--c-text-2); font-variant-numeric: tabular-nums; }
@@ -147,6 +154,20 @@ dialog::backdrop { background: var(--c-overlay); }
 .acerca h2 { font-size: 34px; padding-right: 48px; }
 .acerca p { margin-top: var(--space-3); }
 
+.buscador { position: fixed; inset: 10px 10px auto; width: auto; max-width: 560px; height: fit-content; max-height: min(620px, 100dvh - 20px); margin: 0 auto; border-radius: var(--r-card); overflow: hidden; }
+.buscador[open] { display: flex; flex-direction: column; }
+.buscador-cab { display: flex; align-items: center; gap: var(--space-1); padding: var(--space-2); border-bottom: 1px solid var(--c-line); }
+.buscador input { flex: 1; min-width: 0; height: 48px; padding: 0 var(--space-3); border: 0; background: none; font: 500 18px var(--f-body); color: var(--c-text); outline: 0; appearance: none; }
+.buscador input::placeholder { color: var(--c-text-2); opacity: 1; }
+.buscador input::-webkit-search-cancel-button { display: none; }
+.buscador ul { flex: 1; min-height: 0; list-style: none; margin: 0; padding: var(--space-2); overflow-y: auto; overscroll-behavior: contain; }
+.buscar-grupo { padding: var(--space-3) var(--space-3) var(--space-1); font: 700 20px/1.1 var(--f-display); }
+.buscar-opcion { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); min-height: var(--tap); padding: var(--space-2) var(--space-3); border-radius: 12px; line-height: 1.25; cursor: pointer; }
+.buscar-opcion span { flex: none; font-size: 14px; color: var(--c-text-2); font-variant-numeric: tabular-nums; }
+.buscar-opcion[aria-selected="true"] { background: var(--c-surface-2); }
+.buscar-nada { padding: var(--space-6) var(--space-3); color: var(--c-text-2); }
+.aviso { position: fixed; z-index: 40; left: 10px; right: 10px; bottom: calc(var(--alto-tiempo, 150px) + 24px); max-width: 440px; margin-inline: auto; padding: var(--space-3) var(--space-4); border-radius: 14px; background: var(--c-text); color: var(--c-on-accent); box-shadow: var(--e-card); }
+
 .propuesta { position: fixed; z-index: 30; top: calc(74px + env(safe-area-inset-top, 0px)); left: 10px; right: 10px; max-width: 480px; margin-inline: auto; padding: var(--space-4); background: var(--c-surface); border-radius: var(--r-card); box-shadow: var(--e-card); }
 .propuesta > p { font-weight: 600; line-height: 1.35; }
 .propuesta label { display: block; margin-top: var(--space-3); font-size: 14px; color: var(--c-text-2); }
@@ -159,7 +180,9 @@ body.proponiendo .tiempo { display: none; }
   .con-panel .tiempo { visibility: hidden; }
   .con-panel .maplibregl-ctrl-bottom-right { display: none; }
 }
-@media (max-width: 380px) { .marca p { display: none; } .marca h1 { line-height: 36px; } }
+@media (hover: hover) and (pointer: fine) { .buscar-opcion:hover { background: var(--c-surface-2); } }
+@media (max-width: 440px) { .marca p { display: none; } }
+@media (max-width: 380px) { .marca { padding-right: 10px; gap: 8px; } .marca h1 img { height: 23px; } .barras { gap: 2px; } .barra span { font-size: 15px; letter-spacing: -.01em; } }
 
 @media (min-width: 761px) {
   :root { --pin: 84px; }
@@ -186,3 +209,4 @@ body.proponiendo .tiempo { display: none; }
   .visor-posicion { position: absolute; bottom: 24px; left: 24px; padding: 6px 12px; border-radius: 99px; background: var(--c-surface); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { transition-duration: .01ms !important; } }
+@media (max-width: 350px) { .marca { padding-right: 6px; gap: 0; } .marca h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
