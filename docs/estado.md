@@ -13,7 +13,7 @@
 
 ## Búsqueda nocturna (24/12/2026)
 
-Publicadas las dos tandas: 234 y 209 fotos. Quedan 23 páginas de revistas y libros por ver (`docs/fuentes.md`).
+Publicadas las dos tandas: 234 y 209 fotos. Hay 14 imágenes más de revistas antiguas (1872-1926) preparadas, sin publicar: esperan el sí del usuario.
 
 El Arquivo Dixital pide a veces una comprobación automática y no entrega la imagen grande; la web enseña entonces la pequeña de Europeana.
 
