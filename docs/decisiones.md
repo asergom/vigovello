@@ -24,6 +24,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 23/12/2026 | Publicar 6 obras de la Biblioteca Nacional (1847–1892), libres por antigüedad. Europeana las marca CC BY-NC-SA 4.0; la web es no comercial y cita la fuente. | Vigente |
 | 24/12/2026 | El usuario no hace pasos a mano, tampoco subir a Commons: Claude busca una vía que pueda hacer entera. | Vigente |
 | 24/12/2026 | Excepción a «la web es un visor»: se guarda en `fotos/` copia de las 2 imágenes de Internet Archive (dominio público), porque su servicio falla. Solo para estas 2. | Vigente |
+| 24/12/2026 | La frase de «Acerca de» sobre que la web no guarda fotografías se deja como está, pese a las 2 copias. | Vigente |
 
 ## Descartado (no volver a proponer)
 

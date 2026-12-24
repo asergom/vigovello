@@ -16,7 +16,6 @@
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 161 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
 4. Fotos que esperaban a que el usuario las subiera a Commons (`CANDIDATAS.md`, 1 y 2): no las va a subir a mano; buscar otra vía.
-5. El texto «Acerca de» dice que la web no guarda ninguna fotografía: ya no es exacto por las 2 copias. Propuesto cambiarlo.
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
 6. Situar mejor: Pazo da Pastora (3 fotos de Pardo Bazán, 1909), teatro Rosalía (1908), teatro Tamberlik (1936), Casa de Caridad y Escuela Obrera (h. 1900), y el resto de las que están sin confirmar, por tandas.
 7. Agrupar postales duplicadas: 110 fotos comparten título con otra.
