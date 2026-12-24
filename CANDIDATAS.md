@@ -181,3 +181,6 @@ Ninguna se publica mientras no se resuelva lo que falta.
 |---|---|
 | [Centro e porto de Vigo](https://commons.wikimedia.org/wiki/File:Centro_e_porto_de_Vigo_cropped.jpg) | Foto actual (2007), no histórica. |
 | [Juan Martínez Abades recogiendo algas en el Berbés](https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADnez_Abades_Gathering_Seaweed_on_the_Banks_of_the_Berb%C3%A9s_1892.jpg) | Es una pintura, no una fotografía. |
+| Monumento a Méndez Núñez recién inaugurado, 1890 | *La Ilustración Artística*, 29/9/1890: [portada](https://archive.org/details/AE148N457/page/n0/mode/1up). De una foto de C. Novoa | Fecha de muerte del fotógrafo. |
+| Desembarco de los generales Escario y Rubín y el lazareto de San Simón, septiembre de 1898 | *La Ilustración Española y Americana*: [página](https://archive.org/details/17LaIlustracinEspaaolaYAmericana18982/page/n167/mode/1up) y la siguiente. Fotos de Veiga y Valenzuela | Fechas de muerte. |
+| Casa donde nació y murió Méndez Núñez, dibujo de Pradilla, 1873 | *La Ilustración Española y Americana*: [mitad izquierda](https://archive.org/details/IlustracinEspaolaYAmericana1873/page/n243/mode/1up) y la página siguiente | Es de dominio público, pero está partida entre dos páginas: solo sirve si se guarda una copia con las dos mitades unidas. |

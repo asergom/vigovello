@@ -7830,6 +7830,744 @@
      "descripcion": "Plaque de verre non signée du Centre Excursionista de Catalunya, début du XXe siècle."
     }
    }
+  },
+  {
+   "id": "ia-liea-galeones-1870",
+   "titulo": "Buzos en busca de los galeones de Rande (grabado)",
+   "lugar": "Ensenada de San Simón",
+   "anio": 1870,
+   "aproximada": false,
+   "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1870. Una compañía francesa buscó los restos de la batalla de 1702 con luz eléctrica bajo el agua.",
+   "lat": 42.3,
+   "lng": -8.645,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/1211,653,3740,5461/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/1211,653,3740,5461/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/1211,653,3740,5461/max/0/default.jpg",
+   "autor": "",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana1269To121870/page/n246/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Buzos en busca de los galeones de Rande (grabado)",
+     "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1870. Una compañía francesa buscó los restos de la batalla de 1702 con luz eléctrica bajo el agua."
+    },
+    "gl": {
+     "titulo": "Mergulladores na procura dos galeóns de Rande (gravado)",
+     "descripcion": "Gravado sen sinatura publicado en La Ilustración Española y Americana en 1870. Unha compañía francesa buscou os restos da batalla de 1702 con luz eléctrica baixo a auga."
+    },
+    "en": {
+     "titulo": "Divers searching for the Rande galleons (engraving)",
+     "descripcion": "Unsigned engraving published in La Ilustración Española y Americana in 1870. A French company searched for the wrecks of the 1702 battle using electric light under water."
+    },
+    "pt": {
+     "titulo": "Mergulhadores à procura dos galeões de Rande (gravura)",
+     "descripcion": "Gravura sem assinatura publicada em La Ilustración Española y Americana em 1870. Uma companhia francesa procurou os restos da batalha de 1702 com luz elétrica debaixo de água."
+    },
+    "fr": {
+     "titulo": "Plongeurs à la recherche des galions de Rande (gravure)",
+     "descripcion": "Gravure non signée publiée dans La Ilustración Española y Americana en 1870. Une compagnie française chercha les épaves de la bataille de 1702 à la lumière électrique sous l’eau."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-bahias-1870",
+   "titulo": "Las bahías de Vigo y de San Simón (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1870,
+   "aproximada": false,
+   "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1870.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/413,6258,5297,1893/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/413,6258,5297,1893/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana1269To121870%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2.zip%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_jp2%2Filustraci%C3%B3n_espa%C3%B1ola_y_americana%2012%2069%20to%2012%201870_0246.jp2/413,6258,5297,1893/max/0/default.jpg",
+   "autor": "",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana1269To121870/page/n246/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Las bahías de Vigo y de San Simón (grabado)",
+     "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1870."
+    },
+    "gl": {
+     "titulo": "As baías de Vigo e de San Simón (gravado)",
+     "descripcion": "Gravado sen sinatura publicado en La Ilustración Española y Americana en 1870."
+    },
+    "en": {
+     "titulo": "The bays of Vigo and San Simón (engraving)",
+     "descripcion": "Unsigned engraving published in La Ilustración Española y Americana in 1870."
+    },
+    "pt": {
+     "titulo": "As baías de Vigo e de San Simón (gravura)",
+     "descripcion": "Gravura sem assinatura publicada em La Ilustración Española y Americana em 1870."
+    },
+    "fr": {
+     "titulo": "Les baies de Vigo et de San Simón (gravure)",
+     "descripcion": "Gravure non signée publiée dans La Ilustración Española y Americana en 1870."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-escuadra-1872",
+   "titulo": "La escuadra inglesa ante Vigo (grabado)",
+   "lugar": "Puerto de Vigo",
+   "anio": 1872,
+   "aproximada": false,
+   "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1872.",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracionEspanolaYAmericana1872%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_0655.jp2/1020,745,5669,8324/max/270/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracionEspanolaYAmericana1872%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_0655.jp2/1020,745,5669,8324/400,/270/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracionEspanolaYAmericana1872%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201872_0655.jp2/1020,745,5669,8324/max/270/default.jpg",
+   "autor": "",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracionEspanolaYAmericana1872/page/n655/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La escuadra inglesa ante Vigo (grabado)",
+     "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1872."
+    },
+    "gl": {
+     "titulo": "A escuadra inglesa diante de Vigo (gravado)",
+     "descripcion": "Gravado sen sinatura publicado en La Ilustración Española y Americana en 1872."
+    },
+    "en": {
+     "titulo": "The British fleet off Vigo (engraving)",
+     "descripcion": "Unsigned engraving published in La Ilustración Española y Americana in 1872."
+    },
+    "pt": {
+     "titulo": "A esquadra inglesa em frente a Vigo (gravura)",
+     "descripcion": "Gravura sem assinatura publicada em La Ilustración Española y Americana em 1872."
+    },
+    "fr": {
+     "titulo": "L’escadre anglaise devant Vigo (gravure)",
+     "descripcion": "Gravure non signée publiée dans La Ilustración Española y Americana en 1872."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-pradilla-apuntes",
+   "titulo": "Apuntes de Vigo: el muelle, la playa y las murallas (grabado)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1873,
+   "aproximada": false,
+   "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1873.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0211.jp2/155,238,1798,2488/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0211.jp2/155,238,1798,2488/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0211.jp2/155,238,1798,2488/max/0/default.jpg",
+   "autor": "Francisco Pradilla",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana1873/page/n211/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Apuntes de Vigo: el muelle, la playa y las murallas (grabado)",
+     "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1873."
+    },
+    "gl": {
+     "titulo": "Apuntamentos de Vigo: o peirao, a praia e as murallas (gravado)",
+     "descripcion": "Debuxo de Francisco Pradilla, publicado como gravado en La Ilustración Española y Americana en 1873."
+    },
+    "en": {
+     "titulo": "Sketches of Vigo: the quay, the beach and the walls (engraving)",
+     "descripcion": "Drawing by Francisco Pradilla, published as an engraving in La Ilustración Española y Americana in 1873."
+    },
+    "pt": {
+     "titulo": "Apontamentos de Vigo: o cais, a praia e as muralhas (gravura)",
+     "descripcion": "Desenho de Francisco Pradilla, publicado como gravura em La Ilustración Española y Americana em 1873."
+    },
+    "fr": {
+     "titulo": "Croquis de Vigo : le quai, la plage et les remparts (gravure)",
+     "descripcion": "Dessin de Francisco Pradilla, publié en gravure dans La Ilustración Española y Americana en 1873."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-circunvalacion",
+   "titulo": "Vigo desde el camino de circunvalación (grabado)",
+   "lugar": "Camino de Circunvalación",
+   "anio": 1873,
+   "aproximada": false,
+   "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1873.",
+   "lat": 42.2368,
+   "lng": -8.7115,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0351.jp2/168,251,1766,1029/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0351.jp2/168,251,1766,1029/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana1873%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201873_0351.jp2/168,251,1766,1029/max/0/default.jpg",
+   "autor": "",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana1873/page/n351/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Vigo desde el camino de circunvalación (grabado)",
+     "descripcion": "Grabado sin firma publicado en La Ilustración Española y Americana en 1873."
+    },
+    "gl": {
+     "titulo": "Vigo dende o camiño de circunvalación (gravado)",
+     "descripcion": "Gravado sen sinatura publicado en La Ilustración Española y Americana en 1873."
+    },
+    "en": {
+     "titulo": "Vigo from the ring road (engraving)",
+     "descripcion": "Unsigned engraving published in La Ilustración Española y Americana in 1873."
+    },
+    "pt": {
+     "titulo": "Vigo visto do caminho de circunvalação (gravura)",
+     "descripcion": "Gravura sem assinatura publicada em La Ilustración Española y Americana em 1873."
+    },
+    "fr": {
+     "titulo": "Vigo depuis le chemin de ceinture (gravure)",
+     "descripcion": "Gravure non signée publiée dans La Ilustración Española y Americana en 1873."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-pradilla-ribera-i",
+   "titulo": "La ribera de Vigo: los marineros (grabado)",
+   "lugar": "O Berbés",
+   "anio": 1874,
+   "aproximada": false,
+   "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874. Es la mitad izquierda de una lámina doble.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0227.jp2/9,794,5526,7421/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0227.jp2/9,794,5526,7421/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0227.jp2/9,794,5526,7421/max/0/default.jpg",
+   "autor": "Francisco Pradilla",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana18742/page/n227/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La ribera de Vigo: los marineros (grabado)",
+     "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874. Es la mitad izquierda de una lámina doble."
+    },
+    "gl": {
+     "titulo": "A ribeira de Vigo: os mariñeiros (gravado)",
+     "descripcion": "Debuxo de Francisco Pradilla, publicado como gravado en La Ilustración Española y Americana en 1874. É a metade esquerda dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "The Vigo waterfront: the sailors (engraving)",
+     "descripcion": "Drawing by Francisco Pradilla, published as an engraving in La Ilustración Española y Americana in 1874. This is the left half of a double-page print."
+    },
+    "pt": {
+     "titulo": "A ribeira de Vigo: os marinheiros (gravura)",
+     "descripcion": "Desenho de Francisco Pradilla, publicado como gravura em La Ilustración Española y Americana em 1874. É a metade esquerda de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "Le rivage de Vigo : les marins (gravure)",
+     "descripcion": "Dessin de Francisco Pradilla, publié en gravure dans La Ilustración Española y Americana en 1874. C’est la moitié gauche d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-pradilla-ribera-d",
+   "titulo": "La ribera de Vigo: las pescaderas (grabado)",
+   "lugar": "O Berbés",
+   "anio": 1874,
+   "aproximada": false,
+   "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874. Es la mitad derecha de una lámina doble.",
+   "lat": 42.2388,
+   "lng": -8.7264,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0228.jp2/11,838,5653,7459/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0228.jp2/11,838,5653,7459/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0228.jp2/11,838,5653,7459/max/0/default.jpg",
+   "autor": "Francisco Pradilla",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana18742/page/n228/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La ribera de Vigo: las pescaderas (grabado)",
+     "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874. Es la mitad derecha de una lámina doble."
+    },
+    "gl": {
+     "titulo": "A ribeira de Vigo: as peixeiras (gravado)",
+     "descripcion": "Debuxo de Francisco Pradilla, publicado como gravado en La Ilustración Española y Americana en 1874. É a metade dereita dunha lámina dobre."
+    },
+    "en": {
+     "titulo": "The Vigo waterfront: the fishwives (engraving)",
+     "descripcion": "Drawing by Francisco Pradilla, published as an engraving in La Ilustración Española y Americana in 1874. This is the right half of a double-page print."
+    },
+    "pt": {
+     "titulo": "A ribeira de Vigo: as peixeiras (gravura)",
+     "descripcion": "Desenho de Francisco Pradilla, publicado como gravura em La Ilustración Española y Americana em 1874. É a metade direita de uma estampa dupla."
+    },
+    "fr": {
+     "titulo": "Le rivage de Vigo : les poissonnières (gravure)",
+     "descripcion": "Dessin de Francisco Pradilla, publié en gravure dans La Ilustración Española y Americana en 1874. C’est la moitié droite d’une planche double."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-ropa-vieja",
+   "titulo": "El mercado de ropa vieja en los días de feria (grabado)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1874,
+   "aproximada": false,
+   "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0346.jp2/767,1665,4916,6026/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0346.jp2/767,1665,4916,6026/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18742%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201874-2_0346.jp2/767,1665,4916,6026/max/90/default.jpg",
+   "autor": "Francisco Pradilla",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana18742/page/n346/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El mercado de ropa vieja en los días de feria (grabado)",
+     "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1874."
+    },
+    "gl": {
+     "titulo": "O mercado de roupa vella nos días de feira (gravado)",
+     "descripcion": "Debuxo de Francisco Pradilla, publicado como gravado en La Ilustración Española y Americana en 1874."
+    },
+    "en": {
+     "titulo": "The second-hand clothes market on fair days (engraving)",
+     "descripcion": "Drawing by Francisco Pradilla, published as an engraving in La Ilustración Española y Americana in 1874."
+    },
+    "pt": {
+     "titulo": "O mercado de roupa velha em dias de feira (gravura)",
+     "descripcion": "Desenho de Francisco Pradilla, publicado como gravura em La Ilustración Española y Americana em 1874."
+    },
+    "fr": {
+     "titulo": "Le marché aux vieux vêtements les jours de foire (gravure)",
+     "descripcion": "Dessin de Francisco Pradilla, publié en gravure dans La Ilustración Española y Americana en 1874."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-reyes-desembarco",
+   "titulo": "Desembarco de los reyes en Vigo (grabado)",
+   "lugar": "Puerto de Vigo",
+   "anio": 1881,
+   "aproximada": false,
+   "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1881. Muestra la tarde del 22 de agosto de 1881.",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/926,1220,5363,3263/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/926,1220,5363,3263/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/926,1220,5363,3263/max/0/default.jpg",
+   "autor": "Rafael Monleón y Torres",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana18812/page/n147/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Desembarco de los reyes en Vigo (grabado)",
+     "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1881. Muestra la tarde del 22 de agosto de 1881."
+    },
+    "gl": {
+     "titulo": "Desembarco dos reis en Vigo (gravado)",
+     "descripcion": "Debuxo de Rafael Monleón y Torres, publicado como gravado en La Ilustración Española y Americana en 1881. Amosa a tarde do 22 de agosto de 1881."
+    },
+    "en": {
+     "titulo": "The king and queen land in Vigo (engraving)",
+     "descripcion": "Drawing by Rafael Monleón y Torres, published as an engraving in La Ilustración Española y Americana in 1881. It shows the afternoon of 22 August 1881."
+    },
+    "pt": {
+     "titulo": "Desembarque dos reis em Vigo (gravura)",
+     "descripcion": "Desenho de Rafael Monleón y Torres, publicado como gravura em La Ilustración Española y Americana em 1881. Mostra a tarde de 22 de agosto de 1881."
+    },
+    "fr": {
+     "titulo": "Débarquement des souverains à Vigo (gravure)",
+     "descripcion": "Dessin de Rafael Monleón y Torres, publié en gravure dans La Ilustración Española y Americana en 1881. Elle montre l’après-midi du 22 août 1881."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-reyes-luces",
+   "titulo": "Fuegos y luces en la bahía por la visita de los reyes (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1881,
+   "aproximada": false,
+   "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1881.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/791,5025,5623,3771/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/791,5025,5623,3771/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18812%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201881-2_0147.jp2/791,5025,5623,3771/max/0/default.jpg",
+   "autor": "Rafael Monleón y Torres",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana18812/page/n147/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Fuegos y luces en la bahía por la visita de los reyes (grabado)",
+     "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1881."
+    },
+    "gl": {
+     "titulo": "Fogos e luces na baía pola visita dos reis (gravado)",
+     "descripcion": "Debuxo de Rafael Monleón y Torres, publicado como gravado en La Ilustración Española y Americana en 1881."
+    },
+    "en": {
+     "titulo": "Fireworks and lights in the bay for the royal visit (engraving)",
+     "descripcion": "Drawing by Rafael Monleón y Torres, published as an engraving in La Ilustración Española y Americana in 1881."
+    },
+    "pt": {
+     "titulo": "Fogos e luzes na baía pela visita dos reis (gravura)",
+     "descripcion": "Desenho de Rafael Monleón y Torres, publicado como gravura em La Ilustración Española y Americana em 1881."
+    },
+    "fr": {
+     "titulo": "Feux d’artifice et lumières dans la baie pour la visite royale (gravure)",
+     "descripcion": "Dessin de Rafael Monleón y Torres, publié en gravure dans La Ilustración Española y Americana en 1881."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-mendez-nunez-1883",
+   "titulo": "Traslado de los restos de Méndez Núñez (grabado)",
+   "lugar": "Puerto de Vigo",
+   "anio": 1883,
+   "aproximada": false,
+   "descripcion": "Dibujo de Antonio de Caula, publicado como grabado en La Ilustración Española y Americana en 1883. Cuatro escenas: el muelle, la calle del Príncipe y la salida de la fragata Lealtad.",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18831%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_0412.jp2/170,329,1850,2635/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18831%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_0412.jp2/170,329,1850,2635/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18831%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201883-1_0412.jp2/170,329,1850,2635/max/90/default.jpg",
+   "autor": "Antonio de Caula",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana18831/page/n412/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Traslado de los restos de Méndez Núñez (grabado)",
+     "descripcion": "Dibujo de Antonio de Caula, publicado como grabado en La Ilustración Española y Americana en 1883. Cuatro escenas: el muelle, la calle del Príncipe y la salida de la fragata Lealtad."
+    },
+    "gl": {
+     "titulo": "Traslado dos restos de Méndez Núñez (gravado)",
+     "descripcion": "Debuxo de Antonio de Caula, publicado como gravado en La Ilustración Española y Americana en 1883. Catro escenas: o peirao, a rúa do Príncipe e a saída da fragata Lealtad."
+    },
+    "en": {
+     "titulo": "The remains of Méndez Núñez leave Vigo (engraving)",
+     "descripcion": "Drawing by Antonio de Caula, published as an engraving in La Ilustración Española y Americana in 1883. Four scenes: the quay, Príncipe street and the departure of the frigate Lealtad."
+    },
+    "pt": {
+     "titulo": "Trasladação dos restos mortais de Méndez Núñez (gravura)",
+     "descripcion": "Desenho de Antonio de Caula, publicado como gravura em La Ilustración Española y Americana em 1883. Quatro cenas: o cais, a rua do Príncipe e a saída da fragata Lealtad."
+    },
+    "fr": {
+     "titulo": "Le transfert de la dépouille de Méndez Núñez (gravure)",
+     "descripcion": "Dessin de Antonio de Caula, publié en gravure dans La Ilustración Española y Americana en 1883. Quatre scènes : le quai, la rue du Príncipe et le départ de la frégate Lealtad."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-escuadra-1890",
+   "titulo": "La escuadra de instrucción en la ría (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1890,
+   "aproximada": false,
+   "descripcion": "Dibujo de Antonio de Caula, publicado como grabado en La Ilustración Española y Americana en 1890.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/LaIlustracinEspaaolaYAmericana18902%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2.zip%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_0080.jp2/595,683,5166,7798/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/LaIlustracinEspaaolaYAmericana18902%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2.zip%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_0080.jp2/595,683,5166,7798/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/LaIlustracinEspaaolaYAmericana18902%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2.zip%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_jp2%2FLa_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1890-2_0080.jp2/595,683,5166,7798/max/90/default.jpg",
+   "autor": "Antonio de Caula",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/LaIlustracinEspaaolaYAmericana18902/page/n80/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La escuadra de instrucción en la ría (grabado)",
+     "descripcion": "Dibujo de Antonio de Caula, publicado como grabado en La Ilustración Española y Americana en 1890."
+    },
+    "gl": {
+     "titulo": "A escuadra de instrución na ría (gravado)",
+     "descripcion": "Debuxo de Antonio de Caula, publicado como gravado en La Ilustración Española y Americana en 1890."
+    },
+    "en": {
+     "titulo": "The Spanish training squadron in the ría (engraving)",
+     "descripcion": "Drawing by Antonio de Caula, published as an engraving in La Ilustración Española y Americana in 1890."
+    },
+    "pt": {
+     "titulo": "A esquadra de instrução na ria (gravura)",
+     "descripcion": "Desenho de Antonio de Caula, publicado como gravura em La Ilustración Española y Americana em 1890."
+    },
+    "fr": {
+     "titulo": "L’escadre d’instruction espagnole dans la ria (gravure)",
+     "descripcion": "Dessin de Antonio de Caula, publié en gravure dans La Ilustración Española y Americana en 1890."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-araujo-escabecheiras",
+   "titulo": "Las escabecheiras en la ría (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1891,
+   "aproximada": false,
+   "descripcion": "Dibujo de Joaquín Araujo, publicado como grabado en La Ilustración Española y Americana en 1891. Eran las mujeres que preparaban el pescado en escabeche.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/3LaIlustracinEspaaolaYAmericana18912%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2.zip%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_0128.jp2/350,286,1563,2567/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/3LaIlustracinEspaaolaYAmericana18912%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2.zip%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_0128.jp2/350,286,1563,2567/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/3LaIlustracinEspaaolaYAmericana18912%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2.zip%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_jp2%2F3La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1891-2_0128.jp2/350,286,1563,2567/max/90/default.jpg",
+   "autor": "Joaquín Araujo",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/3LaIlustracinEspaaolaYAmericana18912/page/n128/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Las escabecheiras en la ría (grabado)",
+     "descripcion": "Dibujo de Joaquín Araujo, publicado como grabado en La Ilustración Española y Americana en 1891. Eran las mujeres que preparaban el pescado en escabeche."
+    },
+    "gl": {
+     "titulo": "As escabecheiras na ría (gravado)",
+     "descripcion": "Debuxo de Joaquín Araujo, publicado como gravado en La Ilustración Española y Americana en 1891. Eran as mulleres que preparaban o peixe en escabeche."
+    },
+    "en": {
+     "titulo": "Fish-pickling women by the ría (engraving)",
+     "descripcion": "Drawing by Joaquín Araujo, published as an engraving in La Ilustración Española y Americana in 1891. These women prepared pickled fish."
+    },
+    "pt": {
+     "titulo": "As escabecheiras na ria (gravura)",
+     "descripcion": "Desenho de Joaquín Araujo, publicado como gravura em La Ilustración Española y Americana em 1891. Eram as mulheres que preparavam o peixe em escabeche."
+    },
+    "fr": {
+     "titulo": "Les « escabecheiras » au bord de la ria (gravure)",
+     "descripcion": "Dessin de Joaquín Araujo, publié en gravure dans La Ilustración Española y Americana en 1891. Ces femmes préparaient le poisson à l’escabèche."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-araujo-pescado",
+   "titulo": "El mercado de pescado (grabado)",
+   "lugar": "Vigo (sin ubicar)",
+   "anio": 1892,
+   "aproximada": false,
+   "descripcion": "Dibujo de Joaquín Araujo, publicado como grabado en La Ilustración Española y Americana en 1892.",
+   "lat": 42.237,
+   "lng": -8.7215,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/4LaIlustracinEspaaolaYAmericana18921%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2.zip%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_0400.jp2/740,937,4989,7755/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/4LaIlustracinEspaaolaYAmericana18921%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2.zip%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_0400.jp2/740,937,4989,7755/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/4LaIlustracinEspaaolaYAmericana18921%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2.zip%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_jp2%2F4La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1892-1_0400.jp2/740,937,4989,7755/max/90/default.jpg",
+   "autor": "Joaquín Araujo",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/4LaIlustracinEspaaolaYAmericana18921/page/n400/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El mercado de pescado (grabado)",
+     "descripcion": "Dibujo de Joaquín Araujo, publicado como grabado en La Ilustración Española y Americana en 1892."
+    },
+    "gl": {
+     "titulo": "O mercado do peixe (gravado)",
+     "descripcion": "Debuxo de Joaquín Araujo, publicado como gravado en La Ilustración Española y Americana en 1892."
+    },
+    "en": {
+     "titulo": "The fish market (engraving)",
+     "descripcion": "Drawing by Joaquín Araujo, published as an engraving in La Ilustración Española y Americana in 1892."
+    },
+    "pt": {
+     "titulo": "O mercado do peixe (gravura)",
+     "descripcion": "Desenho de Joaquín Araujo, publicado como gravura em La Ilustración Española y Americana em 1892."
+    },
+    "fr": {
+     "titulo": "Le marché aux poissons (gravure)",
+     "descripcion": "Dessin de Joaquín Araujo, publié en gravure dans La Ilustración Española y Americana en 1892."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-campuzano-ria",
+   "titulo": "Barcas y gente en un muelle de la ría (grabado)",
+   "lugar": "Ría de Vigo",
+   "anio": 1893,
+   "aproximada": false,
+   "descripcion": "Dibujo de Tomás Campuzano, publicado como grabado en La Ilustración Española y Americana en 1893.",
+   "lat": 42.249,
+   "lng": -8.743,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/7LaIlustracinEspaaolaYAmericana18932%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2.zip%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_0043.jp2/684,653,5633,7935/max/270/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/7LaIlustracinEspaaolaYAmericana18932%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2.zip%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_0043.jp2/684,653,5633,7935/400,/270/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/7LaIlustracinEspaaolaYAmericana18932%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2.zip%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_jp2%2F7La_Ilustraci%C3%B3n_espa%C3%B1ola_y_americana1893-2_0043.jp2/684,653,5633,7935/max/270/default.jpg",
+   "autor": "Tomás Campuzano",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/7LaIlustracinEspaaolaYAmericana18932/page/n43/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Barcas y gente en un muelle de la ría (grabado)",
+     "descripcion": "Dibujo de Tomás Campuzano, publicado como grabado en La Ilustración Española y Americana en 1893."
+    },
+    "gl": {
+     "titulo": "Barcas e xente nun peirao da ría (gravado)",
+     "descripcion": "Debuxo de Tomás Campuzano, publicado como gravado en La Ilustración Española y Americana en 1893."
+    },
+    "en": {
+     "titulo": "Boats and people at a quay on the ría (engraving)",
+     "descripcion": "Drawing by Tomás Campuzano, published as an engraving in La Ilustración Española y Americana in 1893."
+    },
+    "pt": {
+     "titulo": "Barcas e pessoas num cais da ria (gravura)",
+     "descripcion": "Desenho de Tomás Campuzano, publicado como gravura em La Ilustración Española y Americana em 1893."
+    },
+    "fr": {
+     "titulo": "Barques et passants sur un quai de la ria (gravure)",
+     "descripcion": "Dessin de Tomás Campuzano, publié en gravure dans La Ilustración Española y Americana en 1893."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-lazareto-1884",
+   "titulo": "El lazareto de San Simón (grabado)",
+   "lugar": "Illa de San Simón",
+   "anio": 1884,
+   "aproximada": false,
+   "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1884. Allí pasaban la cuarentena los barcos.",
+   "lat": 42.3075,
+   "lng": -8.6285,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18842%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_0082.jp2/470,964,5541,7996/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18842%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_0082.jp2/470,964,5541,7996/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18842%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201884-2_0082.jp2/470,964,5541,7996/max/90/default.jpg",
+   "autor": "Rafael Monleón y Torres",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana18842/page/n82/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El lazareto de San Simón (grabado)",
+     "descripcion": "Dibujo de Rafael Monleón y Torres, publicado como grabado en La Ilustración Española y Americana en 1884. Allí pasaban la cuarentena los barcos."
+    },
+    "gl": {
+     "titulo": "O lazareto de San Simón (gravado)",
+     "descripcion": "Debuxo de Rafael Monleón y Torres, publicado como gravado en La Ilustración Española y Americana en 1884. Alí pasaban a corentena os barcos."
+    },
+    "en": {
+     "titulo": "The San Simón quarantine station (engraving)",
+     "descripcion": "Drawing by Rafael Monleón y Torres, published as an engraving in La Ilustración Española y Americana in 1884. Ships were quarantined there."
+    },
+    "pt": {
+     "titulo": "O lazareto de San Simón (gravura)",
+     "descripcion": "Desenho de Rafael Monleón y Torres, publicado como gravura em La Ilustración Española y Americana em 1884. Ali faziam quarentena os navios."
+    },
+    "fr": {
+     "titulo": "Le lazaret de San Simón (gravure)",
+     "descripcion": "Dessin de Rafael Monleón y Torres, publié en gravure dans La Ilustración Española y Americana en 1884. Les navires y faisaient la quarantaine."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-san-cosme",
+   "titulo": "La romería de San Cosme (grabado)",
+   "lugar": "Baiona",
+   "anio": 1875,
+   "aproximada": false,
+   "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1875.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18751%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_0184.jp2/560,1131,5413,7295/max/90/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18751%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_0184.jp2/560,1131,5413,7295/400,/90/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaolaYAmericana18751%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2.zip%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_jp2%2FIlustraci%C3%B3n_espa%C3%B1ola_y_americana%201875-1_0184.jp2/560,1131,5413,7295/max/90/default.jpg",
+   "autor": "Francisco Pradilla",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaolaYAmericana18751/page/n184/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La romería de San Cosme (grabado)",
+     "descripcion": "Dibujo de Francisco Pradilla, publicado como grabado en La Ilustración Española y Americana en 1875."
+    },
+    "gl": {
+     "titulo": "A romaría de San Cosme (gravado)",
+     "descripcion": "Debuxo de Francisco Pradilla, publicado como gravado en La Ilustración Española y Americana en 1875."
+    },
+    "en": {
+     "titulo": "The San Cosme pilgrimage fair (engraving)",
+     "descripcion": "Drawing by Francisco Pradilla, published as an engraving in La Ilustración Española y Americana in 1875."
+    },
+    "pt": {
+     "titulo": "A romaria de San Cosme (gravura)",
+     "descripcion": "Desenho de Francisco Pradilla, publicado como gravura em La Ilustración Española y Americana em 1875."
+    },
+    "fr": {
+     "titulo": "Le pèlerinage de San Cosme (gravure)",
+     "descripcion": "Dessin de Francisco Pradilla, publié en gravure dans La Ilustración Española y Americana en 1875."
+    }
+   }
+  },
+  {
+   "id": "ia-liea-escuela-baiona",
+   "titulo": "La casa-escuela recién construida (grabado)",
+   "lugar": "Baiona",
+   "anio": 1886,
+   "aproximada": false,
+   "descripcion": "Grabado hecho a partir de una foto, publicado en La Ilustración Española y Americana en 1886. La pagó el conde de Baiona, Manuel Misa.",
+   "lat": 42.1195,
+   "lng": -8.8485,
+   "ubicacion": "aproximada",
+   "imagen": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18862%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_0207.jp2/834,7076,5554,1667/max/0/default.jpg",
+   "miniatura": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18862%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_0207.jp2/834,7076,5554,1667/400,/0/default.jpg",
+   "original": "https://iiif.archive.org/image/iiif/3/IlustracinEspaaolaYAmericana18862%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2.zip%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_jp2%2FIlustraci%C3%B3n_Espa%C3%B1ola_y_Americana%201886-2_0207.jp2/834,7076,5554,1667/max/0/default.jpg",
+   "autor": "",
+   "fuente": "La Ilustración Española y Americana · Internet Archive",
+   "url_fuente": "https://archive.org/details/IlustracinEspaaolaYAmericana18862/page/n207/mode/1up",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La casa-escuela recién construida (grabado)",
+     "descripcion": "Grabado hecho a partir de una foto, publicado en La Ilustración Española y Americana en 1886. La pagó el conde de Baiona, Manuel Misa."
+    },
+    "gl": {
+     "titulo": "A casa-escola acabada de construír (gravado)",
+     "descripcion": "Gravado feito a partir dunha foto, publicado en La Ilustración Española y Americana en 1886. Pagouna o conde de Baiona, Manuel Misa."
+    },
+    "en": {
+     "titulo": "The newly built schoolhouse (engraving)",
+     "descripcion": "Engraving made from a photo, published in La Ilustración Española y Americana in 1886. It was paid for by the Count of Baiona, Manuel Misa."
+    },
+    "pt": {
+     "titulo": "A casa-escola acabada de construir (gravura)",
+     "descripcion": "Gravura feita a partir de uma foto, publicada em La Ilustración Española y Americana em 1886. Foi paga pelo conde de Baiona, Manuel Misa."
+    },
+    "fr": {
+     "titulo": "La maison-école tout juste construite (gravure)",
+     "descripcion": "Gravure d’après une photo, publiée dans La Ilustración Española y Americana en 1886. Elle fut financée par le comte de Baiona, Manuel Misa."
+    }
+   }
   }
  ]
 }
