@@ -68,7 +68,7 @@
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
-        '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con licencia libre.</p>' +
+        '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
         '<p>Las fotos con el borde discontinuo no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
     },
     gl: {
@@ -108,7 +108,7 @@
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
-        '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou con licenza libre.</p>' +
+        '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
         '<p>As fotos co bordo descontinuo non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
     },
     en: {
@@ -148,7 +148,7 @@
       acerca_titulo: 'About VigoVello',
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
-        '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only public-domain or freely licensed images are used.</p>' +
+        '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
         '<p>Photos with a dashed border do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
     },
     pt: {
@@ -188,7 +188,7 @@
       acerca_titulo: 'Sobre o VigoVello',
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
-        '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com licença livre.</p>' +
+        '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
         '<p>As fotos com a margem tracejada não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
     },
     fr: {
@@ -228,7 +228,7 @@
       acerca_titulo: 'À propos de VigoVello',
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
-        '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules des images du domaine public ou sous licence libre sont utilisées.</p>' +
+        '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
         '<p>Les photos au bord en pointillés n’ont pas d’emplacement confirmé. Si vous savez où elles ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
     }
   };
@@ -263,10 +263,33 @@
     'Monte do Castro': { es: 'Monte do Castro', gl: 'Monte do Castro', en: 'O Castro hill', pt: 'Monte do Castro', fr: 'Colline du Castro' },
     'Illas Cíes': { es: 'Islas Cíes', gl: 'Illas Cíes', en: 'Cíes Islands', pt: 'Ilhas Cíes', fr: 'Îles Cíes' },
     'Praia de Samil': { es: 'Playa de Samil', gl: 'Praia de Samil', en: 'Samil beach', pt: 'Praia de Samil', fr: 'Plage de Samil' },
+    'Aeropuerto de Peinador': { es: 'Aeropuerto de Peinador', gl: 'Aeroporto de Peinador', en: 'Peinador airport', pt: 'Aeroporto de Peinador', fr: 'Aéroport de Peinador' },
+    'Zoo da Madroa': { es: 'Zoo de A Madroa', gl: 'Zoo da Madroa', en: 'A Madroa zoo', pt: 'Zoo da Madroa', fr: 'Zoo d’A Madroa' },
+    'Praza de América': { es: 'Plaza de América', gl: 'Praza de América', en: 'Praza de América', pt: 'Praza de América', fr: 'Praza de América' },
+    'Hospital Xeral': { es: 'Hospital Xeral', gl: 'Hospital Xeral', en: 'Hospital Xeral', pt: 'Hospital Xeral', fr: 'Hôpital Xeral' },
+    'Rúa de Urzáiz': { es: 'Calle de Urzáiz', gl: 'Rúa de Urzáiz', en: 'Rúa de Urzáiz', pt: 'Rua de Urzáiz', fr: 'Rue Urzáiz' },
+    'Rúa de García Barbón': { es: 'Calle de García Barbón', gl: 'Rúa de García Barbón', en: 'Rúa de García Barbón', pt: 'Rua de García Barbón', fr: 'Rue García Barbón' },
+    'Rúa do Marqués de Valladares': { es: 'Calle del Marqués de Valladares', gl: 'Rúa do Marqués de Valladares', en: 'Rúa do Marqués de Valladares', pt: 'Rua do Marqués de Valladares', fr: 'Rue du Marqués de Valladares' },
+    'Igrexa de Santiago': { es: 'Iglesia de Santiago', gl: 'Igrexa de Santiago', en: 'Church of Santiago', pt: 'Igreja de Santiago', fr: 'Église de Santiago' },
+    'Seminario Maior': { es: 'Seminario Mayor', gl: 'Seminario Maior', en: 'Major Seminary', pt: 'Seminário Maior', fr: 'Grand séminaire' },
+    'Pazo da Pastora': { es: 'Pazo de A Pastora', gl: 'Pazo da Pastora', en: 'A Pastora manor house', pt: 'Paço da Pastora', fr: 'Manoir d’A Pastora' },
+    'Convento de San Francisco': { es: 'Convento de San Francisco', gl: 'Convento de San Francisco', en: 'Convent of San Francisco', pt: 'Convento de San Francisco', fr: 'Couvent de San Francisco' },
+    'Edificio de la Mala Real Inglesa': { es: 'Edificio de la Mala Real Inglesa', gl: 'Edificio da Mala Real Inglesa', en: 'Royal Mail Lines building', pt: 'Edifício da Mala Real Inglesa', fr: 'Immeuble de la Royal Mail' },
+    'Playas de Vigo': { es: 'Playas de Vigo', gl: 'Praias de Vigo', en: 'Vigo beaches', pt: 'Praias de Vigo', fr: 'Plages de Vigo' },
+    'Fondo de la ría': { es: 'Fondo de la ría', gl: 'Fondo da ría', en: 'Head of the estuary', pt: 'Fundo da ria', fr: 'Fond de la ria' },
+    'Estación de Redondela': { es: 'Estación de Redondela', gl: 'Estación de Redondela', en: 'Redondela station', pt: 'Estação de Redondela', fr: 'Gare de Redondela' },
+    'Praia de Cesantes': { es: 'Playa de Cesantes', gl: 'Praia de Cesantes', en: 'Cesantes beach', pt: 'Praia de Cesantes', fr: 'Plage de Cesantes' },
+    'Ría de Aldán': { es: 'Ría de Aldán', gl: 'Ría de Aldán', en: 'Aldán inlet', pt: 'Ria de Aldán', fr: 'Ria d’Aldán' },
+    'Praia América': { es: 'Playa América', gl: 'Praia América', en: 'Praia América', pt: 'Praia América', fr: 'Playa América' },
+    'Templo Votivo do Mar': { es: 'Templo Votivo del Mar', gl: 'Templo Votivo do Mar', en: 'Votive Temple of the Sea', pt: 'Templo Votivo do Mar', fr: 'Temple votif de la Mer' },
+    'Praia de Patos': { es: 'Playa de Patos', gl: 'Praia de Patos', en: 'Patos beach', pt: 'Praia de Patos', fr: 'Plage de Patos' },
+    'Castelo de Monterreal': { es: 'Castillo de Monterreal', gl: 'Castelo de Monterreal', en: 'Monterreal Castle', pt: 'Castelo de Monterreal', fr: 'Château de Monterreal' },
+    'Praia da Concheira': { es: 'Playa de A Concheira', gl: 'Praia da Concheira', en: 'A Concheira beach', pt: 'Praia da Concheira', fr: 'Plage d’A Concheira' },
+    'Virxe da Rocha': { es: 'Virgen de la Roca', gl: 'Virxe da Rocha', en: 'Virgin of the Rock', pt: 'Virgem da Rocha', fr: 'Vierge de la Roche' },
+    'Castelo de Soutomaior': { es: 'Castillo de Soutomaior', gl: 'Castelo de Soutomaior', en: 'Soutomaior Castle', pt: 'Castelo de Soutomaior', fr: 'Château de Soutomaior' },
     'Praia de San Sebastián': { es: 'Playa de San Sebastián', gl: 'Praia de San Sebastián', en: 'San Sebastián beach', pt: 'Praia de San Sebastián', fr: 'Plage de San Sebastián' },
     'Escola de Artes e Oficios': { es: 'Escuela de Artes y Oficios', gl: 'Escola de Artes e Oficios', en: 'School of Arts and Crafts', pt: 'Escola de Artes e Ofícios', fr: 'École des Arts et Métiers' },
     'Banco de Vigo': { es: 'Banco de Vigo', gl: 'Banco de Vigo', en: 'Bank of Vigo', pt: 'Banco de Vigo', fr: 'Banque de Vigo' },
-    'Pazo da Pastora': { es: 'Pazo de la Pastora', gl: 'Pazo da Pastora', en: 'Pazo da Pastora manor', pt: 'Paço da Pastora', fr: 'Manoir de la Pastora' },
     'Río Lagares en Sárdoma': { es: 'Río Lagares en Sárdoma', gl: 'Río Lagares en Sárdoma', en: 'River Lagares at Sárdoma', pt: 'Rio Lagares em Sárdoma', fr: 'Le Lagares à Sárdoma' },
     'Praia da Foz': { es: 'Playa de la Foz', gl: 'Praia da Foz', en: 'A Foz beach', pt: 'Praia da Foz', fr: 'Plage de la Foz' },
     'Camiño de San Xoán': { es: 'Camino de San Juan', gl: 'Camiño de San Xoán', en: 'San Xoán road', pt: 'Caminho de San Xoán', fr: 'Chemin de San Xoán' },

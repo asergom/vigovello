@@ -27,9 +27,14 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | La frase de «Acerca de» sobre que la web no guarda fotografías se deja como está, pese a las 2 copias. | Revocada el 24/12/2026 |
 | 24/12/2026 | «Acerca de» dice que la web es un visor y que solo guarda copia de alguna imagen de dominio público. | Vigente |
 | 24/12/2026 | Mapa base: OpenFreeMap, como en las otras webs del usuario, en tonos pastel. Sustituye a las teselas de OpenStreetMap. | Vigente |
-| 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente |
+| 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente; las 111 del círculo se reparten por zonas el 24/12/2026 |
 | 24/12/2026 | Logo «Postal turística»: la doble V y el nombre con letra de postal antigua (tipo Oleo Script, de licencia libre). El usuario lo eligió entre tres; el del mapa plegado lo descartó por feo. | Vigente |
 | 24/12/2026 | Se añaden el buscador, «Cerca de mí» y «Ver cómo está hoy» (Google Street View), y una foto de portada elegida a mano en 33 lugares (`portadas` en `js/config.js`). | Vigente |
+| 24/12/2026 | Búsqueda nocturna: permiso para mirar muchas webs con fotos de Vigo y preparar tandas sin preguntar en cada paso. Publicarlas sigue necesitando el sí del usuario. | Vigente |
+| 24/12/2026 | Publicar las 234 fotos de la primera tanda nocturna, enlazadas desde su origen. | Vigente |
+| 24/12/2026 | Galiciana, Arquivo Dixital de Galicia: se acepta su licencia CC BY-NC-ND 4.0 (sin uso comercial y sin modificar las imágenes). | Vigente |
+| 24/12/2026 | Las 111 fotos que estaban juntas en el centro se reparten por zonas según su contenido, aunque no esté confirmado. «Aproximada» solo si el lugar se lee en la foto o su ficha o se reconoce el edificio (35); el resto (76) sigue «sin confirmar». Las escenas de campo sin sitio reconocible van a «Vigo rural (zona orientativa)». | Vigente |
+| 24/12/2026 | Se corrige el punto de 34 lugares que estaban corridos en el mapa (unos 200 m la mayoría; Bouzas, Coia y A Guía, casi 1 km). Se mueven también las fotos nuevas de esos lugares, y Hospital Xeral y Pazo da Pastora, para que cada lugar tenga un solo punto. | Vigente |
 
 ## Descartado (no volver a proponer)
 

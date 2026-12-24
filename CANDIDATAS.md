@@ -132,6 +132,52 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 
 6 obras publicadas. Repetida: 0000027971 (1891) es la misma vista que la de 1890. Con derechos en España: Luis Ksado (†1972), Jaime Pacheco (†1954), marqués de Santa María del Villar (†1976) y Julio Prieto Nespereira (†1991).
 
+## 11. Búsqueda nocturna (24/12/2026): dudosas
+
+Ninguna se publica mientras no se aclare.
+
+| Qué es | Dónde | Duda |
+|---|---|---|
+| 5 fotos y postales del Arquivo Dixital de Galicia (una postal comercial de los 70 y varias de Pacheco) | Galiciana | Derechos del fotógrafo o del editor. |
+| 1 foto de Pacheco de 1957 | [Ficha 574358](https://bvpb.mcu.es/es/consulta/registro.do?id=574358) | Jaime Pacheco murió en 1954: hay que aclarar el autor. |
+| 28 viñetas de Luis Ksado, una reproducción de Lladó, «Puerto de Vigo» de Hernández-Pacheco y «Vista de Vigo dende o monte da Guía» (Ramón Casal, 1925) | [CSIC, Simurg](http://simurg.csic.es/) | CC BY-NC-SA, pero Ksado murió en 1972 y sus derechos siguen vivos. |
+| 6 fotos de Vigo y San Simón de Blasi i Vallespinosa (†1951) | Memòria Digital de Catalunya: 35050, 55114, 35677, 35438, 35656 | Libres el 1/1/2032. |
+| 2 fotos sin autor conocido | Memòria Digital de Catalunya: 22222, 20814 | Falta el autor o la fecha. |
+| Barcos «Ciudad de Teruel» (1955) y «Roll Galicia» (1982) | Museos de Hamburgo, a través de Europeana | CC BY-NC: comprobar si se ve Vigo y pedir el sí para la fuente. |
+| Crucero «Navarra», h. 1943 (NH 87934) | Archivo naval de Estados Unidos | Dominio público allí; falta comprobarlo para España y abrir la web. |
+
+Las fotos de Albert F. Calvert (apartado 9) quedan libres el 1/1/2027.
+
+## 12. Segunda búsqueda nocturna (24/12/2026)
+
+Ninguna se publica mientras no se resuelva lo que falta.
+
+| Qué es | Dónde | Qué falta |
+|---|---|---|
+| **10 fotos de Vigo de hacia 1910** (Berbés, la Alameda, Puerta del Sol, el puerto, vistas generales) | «Spain», de Albert F. Calvert (1911): [ficha](https://archive.org/details/spain0000albe), láminas anterior y posterior a la página 180 | Calvert murió en 1946: libres el **1/1/2027** si las hizo él. El libro no dice de quién es cada una; en otros suyos avisa de que también usó fotógrafos contratados. |
+| Las fotos más antiguas de la ría (1870, rescate de los galeones de Rande), atribuidas a Henri Durand-Brager (†1879) | Biblioteca Municipal de Angers, commulysse.angers.fr | Permitir la web y leer sus condiciones. Por antigüedad son de dominio público. |
+| Unas 24 fotos estereoscópicas de Vigo de 1900, de Aurélio Paz dos Reis (†1931) | Centro Português de Fotografia, PT-CPF-APR-001-001-002258 y siguientes | Permitir digitarq.cpf.arquivos.pt y leer sus condiciones. |
+| Fotos aéreas históricas (vuelos de 1945 y 1956) | Instituto Geográfico Nacional, CC BY 4.0 | Permitir ign.es y ver si se pueden enlazar. |
+| Barcos y Vigo en archivos militares | Biblioteca Virtual de Defensa | Permitir la web. |
+| Más de 20 fotos de Vigo de Ruth Matilda Anderson (†1983), 1924-1928 | Hispanic Society of America | Pedir permiso. |
+| Unas 40 fotos de tranvías de Vigo (1966, 1968 y 1973), de José A. Tartajo | Blog Electrovía | Saber qué licencia Creative Commons usa. |
+| 4 fotos de Vigo de W. E. Barr | *Photo-Era*, julio de 1931: [ficha](https://archive.org/details/sim_photo-era-magazine-the-american-journal-of-photography_1931-07_67_1) | Fecha de muerte del autor. |
+| 2 grabados: el lazareto de San Simón y el puerto | «A winter cruise in summer seas» (Atchison, 1891): [ficha](https://archive.org/details/wintercruiseinsu00atch), páginas 337 y 339 | Fecha de muerte del ilustrador. |
+| El lazareto de San Simón (6 fotos: vistas, paseo, sala de enfermos) y el cuartel del muelle de Vigo, septiembre de 1898 | *Blanco y Negro*: [vistas](https://archive.org/details/blancoynegro3483unse/page/n825/mode/1up) y la página siguiente. Firman «Veiga y Prósper», de Vigo | Saber quién era Veiga y cuándo murió (Prósperi murió en 1899). |
+| Llegada de los repatriados de Cuba a San Simón, 1898 (2 fotos) | *Blanco y Negro*: [página](https://archive.org/details/blancoynegro3483unse/page/n853/mode/1up). Firman Veiga y Echegaray | Fechas de muerte. |
+| Fotos firmadas por «Ocaña» en Vigo: manifestación por las traíñas ante el ayuntamiento y redes a secar (1900), excursionistas portugueses (1901, con otros) y el Cóndor varado (1902) | *Blanco y Negro*, volúmenes [1900](https://archive.org/details/blancoynegro4525unse/page/n739/mode/1up), [1901](https://archive.org/details/blancoynegro5055unse/page/n571/mode/1up) y [1902](https://archive.org/details/blancoynegro5576unse/page/n136/mode/1up) | Fechas de muerte de los Ocaña (Hermenegildo, padre e hijo, y Fernando). |
+| Visita de los reyes a Vigo, 1900: la flotilla, la marquesina del muelle y el arco de los conserveros | *Blanco y Negro*: [página](https://archive.org/details/blancoynegro4525unse/page/n842/mode/1up). Varios fotógrafos a la vez | Saber de quién es cada una. |
+| La estatua de Elduayen (1896), salida del batallón de Murcia (1896), la escuadra alemana (1903) y el castillo de Monterreal (1904, 2 fotos) | *Blanco y Negro*: Novoa, J. Campos, Maura y C. del Río | Fechas de muerte. |
+| Entrevista de Alfonso XIII y el káiser en Vigo, 1904 (8 fotos) | *Blanco y Negro*: [página](https://archive.org/details/blancoynegro6617unse/page/n251/mode/1up), de Manuel Asenjo (†1960) | Derechos vivos hasta 2041. |
+| Una lámina de Vigo | «Picturesque Spain», de Kurt Hielscher (†1948), página 303 | Libre el 1/1/2029. |
+| Estación de Redondela (55318, 36463) y San Simón (55722, 54426, 39923, 36376, 36268), de Blasi i Vallespinosa (†1951) | Memòria Digital de Catalunya | Libres el 1/1/2032. |
+| III Congreso Patronal en San Simón, 1921 | Galiciana, 490808 | De Pacheco (†1954): derechos vivos. |
+| Baiona (11), Playa América, Moaña, O Porriño (2) y Redondela, de Ksado (†1972) | CSIC, Simurg | Derechos vivos. |
+| 33 fotos de Vigo de Otto Wunderlich (†1975) | IPCE | Derechos vivos. |
+| Monumento a Méndez Núñez recién inaugurado, 1890 | *La Ilustración Artística*, 29/9/1890: [portada](https://archive.org/details/AE148N457/page/n0/mode/1up). De una foto de C. Novoa | Fecha de muerte del fotógrafo. |
+| Desembarco de los generales Escario y Rubín y el lazareto de San Simón, septiembre de 1898 | *La Ilustración Española y Americana*: [página](https://archive.org/details/17LaIlustracinEspaaolaYAmericana18982/page/n167/mode/1up) y la siguiente. Fotos de Veiga y Valenzuela | Fechas de muerte. |
+| Casa donde nació y murió Méndez Núñez, dibujo de Pradilla, 1873 | *La Ilustración Española y Americana*: [mitad izquierda](https://archive.org/details/IlustracinEspaolaYAmericana1873/page/n243/mode/1up) y la página siguiente | Es de dominio público, pero está partida entre dos páginas: solo sirve si se guarda una copia con las dos mitades unidas. |
+
 ## Descartadas
 
 | Foto | Motivo |
