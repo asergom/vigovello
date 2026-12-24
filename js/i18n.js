@@ -262,7 +262,21 @@
     'Casco Vello': { es: 'Casco Vello', gl: 'Casco Vello', en: 'Old Town (Casco Vello)', pt: 'Casco Vello (centro histórico)', fr: 'Vieille ville (Casco Vello)' },
     'Monte do Castro': { es: 'Monte do Castro', gl: 'Monte do Castro', en: 'O Castro hill', pt: 'Monte do Castro', fr: 'Colline du Castro' },
     'Illas Cíes': { es: 'Islas Cíes', gl: 'Illas Cíes', en: 'Cíes Islands', pt: 'Ilhas Cíes', fr: 'Îles Cíes' },
-    'Praia de Samil': { es: 'Playa de Samil', gl: 'Praia de Samil', en: 'Samil beach', pt: 'Praia de Samil', fr: 'Plage de Samil' }
+    'Praia de Samil': { es: 'Playa de Samil', gl: 'Praia de Samil', en: 'Samil beach', pt: 'Praia de Samil', fr: 'Plage de Samil' },
+    'Aeropuerto de Peinador': { es: 'Aeropuerto de Peinador', gl: 'Aeroporto de Peinador', en: 'Peinador airport', pt: 'Aeroporto de Peinador', fr: 'Aéroport de Peinador' },
+    'Zoo da Madroa': { es: 'Zoo de A Madroa', gl: 'Zoo da Madroa', en: 'A Madroa zoo', pt: 'Zoo da Madroa', fr: 'Zoo d’A Madroa' },
+    'Praza de América': { es: 'Plaza de América', gl: 'Praza de América', en: 'Praza de América', pt: 'Praza de América', fr: 'Praza de América' },
+    'Hospital Xeral': { es: 'Hospital Xeral', gl: 'Hospital Xeral', en: 'Hospital Xeral', pt: 'Hospital Xeral', fr: 'Hôpital Xeral' },
+    'Rúa de Urzáiz': { es: 'Calle de Urzáiz', gl: 'Rúa de Urzáiz', en: 'Rúa de Urzáiz', pt: 'Rua de Urzáiz', fr: 'Rue Urzáiz' },
+    'Rúa de García Barbón': { es: 'Calle de García Barbón', gl: 'Rúa de García Barbón', en: 'Rúa de García Barbón', pt: 'Rua de García Barbón', fr: 'Rue García Barbón' },
+    'Rúa do Marqués de Valladares': { es: 'Calle del Marqués de Valladares', gl: 'Rúa do Marqués de Valladares', en: 'Rúa do Marqués de Valladares', pt: 'Rua do Marqués de Valladares', fr: 'Rue du Marqués de Valladares' },
+    'Igrexa de Santiago': { es: 'Iglesia de Santiago', gl: 'Igrexa de Santiago', en: 'Church of Santiago', pt: 'Igreja de Santiago', fr: 'Église de Santiago' },
+    'Seminario Maior': { es: 'Seminario Mayor', gl: 'Seminario Maior', en: 'Major Seminary', pt: 'Seminário Maior', fr: 'Grand séminaire' },
+    'Pazo da Pastora': { es: 'Pazo de A Pastora', gl: 'Pazo da Pastora', en: 'A Pastora manor house', pt: 'Paço da Pastora', fr: 'Manoir d’A Pastora' },
+    'Convento de San Francisco': { es: 'Convento de San Francisco', gl: 'Convento de San Francisco', en: 'Convent of San Francisco', pt: 'Convento de San Francisco', fr: 'Couvent de San Francisco' },
+    'Edificio de la Mala Real Inglesa': { es: 'Edificio de la Mala Real Inglesa', gl: 'Edificio da Mala Real Inglesa', en: 'Royal Mail Lines building', pt: 'Edifício da Mala Real Inglesa', fr: 'Immeuble de la Royal Mail' },
+    'Playas de Vigo': { es: 'Playas de Vigo', gl: 'Praias de Vigo', en: 'Vigo beaches', pt: 'Praias de Vigo', fr: 'Plages de Vigo' },
+    'Fondo de la ría': { es: 'Fondo de la ría', gl: 'Fondo da ría', en: 'Head of the estuary', pt: 'Fundo da ria', fr: 'Fond de la ria' }
   };
 
   const CLAVE = 'vigovello-idioma';

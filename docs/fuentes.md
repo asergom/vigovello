@@ -15,7 +15,14 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | PK Porthcurno (31/10/2026) | Parcial. 2 fotos preparadas. Desde la sesión solo se abren las fichas cuyo enlace pasa el usuario. |
 | Internet Archive (23/12/2026) | 2 imágenes en el mapa y 3 dudosas (`CANDIDATAS.md`, 9), todas de libros de viajes. Mirados: Hartley 1911, Wigram 1906, Wood 1910, «The Story of Santiago» 1912, Meakin 1909, Bell 1922, búsquedas de imágenes con «Vigo» y las postales Tuck de la Newberry. «Viaje de SS. MM. y AA.» (1860) y Taboada (1840): sin mirar sus láminas. |
 | Biblioteca Nacional de España, a través de Europeana (23/12/2026) | 129 fichas con «Vigo»: 6 en el mapa; el resto, en `CANDIDATAS.md`, 10. Su web rechaza programas (y su `robots.txt` lo pide): no insistir. Las imágenes se enlazan con `https://bdh-rd.bne.es/pdf.raw?query=id:<número>&page=1&jpeg=true`; el usuario confirmó que se ven. |
+| Galiciana, Arquivo Dixital, a través de Europeana (24/12/2026) | 229 fichas con «Vigo» miradas; 204 preparadas: 79 aéreas (1961–1977), 52 de h. 1960, 51 de Loty (h. 1928) y 22 postales. CC BY-NC-ND 4.0: necesita el sí del usuario para esta fuente. Si se le piden muchas imágenes seguidas, contesta con una página de control en vez de la foto; la web usa entonces la copia de 400 px de Europeana. |
+| Royal Museums Greenwich, a través de Europeana (24/12/2026) | 9 grabados y dibujos preparados, con la copia de 400 px de Europeana. Las fotos de los años 30 no están en Europeana. |
+| Biblioteca Virtual del Patrimonio Bibliográfico, a través de Europeana (24/12/2026) | 8 fotos de Siorty (junio de 1957, archivo de Camilo José Cela), CC BY 4.0, preparadas. |
+| Museos de Estonia, Marinmuseum y archivo Leijer (Suecia), Real Academia de la Historia, Biblioteca Digital de Castilla y León, a través de Europeana (24/12/2026) | 11 imágenes libres preparadas. |
+| Memòria Digital de Catalunya, a través de Europeana (24/12/2026) | 2 fotos de Joaquim Morelló preparadas; otras 7 ya estaban en el mapa por Commons. Dudosas en `CANDIDATAS.md`, 11. |
+| CSIC (Simurg), a través de Europeana (24/12/2026) | Solo dudosas: Ksado, Lladó y otros (`CANDIDATAS.md`, 11). |
 | Library of Congress | No accesible desde la sesión; sin resultados. |
+| Flickr, Finna, Gallica, Openverse, DigitaltMuseum, Atopo, Centro Português de Fotografia, E-Pics, Nationaal Archief, Nasjonalbiblioteket (24/12/2026) | No se abren desde la sesión o no dan resultados útiles. No insistir. |
 
 ## Sin revisar
 

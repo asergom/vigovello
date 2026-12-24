@@ -11,6 +11,10 @@
 
 2 imágenes de Internet Archive y las 6 licencias que faltaban. El usuario ha aprobado otra tanda más, de la Biblioteca Nacional (6 imágenes, publicada el 24/12/2026); falta que decida si el método se queda.
 
+## Búsqueda nocturna: 234 fotos preparadas, sin publicar (24/12/2026)
+
+Están en la rama `tanda-noche-24-12`, en `data/tandas/noche-24-12.json`. Esperan el sí del usuario, que ha recibido una página privada con todas. 204 son del Arquivo Dixital de Galicia y necesitan además que acepte su licencia (CC BY-NC-ND 4.0). Al publicarlas se añaden a `data/fotos.json`.
+
 ## Pendiente
 
 1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.

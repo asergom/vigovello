@@ -132,6 +132,22 @@ Puede que el museo tenga más postales de Vigo que tampoco estén en Europeana; 
 
 6 obras publicadas. Repetida: 0000027971 (1891) es la misma vista que la de 1890. Con derechos en España: Luis Ksado (†1972), Jaime Pacheco (†1954), marqués de Santa María del Villar (†1976) y Julio Prieto Nespereira (†1991).
 
+## 11. Búsqueda nocturna (24/12/2026): dudosas
+
+Ninguna se publica mientras no se aclare.
+
+| Qué es | Dónde | Duda |
+|---|---|---|
+| 5 fotos y postales del Arquivo Dixital de Galicia (una postal comercial de los 70 y varias de Pacheco) | Galiciana | Derechos del fotógrafo o del editor. |
+| 1 foto de Pacheco de 1957 | [Ficha 574358](https://bvpb.mcu.es/es/consulta/registro.do?id=574358) | Jaime Pacheco murió en 1954: hay que aclarar el autor. |
+| 28 viñetas de Luis Ksado, una reproducción de Lladó, «Puerto de Vigo» de Hernández-Pacheco y «Vista de Vigo dende o monte da Guía» (Ramón Casal, 1925) | [CSIC, Simurg](http://simurg.csic.es/) | CC BY-NC-SA, pero Ksado murió en 1972 y sus derechos siguen vivos. |
+| 6 fotos de Vigo y San Simón de Blasi i Vallespinosa (†1951) | Memòria Digital de Catalunya: 35050, 55114, 35677, 35438, 35656 | Libres el 1/1/2032. |
+| 2 fotos sin autor conocido | Memòria Digital de Catalunya: 22222, 20814 | Falta el autor o la fecha. |
+| Barcos «Ciudad de Teruel» (1955) y «Roll Galicia» (1982) | Museos de Hamburgo, a través de Europeana | CC BY-NC: comprobar si se ve Vigo y pedir el sí para la fuente. |
+| Crucero «Navarra», h. 1943 (NH 87934) | Archivo naval de Estados Unidos | Dominio público allí; falta comprobarlo para España y abrir la web. |
+
+Las fotos de Albert F. Calvert (apartado 9) quedan libres el 1/1/2027.
+
 ## Descartadas
 
 | Foto | Motivo |
