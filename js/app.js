@@ -39,6 +39,9 @@
     ));
   }
 
+  // Iconos propios, dibujados al principio de index.html
+  const icono = (n) => '<svg class="ic" aria-hidden="true"><use href="#i-' + n + '"/></svg>';
+
   // En la dirección solo se guarda el lugar o la foto abierta
   function enlace(h) {
     try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch (e) {}
@@ -83,7 +86,7 @@
     botonCerca = document.createElement('button');
     botonCerca.type = 'button';
     botonCerca.className = 'boton-cerca';
-    botonCerca.innerHTML = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="5.5"/><circle cx="10" cy="10" r="1.6" class="lleno"/><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3"/></svg>';
+    botonCerca.innerHTML = icono('cerca');
     botonCerca.addEventListener('click', irCerca);
     caja.appendChild(botonCerca);
     return caja;
@@ -122,7 +125,11 @@
     mapa.touchZoomRotate.disableRotation();
     mapa.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
     mapa.addControl({ onAdd: crearBotonCerca, onRemove() {} }, 'bottom-right');
-    if (ancho.matches) mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+    if (ancho.matches) {
+      mapa.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+      document.querySelector('.maplibregl-ctrl-zoom-in').innerHTML = icono('mas');
+      document.querySelector('.maplibregl-ctrl-zoom-out').innerHTML = icono('menos');
+    }
     estiloListo
       .then((e) => mapa.setStyle(VVMapa.estilo(e, I.idioma), { diff: false }))
       .catch((e) => console.error('Error cargando el mapa base', e));

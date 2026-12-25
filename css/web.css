@@ -12,6 +12,8 @@
   --c-tinta-2: #4a6068;
   --c-linea: #dde3e4;
   --c-logo: #1d4e74;
+  --c-icono: var(--c-logo);
+  --c-sol: #f5b79f;
   --c-raya: #9fb6bd;
   --c-velo: rgb(16 40 47 / .5);
   --tono: 230;                /* lo cambia js/color.js en cada pantalla */
@@ -30,6 +32,8 @@
   --c-franja-2: oklch(.8 .06 var(--tono));
   --c-osc: oklch(.29 .06 var(--tono));
   --c-osc-2: oklch(.4 .06 var(--tono));
+  --c-icono: var(--c-osc);
+  --c-sol: oklch(.7 .1 var(--tono));
 }
 
 /* ===== 2 · Base ===== */
@@ -45,7 +49,13 @@ a { color: inherit; text-underline-offset: 3px; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid var(--c-logo); outline-offset: 2px; }
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ic { flex: none; width: 29px; height: 29px; color: var(--c-icono); --c-hueco: var(--c-papel); }
+.ic * { transition: none; }
+.t, .p { fill: currentColor; }
+.g { stroke: currentColor; stroke-width: .9; stroke-linejoin: round; }
+.s { fill: var(--c-sol); }
+.h { fill: var(--c-hueco); }
+.p { stroke: var(--c-hueco); stroke-width: 1.2; }
 
 /* ===== 3 · Piezas ===== */
 .boton { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 var(--space-5); border: 0; background: var(--c-tinta); color: #fff; font-weight: 600; text-decoration: none; transition: background-color .16s, transform .16s var(--ease-out); }
@@ -53,7 +63,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .boton:active, .boton-redondo:active { transform: scale(.97); }
 .boton:disabled { opacity: .45; pointer-events: none; }
 .boton-redondo { flex: none; display: grid; place-items: center; width: var(--tap); height: var(--tap); padding: 0; border: 0; background: none; transition: background-color .16s, transform .16s var(--ease-out); }
-.boton-redondo svg, .boton-mapa svg, .boton-pasear svg, .accion svg { flex: none; width: 22px; height: 22px; }
 .boton-mapa, .boton-pasear { display: flex; align-items: center; gap: var(--space-2); min-height: var(--tap); padding: 0 var(--space-3); border: 0; background: none; font-weight: 600; white-space: nowrap; }
 .pastilla, .enlace { position: relative; min-height: 32px; padding: 0; border: 0; background: none; font-size: 15px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; white-space: nowrap; }
 .pastilla::after, .enlace::after { content: ''; position: absolute; inset: -6px -4px; }
@@ -104,8 +113,10 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .marca-yo { width: 22px; height: 22px; border-radius: 50%; background: #1a73e8; border: 4px solid #fff; box-shadow: 0 0 0 8px rgb(26 115 232 / .22); z-index: 4; }
 .boton-cerca { display: grid !important; place-items: center; }
 .boton-cerca:disabled { opacity: .5; }
-.boton-cerca svg { width: 22px; height: 22px; }
-.boton-cerca .lleno { fill: currentColor; stroke: none; }
+.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out { display: grid !important; place-items: center; }
+.maplibregl-ctrl-zoom-in .ic, .maplibregl-ctrl-zoom-out .ic { width: 26px; height: 26px; }
+.maplibregl-ctrl-attrib.maplibregl-compact { border-radius: 0; background-color: var(--c-papel); }
+.maplibregl-ctrl-attrib-button { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle fill='%23f5b79f' cx='12' cy='5' r='3.3'/%3E%3Cpath fill='%231d4e74' transform='translate(12 16.2)' d='M0 -6.6C2.6 -2.97 2.6 2.97 0 6.6C-2.6 2.97 -2.6 -2.97 0 -6.6z'/%3E%3C/svg%3E") center / 18px no-repeat !important; }
 
 /* Línea del tiempo: una raya por año */
 .tiempo { position: fixed; z-index: 10; inset: auto 0 0; padding: var(--space-3) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom, 0px)); background: var(--c-papel); }
@@ -141,6 +152,7 @@ dialog::backdrop { background: var(--c-velo); }
 .visor { width: 100%; height: 100dvh; max-width: none; max-height: none; overflow-y: auto; background: var(--c-franja); color: var(--c-osc); transition: background-color .24s; }
 .visor-cab { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; min-height: calc(var(--cab) + env(safe-area-inset-top, 0px)); padding: env(safe-area-inset-top, 0px) var(--space-1) 0 var(--space-4); background: var(--c-papel); color: var(--c-tinta); }
 .visor-cab .marca { flex: 1; }
+.visor-cab { --c-icono: var(--c-logo); --c-sol: #f5b79f; }
 .visor-posicion { padding: 0 var(--space-2); font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; }
 .visor:not(.paseo) .boton-mapa, .paseo #visor-cerrar { display: none; }
 .visor-foto { position: relative; display: grid; background: var(--c-franja-2); touch-action: pan-y pinch-zoom; }
@@ -160,13 +172,14 @@ dialog::backdrop { background: var(--c-velo); }
 .visor-lugar strong { font-weight: 500; color: var(--c-osc); }
 .visor-flechas { flex: none; display: flex; }
 .visor-flechas .boton-redondo { width: 52px; height: 52px; background: var(--c-franja-2); }
-.visor-flechas .visor-sig { background: var(--c-osc); color: var(--c-franja); }
+.visor-flechas .visor-sig { background: var(--c-osc); --c-icono: var(--c-franja); }
+.visor-flechas .ic { width: 36px; height: 36px; }
 #visor-desc { margin-top: var(--space-4); max-width: 62ch; }
 .visor-ria { position: relative; aspect-ratio: 342 / 120; margin-top: var(--space-6); }
 .visor-ria::before { content: ''; position: absolute; inset: 0; background: var(--c-franja-2); -webkit-mask: url(../img/ria.png) 0 0 / 100% 100%; mask: url(../img/ria.png) 0 0 / 100% 100%; }
 .visor-ria i { position: absolute; width: 14px; height: 14px; margin: -7px; border-radius: 50%; background: var(--c-osc); }
 .visor-ria.fuera { display: none; }
-.visor-regla { width: 100%; height: 40px; margin-top: var(--space-6); stroke: none; fill: var(--c-osc); overflow: visible; }
+.visor-regla { width: 100%; height: 40px; margin-top: var(--space-6); fill: var(--c-osc); overflow: visible; }
 .visor-regla rect:not(.mio) { opacity: .34; }
 .visor-acciones { margin-top: var(--space-6); border-top: 1px solid var(--c-franja-2); }
 .accion { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); width: 100%; min-height: 52px; padding: 0; border: 0; border-bottom: 1px solid var(--c-franja-2); background: none; font-weight: 500; text-align: left; text-decoration: none; }
