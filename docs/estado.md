@@ -1,11 +1,11 @@
 # Estado
 
-**Actualizado el 24/12/2026.** Solo la situación actual; una página como máximo.
+**Actualizado el 25/12/2026.** Solo la situación actual; una página como máximo.
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
-- 863 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`) y 49 de otros archivos y museos. Incluye los pueblos de la ría.
+- 959 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`), 96 del Centro Português de Fotografia y 49 de otros archivos y museos. Incluye los pueblos de la ría.
 - Diseño nuevo publicado el 24/12/2026, con mapa de OpenFreeMap, logo «Postal turística», buscador, «Cerca de mí» y «Ver cómo está hoy». `editor.html` sigue con el diseño y el mapa anteriores.
-- Ubicación: 163 confirmadas, 533 aproximadas y 167 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
+- Ubicación: 163 confirmadas, 605 aproximadas y 191 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
@@ -15,7 +15,7 @@
 
 Publicadas tres tandas: 234, 209 y 14 fotos.
 
-96 fotos más del Centro Português de Fotografia, preparadas el 25/12/2026 y sin publicar: esperan el sí del usuario.
+El 25/12/2026 se publicaron 96 fotos más, del Centro Português de Fotografia (1900-1967).
 
 El Arquivo Dixital pide a veces una comprobación automática y no entrega la imagen grande; la web enseña entonces la pequeña de Europeana.
 

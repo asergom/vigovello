@@ -47,3 +47,5 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 - Sátiras, alegorías y objetos sobre la batalla de Rande que no muestran Vigo.
 - Importación automática y periódica de fotos.
 - Situar o revisar las fotos una a una a mano.
+| 25/12/2026 | Publicar 96 fotos del Centro Português de Fotografia (1900-1967), enlazadas sin guardar copia. El visor del archivo indica CC BY-SA 4.0; sus normas generales piden permiso para las copias que facilita el archivo, y se avisó de ello al usuario antes de su sí. | Vigente |
+| 25/12/2026 | No se crea cuenta de Wikimedia: el 25/12/2026 bloqueó los servidores de Claude hasta 2031, también con cuenta. | Vigente |

@@ -235,6 +235,7 @@
 
   // Nombres de lugar genéricos. Los topónimos oficiales (Porta do Sol, O Berbés…) no se traducen.
   const LUGARES = {
+    'Campo de Granada': { es: 'Campo de Granada', gl: 'Campo de Granada', en: 'Campo de Granada', pt: 'Campo de Granada', fr: 'Campo de Granada' },
     'Vigo (sin ubicar)': { es: 'Vigo (sin ubicar)', gl: 'Vigo (sen localizar)', en: 'Vigo (not located)', pt: 'Vigo (sem localização)', fr: 'Vigo (non localisé)' },
     'Ría de Vigo': { es: 'Ría de Vigo', gl: 'Ría de Vigo', en: 'Vigo estuary', pt: 'Ria de Vigo', fr: 'Ria de Vigo' },
     'Puerto de Vigo': { es: 'Puerto de Vigo', gl: 'Porto de Vigo', en: 'Port of Vigo', pt: 'Porto de Vigo', fr: 'Port de Vigo' },

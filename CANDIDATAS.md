@@ -18,7 +18,6 @@ Para que la web pueda mostrarlas hace falta una dirección de imagen permanente.
 |---|---|---|
 | ETH Zúrich, Dia 298-05341 | Buscar el número en [E-Pics](https://e-pics3.ethz.ch/en/home_en/) | Mirar título, fecha y licencia. Las diapositivas de la ETH suelen ser CC BY-SA 4.0. |
 | ETH Zúrich, Fel 045353 y Fel 045354 | Ídem | Miniaturas con marca de agua: probablemente con derechos. Confirmar; si no son libres, descartar o pedir permiso a la ETH. |
-| Fotos estereoscópicas de Vigo hacia 1900, de Aurelio Paz dos Reis (Príncipe, Porta do Sol, Praza da Constitución, Campo de Granada, el Castro, A Laxe) | [Centro Português de Fotografia](https://cpf.pt/), referencias «PT-CPF-APR». Descritas en [este artículo de VigoÉ](https://www.vigoe.es/vigo/mas-vigo/las-increibles-fotos-estereoscopicas-del-vigo-de-1900/) | El autor murió en 1931, así que deberían ser de dominio público. Revisar las condiciones de uso del CPF. |
 | Fotos de Vigo del Nationaal Archief no publicadas en Commons | [Buscador de fotos libres](https://nationaalarchief.nl/onderzoeken/zoeken?activeTab=photos&qf_nao_download=Direct%20beschikbaar&rm=gallery), buscar «Vigo» | Valen las que tengan botón de descarga y digan «CC0», «Public Domain» o «Rechtenvrij». |
 | Revistas ilustradas antiguas no publicadas en Commons | [Hemeroteca Digital](https://hemerotecadigital.bne.es/) y [Biblioteca Digital Hispánica](https://bdh.bne.es/) de la BNE | Buscar «Vigo» en *La Ilustración Española y Americana*, *Blanco y Negro*, *Nuevo Mundo*… Valen las obras en dominio público. |
 
@@ -158,7 +157,6 @@ Ninguna se publica mientras no se resuelva lo que falta.
 |---|---|---|
 | **10 fotos de Vigo de hacia 1910** (Berbés, la Alameda, Puerta del Sol, el puerto, vistas generales) | «Spain», de Albert F. Calvert (1911): [ficha](https://archive.org/details/spain0000albe), láminas anterior y posterior a la página 180 | Calvert murió en 1946: libres el **1/1/2027** si las hizo él. El libro no dice de quién es cada una; en otros suyos avisa de que también usó fotógrafos contratados. |
 | Las fotos más antiguas de la ría (1870, rescate de los galeones de Rande), atribuidas a Henri Durand-Brager (†1879) | Biblioteca Municipal de Angers, commulysse.angers.fr | Permitir la web y leer sus condiciones. Por antigüedad son de dominio público. |
-| Unas 24 fotos estereoscópicas de Vigo de 1900, de Aurélio Paz dos Reis (†1931) | Centro Português de Fotografia, PT-CPF-APR-001-001-002258 y siguientes | Permitir digitarq.cpf.arquivos.pt y leer sus condiciones. |
 | Fotos aéreas históricas (vuelos de 1945 y 1956) | Instituto Geográfico Nacional, CC BY 4.0 | Permitir ign.es y ver si se pueden enlazar. |
 | Barcos y Vigo en archivos militares | Biblioteca Virtual de Defensa | Permitir la web. |
 | Más de 20 fotos de Vigo de Ruth Matilda Anderson (†1983), 1924-1928 | Hispanic Society of America | Pedir permiso. |
