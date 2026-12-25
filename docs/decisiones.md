@@ -4,7 +4,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente; el dibujo cambia el 24/12/2026 |
+| 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente; el logo VV se cambia el 25/12/2026 por el de las gaviotas |
 | 14/10/2026 | La web es un visor: enlaza las fotos desde su origen y no las guarda. | Vigente |
 | 14/10/2026 | No crear ni automatizar nada en GitHub sin permiso. | Vigente |
 | 14/10/2026 | Las fotos sin lugar conocido se sitúan en un punto razonable, con la etiqueta «Ubicación sin confirmar», y los visitantes pueden proponer otra. | Vigente |
@@ -27,8 +27,8 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 24/12/2026 | La frase de «Acerca de» sobre que la web no guarda fotografías se deja como está, pese a las 2 copias. | Revocada el 24/12/2026 |
 | 24/12/2026 | «Acerca de» dice que la web es un visor y que solo guarda copia de alguna imagen de dominio público. | Vigente |
 | 24/12/2026 | Mapa base: OpenFreeMap, como en las otras webs del usuario, en tonos pastel. Sustituye a las teselas de OpenStreetMap. | Vigente |
-| 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Vigente; las 111 del círculo se reparten por zonas el 24/12/2026 |
-| 24/12/2026 | Logo «Postal turística»: la doble V y el nombre con letra de postal antigua (tipo Oleo Script, de licencia libre). El usuario lo eligió entre tres; el del mapa plegado lo descartó por feo. | Vigente |
+| 24/12/2026 | Nuevo diseño: las fotos se ven sobre el mapa, línea del tiempo por décadas y foto a pantalla completa. Las que no tienen lugar conocido van juntas en un círculo con su número. | Cambiada el 25/12/2026: se entra por una foto, no por el mapa; las 111 del círculo se reparten por zonas el 24/12/2026 |
+| 24/12/2026 | Logo «Postal turística»: la doble V y el nombre con letra de postal antigua (tipo Oleo Script, de licencia libre). El usuario lo eligió entre tres; el del mapa plegado lo descartó por feo. | Revocada el 25/12/2026 |
 | 24/12/2026 | Se añaden el buscador, «Cerca de mí» y «Ver cómo está hoy» (Google Street View), y una foto de portada elegida a mano en 33 lugares (`portadas` en `js/config.js`). | Vigente |
 | 24/12/2026 | Búsqueda nocturna: permiso para mirar muchas webs con fotos de Vigo y preparar tandas sin preguntar en cada paso. Publicarlas sigue necesitando el sí del usuario. | Vigente |
 | 24/12/2026 | Publicar las 234 fotos de la primera tanda nocturna, enlazadas desde su origen. | Vigente |
@@ -49,3 +49,6 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 - Situar o revisar las fotos una a una a mano.
 | 25/12/2026 | Publicar 96 fotos del Centro Português de Fotografia (1900-1967), enlazadas sin guardar copia. El visor del archivo indica CC BY-SA 4.0; sus normas generales piden permiso para las copias que facilita el archivo, y se avisó de ello al usuario antes de su sí. | Vigente |
 | 25/12/2026 | No se crea cuenta de Wikimedia: el 25/12/2026 bloqueó los servidores de Claude hasta 2031, también con cuenta. | Vigente |
+| 25/12/2026 | Diseño «La foto manda», minimalista: foto a toda la pantalla, franja lisa con el año y mapa con las fotos en su sitio, sin marcos ni sombras. El usuario no quiere nada recargado ni que parezca un mapa corriente. | Vigente |
+| 25/12/2026 | Logo «Contra el sol»: dos gaviotas azules delante de un sol rosado y el nombre en dos tonos. Descartados antes: las dos V enfrentadas, los cuadrados y el naranja con negro. | Vigente |
+| 25/12/2026 | El paseo de la portada lleva una foto por lugar. Quedan fuera las que no permiten recortes por su licencia, las de lugar sin confirmar, los dibujos y los recortes de revista. | Vigente |
