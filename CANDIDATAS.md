@@ -10,6 +10,8 @@ Para que la web pueda mostrarlas hace falta una dirección de imagen permanente.
 |---|---|---|---|---|
 | Mundial 1982: Italia–Polonia (0-0). Cabrini (n.º 4), Boniek y el portero Zoff. Spaarnestad Photo, fotógrafo desconocido. Nationaal Archief, inventario 7.000SPABB / 36572 | 14/06/1982 | Estadio de Balaídos | «Rechtenvrij» (libre de derechos) | http://hdl.handle.net/10648/35429da6-2819-a382-e063-6df0900a6686 |
 
+**Duda sobre esta foto (25/12/2026):** la ficha dice Vigo, 14/06/1982, 0-0, pero los datos guardados dentro de la imagen dicen «Halve finale Italie-Polen 2-0», la semifinal, que se jugó en Barcelona. No se publica hasta aclararlo. Ya no hace falta subirla a Commons: tiene enlace directo (`docs/fuentes.md`).
+
 ## 2. Comprobar la licencia y, si es libre, subir a Commons
 
 | Qué | Dónde | Qué hacer |
@@ -177,6 +179,15 @@ Ninguna se publica mientras no se resuelva lo que falta.
 | Monumento a Méndez Núñez recién inaugurado, 1890 | *La Ilustración Artística*, 29/9/1890: [portada](https://archive.org/details/AE148N457/page/n0/mode/1up). De una foto de C. Novoa | Fecha de muerte del fotógrafo. |
 | Desembarco de los generales Escario y Rubín y el lazareto de San Simón, septiembre de 1898 | *La Ilustración Española y Americana*: [página](https://archive.org/details/17LaIlustracinEspaaolaYAmericana18982/page/n167/mode/1up) y la siguiente. Fotos de Veiga y Valenzuela | Fechas de muerte. |
 | Casa donde nació y murió Méndez Núñez, dibujo de Pradilla, 1873 | *La Ilustración Española y Americana*: [mitad izquierda](https://archive.org/details/IlustracinEspaolaYAmericana1873/page/n243/mode/1up) y la página siguiente | Es de dominio público, pero está partida entre dos páginas: solo sirve si se guarda una copia con las dos mitades unidas. |
+
+## 13. Centro Português de Fotografia (25/12/2026)
+
+| Qué es | Dónde | Qué falta |
+|---|---|---|
+| Una banda de música en una calle y una mujer en la fuente del puerto, 1905-1913 | Alberto Marçal Brandão, PT/CPF/AMB/0005/000123 y 000124 | El propio archivo duda de que sea Vigo. |
+| «Palácio do Castelo de Monte», 1900-1911 (4 fotos) | PT/CPF/AMB/0005/000661, 000662, 000683 y 001078 | Saber si es Soutomaior o Baiona. |
+| 33 fotos «Barcelona, Vigo», 1975-1985 | PT/CPF/FJM/002/0118 | Separar las de Vigo, y las posteriores a 1982. |
+| Un tranvía en las afueras (1952) y un paseo marítimo (1946) | José Gouveia, PT/CPF/JGGJ/002/001073 y 000551 | Saber dónde son. |
 
 ## Descartadas
 

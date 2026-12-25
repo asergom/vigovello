@@ -15,6 +15,8 @@
 
 Publicadas tres tandas: 234, 209 y 14 fotos.
 
+96 fotos más del Centro Português de Fotografia, preparadas el 25/12/2026 y sin publicar: esperan el sí del usuario.
+
 El Arquivo Dixital pide a veces una comprobación automática y no entrega la imagen grande; la web enseña entonces la pequeña de Europeana.
 
 ## Pendiente
@@ -22,7 +24,7 @@ El Arquivo Dixital pide a veces una comprobación automática y no entrega la im
 1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
 3. 188 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
-4. Fotos que esperaban a que el usuario las subiera a Commons (`CANDIDATAS.md`, 1 y 2): no las va a subir a mano; buscar otra vía.
+4. Fotos que esperaban a que el usuario las subiera a Commons (`CANDIDATAS.md`, 1 y 2): no las va a subir a mano y Claude no puede subirlas (Wikimedia bloquea sus servidores). Vía: enlace directo al archivo o copia en `fotos/`.
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
 6. Situar mejor Escuela Obrera (h. 1900) y las que siguen sin confirmar, por tandas. Dudosas: «Tipos populares» (1906) y «Baile popular» (1905) pueden no ser de Vigo; el retrato de Francisco López Carballo (alcalde de Santiago) quizá sobre; «Pablo Iglesias y Heraclio Botana» lleva la fecha 1925 y sería de 1910 o 1915.
 7. Agrupar postales duplicadas: 110 fotos comparten título con otra.
