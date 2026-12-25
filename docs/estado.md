@@ -4,7 +4,7 @@
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
 - 959 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`), 96 del Centro Português de Fotografia y 49 de otros archivos y museos. Incluye los pueblos de la ría.
-- Diseño «La foto manda», publicado el 25/12/2026: se entra por una foto grande con su año, se pasea de lugar en lugar y «Mapa» enseña las fotos en su sitio. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. `editor.html` sigue con el primer diseño.
+- Diseño «La foto manda», publicado el 25/12/2026: se entra por una foto grande con su año, se pasea de lugar en lugar y «Mapa» enseña las fotos en su sitio. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. Iconos propios a juego con el logo, dentro de `index.html`. `editor.html` sigue con el primer diseño.
 - Ubicación: 163 confirmadas, 605 aproximadas y 191 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
