@@ -27,7 +27,7 @@
   --pin: 76px;
 }
 /* Los colores de cada pantalla, a partir de un solo tono */
-.panel, .visor {
+.panel, .visor, .portada {
   --c-franja: oklch(.875 .05 var(--tono));
   --c-franja-2: oklch(.8 .06 var(--tono));
   --c-osc: oklch(.29 .06 var(--tono));
@@ -71,6 +71,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .pastilla::after, .enlace::after { content: ''; position: absolute; inset: -6px -4px; }
 .pastilla[aria-pressed="true"] { font-weight: 600; text-decoration-thickness: 3px; }
 @media (hover: hover) and (pointer: fine) {
+  .portada-mapa:hover .portada-abrir { background: var(--c-tinta); }
   .boton:hover { background: var(--c-logo); color: #fff; }
   .boton-redondo:hover, .rotulo:hover { background: rgb(16 40 47 / .08); }
   .accion:hover span, .pastilla:hover, .enlace:hover { text-decoration-line: underline; text-decoration-thickness: 2px; }
@@ -144,7 +145,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .foto .anio { display: block; padding: var(--space-1) var(--space-2) 0; font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; }
 .sin-imagen { display: grid; place-content: center; padding: var(--space-3); text-align: center; font-size: 14px; line-height: 1.3; }
 
-/* Una foto, y la portada (.paseo) */
+/* Una foto */
 dialog { border: 0; padding: 0; color: inherit; background: var(--c-papel); }
 dialog:focus-visible, .visor h2:focus-visible { outline: 0; }
 dialog::backdrop { background: var(--c-velo); }
@@ -153,17 +154,13 @@ dialog::backdrop { background: var(--c-velo); }
 .visor-cab .marca { flex: 1; }
 .visor-cab { --c-icono: var(--c-logo); --c-sol: #f5b79f; }
 .visor-posicion { padding: 0 var(--space-2); font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; }
-.visor:not(.paseo) .boton-mapa, .paseo #visor-cerrar { display: none; }
-.visor-foto { position: relative; display: grid; background: var(--c-franja-2); touch-action: pan-y pinch-zoom; }
+.visor-foto { position: relative; display: grid; height: 56dvh; background: var(--c-franja-2); touch-action: pan-y pinch-zoom; }
 #visor-imagen { display: grid; place-items: center; min-width: 0; min-height: 0; cursor: zoom-in; }
-#visor-imagen img { max-width: 100%; max-height: 62dvh; min-width: min(100%, 320px); object-fit: contain; }
+#visor-imagen img { max-width: 100%; max-height: 56dvh; min-width: min(100%, 320px); object-fit: contain; }
 #visor-imagen .sin-imagen { min-height: 240px; }
-.visor-foto.llena { height: clamp(260px, 100dvh - var(--cab) - 262px, 720px); }
 .visor-foto.llena #visor-imagen { height: 100%; overflow: hidden; }
 .visor-foto.llena #visor-imagen img { width: 100%; height: 100%; max-height: none; object-fit: cover; object-view-box: inset(5%); }
-.visor-ficha { padding: var(--space-5) var(--space-5) var(--space-10); }
-.visor-grande { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-4); }
-.visor-grande > div:first-child { min-width: 0; }
+.visor-ficha { position: relative; padding: var(--space-5) var(--space-5) var(--space-10); }
 .visor-anio { margin-left: -.04em; font-size: 84px; font-weight: 600; letter-spacing: -.065em; line-height: .84; font-variant-numeric: lining-nums; white-space: nowrap; }
 .visor-anio.larga { font-size: 52px; line-height: .95; }
 .visor-anio small { display: block; margin: 0 0 var(--space-2) .1em; font-size: 24px; font-weight: 500; letter-spacing: -.03em; line-height: 1; }
@@ -172,10 +169,11 @@ dialog::backdrop { background: var(--c-velo); }
 .visor-ficha h2 { margin-top: var(--space-4); font-size: 24px; letter-spacing: -.03em; line-height: 1.12; }
 .visor-lugar { margin-top: var(--space-2); line-height: 1.35; color: var(--c-osc-2); }
 .visor-lugar strong { font-weight: 500; color: var(--c-osc); }
-.visor-flechas { flex: none; display: flex; }
-.visor-flechas .boton-redondo { width: 52px; height: 52px; background: var(--c-franja-2); }
-.visor-flechas .visor-sig { background: var(--c-osc); --c-icono: var(--c-franja); }
-.visor-flechas .ic { width: 28px; height: 28px; }
+/* Las flechas van pegadas a la esquina de la franja, así no dependen de lo largo que sea el título */
+.flechas { position: absolute; top: 0; right: 0; display: flex; }
+.flechas .boton-redondo { width: 52px; height: 52px; background: var(--c-franja-2); }
+.flechas .flecha-sig { background: var(--c-osc); --c-icono: var(--c-franja); }
+.flechas .ic { width: 28px; height: 28px; }
 #visor-desc { margin-top: var(--space-4); max-width: 62ch; }
 .visor-ria { position: relative; aspect-ratio: 342 / 120; margin-top: var(--space-6); }
 .visor-ria::before { content: ''; position: absolute; inset: 0; background: var(--c-franja-2); -webkit-mask: url(../img/ria.png) 0 0 / 100% 100%; mask: url(../img/ria.png) 0 0 / 100% 100%; }
@@ -208,6 +206,26 @@ dialog::backdrop { background: var(--c-velo); }
 
 .aviso { position: fixed; z-index: 40; inset: auto 0 var(--alto-tiempo, 130px); max-width: 520px; margin-inline: auto; padding: var(--space-4) var(--space-5); background: var(--c-tinta); color: #fff; }
 
+/* Portada: foto, franja con el año y el mapa asomando. Alturas fijas: al pasar de foto no se mueve nada */
+.portada { position: fixed; z-index: 8; inset: calc(var(--cab) + env(safe-area-inset-top, 0px)) 0 0; display: grid; grid-template-rows: minmax(0, 1fr) var(--alto-franja) calc(var(--alto-asoma) + var(--alto-abrir)); pointer-events: none; color: var(--c-osc); }
+body { --alto-franja: 154px; --alto-asoma: clamp(150px, 27dvh, 260px); --alto-abrir: calc(52px + env(safe-area-inset-bottom, 0px)); }
+body:not(.en-portada) :is(.portada, #btn-mapa), .en-portada :is(.tiempo, #btn-pasear, .maplibregl-ctrl-group) { display: none; }
+.portada > * { pointer-events: auto; }
+.en-portada #mapa { inset: auto 0 var(--alto-abrir); height: var(--alto-asoma); }
+.portada-foto { display: block; min-width: 0; padding: 0; border: 0; overflow: hidden; background: var(--c-franja-2); touch-action: pan-y pinch-zoom; }
+.portada-foto img { width: 100%; height: 100%; object-fit: cover; object-view-box: inset(5%); }
+.portada-franja { position: relative; min-width: 0; padding: var(--space-4) var(--space-4) 0; background: var(--c-franja); transition: background-color .24s; }
+.portada .visor-anio { display: flex; flex-direction: column; justify-content: flex-end; height: 62px; font-size: 72px; }
+.portada .visor-anio.larga { font-size: 48px; }
+.portada .visor-anio:has(small) { display: block; font-size: 52px; }
+.portada .visor-anio small { font-size: 16px; margin-bottom: 3px; }
+.portada h2 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: var(--space-2); font-size: 20px; letter-spacing: -.03em; line-height: 1.12; text-wrap: pretty; }
+.portada-credito { overflow: hidden; margin-top: var(--space-1); font-size: 12px; line-height: 1.3; color: var(--c-osc-2); white-space: nowrap; text-overflow: ellipsis; }
+.portada-mapa { display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; background: none; }
+.portada-hueco { flex: 1; }
+.portada-abrir { --c-icono: var(--c-papel); --c-sol: #f5b79f; display: flex; align-items: center; justify-content: center; gap: var(--space-3); width: 100%; height: var(--alto-abrir); padding: 0 var(--space-3) env(safe-area-inset-bottom, 0px); background: var(--c-logo); color: #fff; font-weight: 600; white-space: nowrap; transition: background-color .16s; }
+.portada-mapa:active .portada-abrir { background: var(--c-tinta); }
+
 /* ===== 5 · Pantallas ===== */
 @media (max-width: 760px) {
   .con-panel .maplibregl-ctrl-bottom-right { display: none; }
@@ -239,6 +257,19 @@ dialog::backdrop { background: var(--c-velo); }
   .panel-cab h2 { font-size: 52px; }
   .galeria li { max-width: calc(var(--r, 1.4) * 240px); }
 
+  /* Portada: la foto a la derecha; a la izquierda, su franja y el mapa */
+  body { --izquierda: clamp(360px, 38vw, 600px); --alto-asoma: calc((100dvh - var(--cab)) * .5); --alto-abrir: 60px; }
+  .portada { grid-template: minmax(0, 1fr) calc(var(--alto-asoma) + var(--alto-abrir)) / var(--izquierda) minmax(0, 1fr); }
+  .portada-foto { grid-area: 1 / 2 / 3 / 3; }
+  .portada-franja { grid-area: 1 / 1; padding: var(--space-6) var(--space-8) 0; }
+  .portada-mapa { grid-area: 2 / 1; }
+  .en-portada #mapa { right: auto; width: var(--izquierda); }
+  .portada .visor-anio { height: auto; font-size: clamp(88px, 17dvh, 150px); }
+  .portada .visor-anio.larga, .portada .visor-anio:has(small) { font-size: clamp(56px, 11dvh, 96px); }
+  .portada h2 { margin-top: var(--space-4); font-size: 26px; }
+  .portada-credito { margin-top: var(--space-2); font-size: 14px; }
+  .portada-abrir { font-size: 18px; }
+
   /* La foto a la derecha, entera de alto; a la izquierda, su franja */
   .visor[open] { display: grid; grid-template: auto minmax(0, 1fr) / clamp(340px, 32vw, 460px) minmax(0, 1fr); overflow: hidden; }
   .visor-cab { position: static; padding-inline: var(--space-8) var(--space-3); }
@@ -254,9 +285,9 @@ dialog::backdrop { background: var(--c-velo); }
   #visor-desc { margin-bottom: var(--space-8); }
   .visor-ria.fuera { display: block; visibility: hidden; }
   .visor-ria, .visor-regla, .credito { flex: none; }
-  .visor-flechas { position: fixed; right: 0; bottom: 0; z-index: 2; }
-  .visor-flechas .boton-redondo { width: 64px; height: 64px; }
-  .visor-flechas .visor-ant { background: var(--c-franja); }
+  .flechas { position: fixed; top: auto; bottom: 0; z-index: 2; }
+  .flechas .boton-redondo { width: 64px; height: 64px; }
+  .flechas .boton-redondo:first-child { background: var(--c-franja); }
 }
 @media (min-width: 761px) and (max-height: 820px) {
   .visor-ria { display: none !important; }

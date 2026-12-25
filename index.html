@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="css/web.css">
   <link rel="icon" href="img/logo-vv.svg" type="image/svg+xml">
 </head>
-<body>
+<body class="en-portada">
   <!-- Iconos propios: trazo grueso azul y, en cada uno, el sol coral del logo -->
   <svg width="0" height="0" class="oculto" aria-hidden="true">
     <symbol id="i-fotos" viewBox="0 0 24 24"><rect class="l" x="2.4" y="4" width="19.2" height="16" rx="1.6"/><circle class="s" cx="8" cy="9.4" r="2.5"/><path class="t" d="M3 17.6C6 13.2 8.8 13 11.6 15.8C14.4 11.6 17.6 10.8 21 14V19.6H3z"/></symbol>
@@ -38,12 +38,29 @@
   <header class="cabecera">
     <div class="marca"><h1><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></h1></div>
     <div class="ajustes">
+      <button id="btn-mapa" class="rotulo" type="button"><svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg><span data-i18n="ver_mapa"></span></button>
       <button id="btn-pasear" class="rotulo" type="button"><svg class="ic" aria-hidden="true"><use href="#i-fotos"/></svg><span data-i18n="grupo_fotos"></span></button>
       <button id="btn-buscar" class="rotulo" type="button"><svg class="ic" aria-hidden="true"><use href="#i-buscar"/></svg><span data-i18n="buscar"></span></button>
       <label class="rotulo idioma"><svg class="ic" aria-hidden="true"><use href="#i-idioma"/></svg><span id="idioma-nombre" aria-hidden="true"></span><select id="sel-idioma" data-i18n-aria="idioma"></select></label>
       <button id="btn-acerca" class="rotulo" type="button" data-i18n-aria="acerca"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Info</span></button>
     </div>
   </header>
+
+  <!-- Portada: una foto grande y, en la misma pantalla, el mapa con su lugar marcado.
+       El mapa que asoma es el de siempre (#mapa); al tocarlo pasa a ocupar toda la pantalla -->
+  <section id="portada" class="portada" aria-labelledby="portada-titulo">
+    <button id="portada-foto" class="portada-foto" type="button"></button>
+    <div class="portada-franja">
+      <p id="portada-anio" class="visor-anio"></p>
+      <h2 id="portada-titulo"></h2>
+      <p id="portada-credito" class="portada-credito"></p>
+      <div class="flechas">
+        <button id="portada-ant" class="boton-redondo" type="button" data-i18n-aria="anterior"><svg class="ic" aria-hidden="true"><use href="#i-anterior"/></svg></button>
+        <button id="portada-sig" class="boton-redondo flecha-sig" type="button" data-i18n-aria="siguiente"><svg class="ic" aria-hidden="true"><use href="#i-siguiente"/></svg></button>
+      </div>
+    </div>
+    <button id="portada-mapa" class="portada-mapa" type="button"><span class="portada-hueco"></span><span class="portada-abrir"><svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg><span id="portada-texto"></span></span></button>
+  </section>
 
   <!-- Línea del tiempo: cada barra es una década y su altura, el número de fotos -->
   <section class="tiempo" id="tiempo" data-i18n-aria="epoca">
@@ -67,12 +84,11 @@
     <ul id="panel-galeria" class="galeria"></ul>
   </aside>
 
-  <!-- Una foto. También es la portada: un paseo de lugar en lugar -->
+  <!-- Una foto, con todos sus datos -->
   <dialog id="visor" class="visor" aria-labelledby="visor-titulo">
     <div class="visor-cab">
       <div class="marca"><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></div>
       <span id="visor-posicion" class="visor-posicion"></span>
-      <button id="visor-mapa" class="rotulo boton-mapa" type="button" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg><span data-i18n="ver_mapa"></span></button>
       <button id="visor-cerrar" class="boton-redondo" type="button" data-i18n-aria="cerrar" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
     </div>
     <div class="visor-foto" id="visor-foto"><div id="visor-imagen"></div></div>
@@ -83,9 +99,9 @@
           <h2 id="visor-titulo" tabindex="-1"></h2>
           <p id="visor-lugar" class="visor-lugar"></p>
         </div>
-        <div class="visor-flechas">
+        <div class="flechas">
           <button class="boton-redondo visor-ant" type="button" data-i18n-aria="anterior"><svg class="ic" aria-hidden="true"><use href="#i-anterior"/></svg></button>
-          <button class="boton-redondo visor-sig" type="button" data-i18n-aria="siguiente"><svg class="ic" aria-hidden="true"><use href="#i-siguiente"/></svg></button>
+          <button class="boton-redondo flecha-sig visor-sig" type="button" data-i18n-aria="siguiente"><svg class="ic" aria-hidden="true"><use href="#i-siguiente"/></svg></button>
         </div>
       </div>
       <p id="visor-estimada" class="visor-estimada" hidden></p>

@@ -172,6 +172,7 @@
     pintar();
     if (mapa && mapa.isStyleLoaded()) VVMapa.idioma(mapa, I.idioma);
     if (lugarAbierto && lugares.has(lugarAbierto)) abrirLugar(lugarAbierto, true);
+    if (enPortada() && paseo.length) pintarPortada(true);
   });
   aplicarTextos();
 
@@ -182,9 +183,10 @@
       fotos = (datos.fotos || datos).filter((f) => typeof f.lat === 'number' && typeof f.lng === 'number');
       pintar();
       leerEnlace();
-      if (!lugarAbierto && !$('visor').open) pasear();
+      if (!lugarAbierto) pasear();
     })
     .catch((e) => {
+      document.body.classList.remove('en-portada');
       $('contador').textContent = t('error_carga');
       console.error('Error cargando', C.datos, e);
     });
@@ -255,6 +257,7 @@
       l.sinConfirmar = l.fotos.every(sinConfirmar);
     });
     $('contador').textContent = I.plural(lista.length, 'foto', 'fotos') + ' ' + t('en_lugares') + ' ' + I.plural(lugares.size, 'lugar', 'lugares');
+    $('portada-texto').textContent = t('ver_en_mapa', fotos.length);
     pintarTiempo();
     pintarPines();
   }
@@ -263,7 +266,7 @@
   // Si no carga, se prueba con la siguiente (tres como mucho).
   function ponerPortada(p) {
     const elegida = (f) => C.portadas.includes(f.id);
-    const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
+    const dibujo = (f) => /\((grabado|pintura|dibujo|ilustración|escultura)/i.test(f.titulo || '');
     const lista = p.l.fotos.slice().sort((a, b) => elegida(b) - elegida(a) || dibujo(a) - dibujo(b)).slice(0, 3);
     (function probar() {
       const f = lista.shift();
@@ -281,7 +284,7 @@
       const n = l.fotos.length;
       const nombre = nombreLugar(l);
       el.type = 'button';
-      el.className = 'pin pin-punto' + (l.sinConfirmar ? ' pin-duda' : '') + (k === lugarAbierto ? ' pin-abierto' : '');
+      el.className = 'pin pin-punto' + (l.sinConfirmar ? ' pin-duda' : '') + (marcado({ k }) ? ' pin-abierto' : '');
       const monton = l.nombre === SIN_UBICAR;
       if (monton) { el.classList.replace('pin-punto', 'pin-monton'); }
       el.title = nombre;
@@ -308,7 +311,7 @@
     const libre = (a) => puestos.every((b) =>
       Math.abs(a.x - b.x) >= a.lado + b.lado || a.y - a.arriba >= b.y + b.abajo || b.y - b.arriba >= a.y + a.abajo);
     const orden = pines.slice().sort((a, b) => b.monton - a.monton ||
-      (b.k === lugarAbierto) - (a.k === lugarAbierto) || a.l.sinConfirmar - b.l.sinConfirmar || b.l.fotos.length - a.l.fotos.length);
+      marcado(b) - marcado(a) || a.l.sinConfirmar - b.l.sinConfirmar || b.l.fotos.length - a.l.fotos.length);
     orden.forEach((p) => {
       const m = maplibregl.MercatorCoordinate.fromLngLat([p.l.lng, p.l.lat]);
       const medio = media * (p.l.fotos.length >= 30 ? 1.4 : 1);
@@ -326,12 +329,17 @@
     });
   }
 
+  // El lugar abierto o, en la portada, el de la foto que se ve
+  const marcado = (p) => p.k === (lugarAbierto || lugarPortada);
+  const marcarPin = () => pines.forEach((p) => p.el.classList.toggle('pin-abierto', marcado(p)));
+
   // ---------- Panel de un lugar ----------
   function abrirLugar(k, sinMover) {
     const l = lugares.get(k);
     if (!l) return;
+    salirPortada();
     lugarAbierto = k;
-    pines.forEach((p) => p.el.classList.toggle('pin-abierto', p.k === k));
+    marcarPin();
     if (mapa) repartir();
     $('panel-titulo').textContent = nombreLugar(l);
     const anios = l.fotos.map((f) => f.anio).filter(Boolean);
@@ -382,7 +390,7 @@
     $('panel').inert = true;
     document.body.classList.remove('con-panel');
     lugarAbierto = null;
-    pines.forEach((p) => p.el.classList.remove('pin-abierto'));
+    marcarPin();
     enlace('');
   }
   $('panel-cerrar').addEventListener('click', cerrarPanel);
@@ -410,11 +418,8 @@
   })();
 
   // ---------- Visor ----------
-  let paseando = false;     // el visor abierto como portada, de lugar en lugar
-  function abrirVisor(lista, i, paseo) {
-    paseando = !!paseo;
-    $('visor').classList.toggle('paseo', paseando);
-    $('visor-foto').classList.toggle('llena', paseando);
+  function abrirVisor(lista, i) {
+    $('visor-foto').classList.remove('llena');
     fotosVisor = lista;
     indiceVisor = i;
     if (!$('visor').open) $('visor').showModal();
@@ -427,7 +432,7 @@
   // y los recortes de revista de fotos/, que son pequeños y se ven mal en grande.
   let paseo = [];
   function prepararPaseo() {
-    const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
+    const dibujo = (f) => /\((grabado|pintura|dibujo|ilustración|escultura)/i.test(f.titulo || '');
     const valor = (f) => (f.anio && !f.fecha_estimada ? 2 : 0) + (C.portadas.includes(f.id) ? 1 : 0);   // mejor si el archivo da el año
     const grupos = new Map();
     fotos.forEach((f) => {
@@ -446,18 +451,83 @@
       f = mejor < 0 ? null : quedan.splice(mejor, 1)[0];
     }
   }
+  // ---------- Portada ----------
+  let indicePaseo = 0;
+  let lugarPortada = null;  // lugar de la foto de portada, marcado en el mapa
+  const enPortada = () => document.body.classList.contains('en-portada');
+
   function pasear() {
     if (!paseo.length) prepararPaseo();
-    if (paseo.length) abrirVisor(paseo, Math.max(0, paseo.indexOf(ultimaPaseo)), true);
+    if (!paseo.length) { salirPortada(); return; }
+    if (epoca) { epoca = ''; pintar(); }
+    cerrarPanel();
+    document.body.classList.add('en-portada');
+    pintarPortada(true);
   }
-  let ultimaPaseo = null;
-  $('btn-pasear').addEventListener('click', () => { cerrarPanel(); pasear(); });
-  // Al salir del paseo, el mapa se queda en el lugar de la última foto
-  $('visor-mapa').addEventListener('click', () => {
-    const f = fotosVisor[indiceVisor];
-    if (paseando && f && mapa) mapa.jumpTo({ center: [f.lng, f.lat], zoom: Math.max(mapa.getZoom(), 14) });
+  function salirPortada() {
+    if (!enPortada()) return;
+    document.body.classList.remove('en-portada');
+    lugarPortada = null;
+    marcarPin();
+    if (mapa) { mapa.resize(); repartir(); }
+  }
+
+  function pintarPortada(deGolpe) {
+    const f = paseo[indicePaseo];
+    $('portada-foto').innerHTML = '';
+    ponerImagen($('portada-foto'), f, true);
+    ponerAnio($('portada-anio'), f);
+    $('portada-titulo').textContent = txt(f).titulo;
+    $('portada-credito').textContent = [f.autor || t('autor_desconocido'), f.fuente, f.licencia && I.licencia(f.licencia).replace(/ \(.*\)$/, '')].filter(Boolean).join('. ') + '.';
+    VVColor.de(f).then((c) => { if (paseo[indicePaseo] === f) VVColor.poner($('portada'), c); });
+    precargar(paseo[(indicePaseo + 1) % paseo.length]);
+    lugarPortada = clave(f.lat, f.lng);
+    marcarPin();
+    if (!mapa) return;
+    if (deGolpe) mapa.resize();
+    mapa[deGolpe ? 'jumpTo' : 'easeTo']({ center: [f.lng, f.lat], zoom: 14 });
+    repartir();
+  }
+  function moverPortada(d) {
+    if (!paseo.length) return;
+    indicePaseo = (indicePaseo + d + paseo.length) % paseo.length;
+    pintarPortada();
+  }
+
+  $('portada-ant').addEventListener('click', () => moverPortada(-1));
+  $('portada-sig').addEventListener('click', () => moverPortada(1));
+  $('portada-foto').addEventListener('click', () => { if (paseo.length) abrirVisor(paseo, indicePaseo); });
+  deslizar($('portada-foto'), moverPortada);
+  $('btn-pasear').addEventListener('click', pasear);
+  // El mapa se abre en el lugar de la foto que se estaba viendo
+  $('btn-mapa').addEventListener('click', salirPortada);
+  $('portada-mapa').addEventListener('click', salirPortada);
+  document.addEventListener('keydown', (e) => {
+    if (!enPortada() || document.querySelector('dialog[open]')) return;
+    if (e.key === 'ArrowLeft') moverPortada(-1);
+    if (e.key === 'ArrowRight') moverPortada(1);
   });
-  const precargar = (f) => { if (f && paseando && f.imagen) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.src = f.imagen; } };
+
+  const precargar = (f) => { if (f && enPortada() && f.imagen) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.src = f.imagen; } };
+
+  // Año de la foto. El que proponemos nosotros lleva «Cerca de» y un asterisco
+  function ponerAnio(el, f) {
+    if (f.fecha_estimada) el.innerHTML = '<small>' + escapar(t('cerca_de')) + ' </small>' + f.anio + '<sup>*</sup>';
+    else el.textContent = textoFecha(f);
+    el.classList.toggle('larga', !f.fecha_estimada && textoFecha(f).length > 4);
+  }
+
+  // Deslizar con el dedo para pasar a otra foto
+  function deslizar(z, mover) {
+    let x0 = null, y0 = 0;
+    z.addEventListener('touchstart', (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+    z.addEventListener('touchend', (e) => {
+      if (x0 === null || (window.visualViewport && visualViewport.scale > 1.05)) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) mover(dx < 0 ? 1 : -1);
+    });
+  }
 
   // Todas las fotos, año a año, con el de esta foto marcado
   const ANIO0 = 1860, ANIO1 = 1983;
@@ -491,10 +561,8 @@
     $('visor-imagen').innerHTML = '';
     ponerImagen($('visor-imagen'), f, true);
     $('visor').scrollTop = 0;
-    // La fecha propuesta por nosotros lleva «Cerca de» encima, un asterisco y, debajo, el motivo
-    if (f.fecha_estimada) $('visor-anio').innerHTML = '<small>' + escapar(t('cerca_de')) + ' </small>' + f.anio + '<sup>*</sup>';
-    else $('visor-anio').textContent = textoFecha(f);
-    $('visor-anio').classList.toggle('larga', !f.fecha_estimada && textoFecha(f).length > 4);
+    ponerAnio($('visor-anio'), f);
+    // Si la fecha la proponemos nosotros, debajo va el motivo
     const motivo = f.fecha_estimada && t('est_motivo')[f.fecha_estimada];
     $('visor-estimada').hidden = !f.fecha_estimada;
     $('visor-estimada').textContent = f.fecha_estimada ? '* ' + t('est_nota') + (motivo ? ': ' + motivo : '') + '.' : '';
@@ -528,21 +596,21 @@
     const varias = fotosVisor.length > 1;
     document.querySelector('.visor-ant').hidden = !varias;
     document.querySelector('.visor-sig').hidden = !varias;
-    $('visor-posicion').hidden = !varias || paseando;
+    $('visor-posicion').hidden = !varias;
     $('visor-posicion').textContent = (indiceVisor + 1) + ' ' + t('de') + ' ' + fotosVisor.length;
-    if (f.id && !paseando) enlace('foto=' + encodeURIComponent(f.id));
+    if (f.id) enlace('foto=' + encodeURIComponent(f.id));
   }
 
   function moverVisor(d) {
     if (fotosVisor.length < 2) return;
     indiceVisor = (indiceVisor + d + fotosVisor.length) % fotosVisor.length;
-    $('visor-foto').classList.toggle('llena', paseando);
+    $('visor-foto').classList.remove('llena');
     mostrarFoto();
   }
   document.querySelector('.visor-ant').addEventListener('click', () => moverVisor(-1));
   document.querySelector('.visor-sig').addEventListener('click', () => moverVisor(1));
   $('visor').addEventListener('close', () => {
-    if (paseando) { ultimaPaseo = fotosVisor[indiceVisor]; paseando = false; }
+    if (enPortada() && fotosVisor === paseo && indicePaseo !== indiceVisor) { indicePaseo = indiceVisor; pintarPortada(); }
     enlace(lugarAbierto ? 'lugar=' + lugarAbierto : '');
   });
   $('visor').addEventListener('keydown', (e) => {
@@ -553,18 +621,7 @@
   // Tocar la foto la enseña entera o a toda la pantalla
   $('visor-imagen').addEventListener('click', () => $('visor-foto').classList.toggle('llena'));
 
-  // Deslizar con el dedo sobre la foto para pasar a otra
-  (function () {
-    const z = $('visor-foto');
-    let x0 = null, y0 = 0;
-    z.addEventListener('touchstart', (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
-    z.addEventListener('touchend', (e) => {
-      if (x0 === null || (window.visualViewport && visualViewport.scale > 1.05)) return;
-      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
-      x0 = null;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) moverVisor(dx < 0 ? 1 : -1);
-    });
-  })();
+  deslizar($('visor-foto'), moverVisor);
 
   $('btn-acerca').addEventListener('click', () => $('acerca').showModal());
   document.querySelectorAll('dialog').forEach((d) => d.addEventListener('click', (e) => {
