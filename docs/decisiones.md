@@ -63,3 +63,4 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 25/12/2026 | Publicar las 316 postales antiguas del Concello de Vigo, vistas en la muestra, enlazadas desde su web y citándolo. | Vigente |
 | 25/12/2026 | «Termina con esto y para ya»: no se buscan más fotos hasta que el usuario lo pida. | Vigente |
 | 25/12/2026 | La portada enseña el mapa de verdad debajo de la foto (a su lado, en ordenador), con un botón que dice cuántas fotos hay en él, para que se note que la web es un mapa. Las flechas van siempre en el mismo sitio, sea cual sea el largo del título. | Vigente |
+| 25/12/2026 | La web se muda a Cloudflare, https://vigovello.pages.dev, para compartirla sin que aparezca el usuario de GitHub. Se quita de «Acerca de» el enlace para colaborar, que llevaba a GitHub, y las copias de `fotos/` se enlazan con ruta relativa. En la web no va ninguna dirección ni nombre del usuario. | Vigente |

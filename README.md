@@ -2,7 +2,7 @@
 
 Mapa de fotografías históricas de Vigo, al estilo de [OldNYC](https://www.oldnyc.org): cada punto del mapa es un lugar y, al pulsarlo, aparecen las fotos que se tomaron allí.
 
-Es una web estática (HTML, CSS y JavaScript, sin compilar nada), así que se publica gratis con **GitHub Pages**.
+Es una web estática (HTML, CSS y JavaScript, sin compilar nada), así que se publica gratis con **Cloudflare Pages**: https://vigovello.pages.dev.
 
 **VigoVello es un visor.** Solo guarda copia de 123 imágenes de dominio público de Internet Archive (`fotos/`), porque su web de origen falla. Para las demás, `data/fotos.json` guarda la dirección de la imagen en la web donde está alojada (Wikimedia Commons, archivos, bibliotecas…), su página de origen, su ubicación y sus datos. El navegador carga cada imagen directamente desde su origen, y el visor enlaza siempre a esa página.
 
@@ -33,11 +33,9 @@ CLAUDE.md                  cómo se trabaja en el proyecto
 docs/                      estado, decisiones y fuentes revisadas
 ```
 
-## Publicar en GitHub Pages
+## Publicar en Cloudflare Pages
 
-1. Crea un repositorio en GitHub (`vigovello`) y sube todo el contenido de esta carpeta.
-2. En el repositorio: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-3. En un par de minutos la web estará en `https://asergom.github.io/vigovello/`.
+Cada subida a `main` se publica sola en https://vigovello.pages.dev, como las webs del repositorio `myapps`. No hay que compilar nada: Cloudflare copia solo `index.html`, `css/`, `js/`, `data/fotos.json`, `img/` y `fotos/`. El resto (documentos, guiones, editor) no se publica.
 
 ## Probarla en tu ordenador
 
@@ -73,7 +71,7 @@ Para probarlo en tu ordenador sin escribir nada: `python3 scripts/importar_commo
 
 No es necesario para publicar: las fotos sin ubicación ya aparecen en el mapa con su etiqueta. El editor sirve para ir mejorándolas.
 
-1. Abre `https://asergom.github.io/vigovello/editor.html` (o la versión local).
+1. Lanza la web en tu ordenador y abre <http://localhost:8000/editor.html>.
 2. La lista muestra las fotos con la ubicación sin confirmar. Elige una, haz clic en el mapa donde se tomó y pulsa **Guardar y siguiente**.
 3. Pulsa **Descargar fotos.json** y sustituye `data/fotos.json` en el repositorio.
 

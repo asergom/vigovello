@@ -9,9 +9,6 @@ window.CONFIG = {
   // Fichero con las fotos
   datos: 'data/fotos.json',
 
-  // Enlace al repositorio de GitHub (para el botón "Colabora")
-  repo: 'https://github.com/asergom/vigovello',
-
   // Mapa de la web: OpenFreeMap (datos de OpenStreetMap). Los colores se cambian en js/mapa.js.
   mapaEstilo: 'https://tiles.openfreemap.org/styles/positron',
 

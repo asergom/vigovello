@@ -61,6 +61,10 @@ def revisar(fotos, excluidas):
             vistos[campo].add(v)
         for campo in ("imagen", "miniatura", "original", "url_fuente"):
             v = f.get(campo)
+            if v and campo != "url_fuente" and v.startswith("fotos/"):   # copia guardada en el repositorio
+                if not (RAIZ / v).is_file():
+                    mal(f"{campo}: no existe el archivo {v}")
+                continue
             if v and not v.startswith("https://") and not (campo == "url_fuente" and v.startswith("http://")):
                 mal(f"{campo} no es una dirección https")
         if f.get("url_fuente") in excluidas:
@@ -99,6 +103,8 @@ def revisar(fotos, excluidas):
 
 def carga(url):
     """'ok', 'fallo: …' o 'sin comprobar: …'."""
+    if url.startswith("fotos/"):
+        return "ok" if (RAIZ / url).is_file() else "fallo: no existe el archivo"
     try:
         p = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (comprobador de enlaces)"})
         with urllib.request.urlopen(p, timeout=25) as r:
@@ -122,7 +128,7 @@ def cargas(fotos):
             if seguidas == 3:
                 res[f["id"]] = "sin comprobar: la web ha puesto límite"
                 continue
-            if n:
+            if n and not f["imagen"].startswith("fotos/"):
                 time.sleep(PAUSA)
             res[f["id"]] = carga(f["imagen"])
             seguidas = seguidas + 1 if res[f["id"]].startswith("sin") else 0

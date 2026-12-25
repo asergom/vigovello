@@ -88,7 +88,7 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
-        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>' +
+        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada.</p>' +
         '<p>Las fechas con asterisco, como «Cerca de 1910*», no vienen del archivo: las proponemos nosotros comparando la foto con otras que sí tienen fecha.</p>'
     },
     gl: {
@@ -148,7 +148,7 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
-        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>' +
+        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada.</p>' +
         '<p>As datas con asterisco, como «Cerca de 1910*», non veñen do arquivo: propoñémolas nós comparando a foto con outras que si teñen data.</p>'
     },
     en: {
@@ -208,7 +208,7 @@
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
-        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>' +
+        '<p>Places with their name in italics or a hollow dot do not have a confirmed location.</p>' +
         '<p>Dates with an asterisk, such as “Around 1910*”, do not come from the archive: we estimate them by comparing the photo with others that are dated.</p>'
     },
     pt: {
@@ -268,7 +268,7 @@
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
-        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>' +
+        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada.</p>' +
         '<p>As datas com asterisco, como «Cerca de 1910*», não vêm do arquivo: somos nós que as propomos, comparando a foto com outras que têm data.</p>'
     },
     fr: {
@@ -328,7 +328,7 @@
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
-        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>' +
+        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé.</p>' +
         '<p>Les dates avec astérisque, comme « Vers 1910* », ne viennent pas des archives : nous les proposons en comparant la photo avec d’autres qui sont datées.</p>'
     }
   };
