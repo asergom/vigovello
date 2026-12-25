@@ -53,3 +53,4 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 25/12/2026 | Logo «Contra el sol»: dos gaviotas azules delante de un sol rosado y el nombre en dos tonos. Descartados antes: las dos V enfrentadas, los cuadrados y el naranja con negro. | Vigente |
 | 25/12/2026 | El paseo de la portada lleva una foto por lugar. Quedan fuera las que no permiten recortes por su licencia, las de lugar sin confirmar, los dibujos y los recortes de revista. | Vigente |
 | 25/12/2026 | Iconos propios, nada de juegos de iconos estándar: trazo grueso azul con el sol coral del logo, formas que se reconozcan a la primera y, en la cabecera, su nombre debajo. Descartada la versión hecha con alas de gaviota porque no se entendía. | Vigente |
+| 25/12/2026 | Ninguna foto sin fecha: si el origen no la da, se propone un año comparando con las demás, con «Cerca de», asterisco y el motivo, dejando claro que es nuestra. Los visitantes pueden proponer otra. | Vigente |

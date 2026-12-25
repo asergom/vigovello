@@ -6,6 +6,7 @@
 - 959 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`), 96 del Centro Português de Fotografia y 49 de otros archivos y museos. Incluye los pueblos de la ría.
 - Diseño «La foto manda», publicado el 25/12/2026: se entra por una foto grande con su año, se pasea de lugar en lugar y «Mapa» enseña las fotos en su sitio. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. Iconos propios a juego con el logo, dentro de `index.html`. `editor.html` sigue con el primer diseño.
 - Ubicación: 163 confirmadas, 605 aproximadas y 191 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
+- Fechas: ninguna foto sin año. 188 llevan una fecha aproximada nuestra («Cerca de 1915*» y el motivo; campo `fecha_estimada`). «Proponer otra fecha» abre un aviso en GitHub.
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
 
@@ -25,7 +26,7 @@ El Arquivo Dixital pide a veces una comprobación automática y no entrega la im
 
 1. 2 fotos y 1 pintura dudosas de Internet Archive (`CANDIDATAS.md`, 9): averiguar quién las hizo.
 2. Los 6 grabados de Rande cargan (23/12/2026). Falta comprobar el resto (`comprobar.py --enlaces`): Wikimedia y Galiciana ponen límite a muchas peticiones seguidas.
-3. 188 fotos sin año: no está comprobado que sean anteriores a 1983. 17 fotos sin descripción.
+3. Repasar las fechas propuestas por nosotros cuando alguien sugiera otra; que sean anteriores a 1983 es también estimación. Dos fechas de origen parecen equivocadas: «El Real Club Náutico» (1920, edificio de 1945) y «La Porta do Sol» (1912, ya con tranvías, que son de 1914). 17 fotos sin descripción.
 4. Fotos que esperaban a que el usuario las subiera a Commons (`CANDIDATAS.md`, 1 y 2): no las va a subir a mano y Claude no puede subirlas (Wikimedia bloquea sus servidores). Vía: enlace directo al archivo o copia en `fotos/`.
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
 6. Situar mejor Escuela Obrera (h. 1900) y las que siguen sin confirmar, por tandas. Dudosas: «Tipos populares» (1906) y «Baile popular» (1905) pueden no ser de Vigo; el retrato de Francisco López Carballo (alcalde de Santiago) quizá sobre; «Pablo Iglesias y Heraclio Botana» lleva la fecha 1925 y sería de 1910 o 1915.
