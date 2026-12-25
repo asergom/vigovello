@@ -140,7 +140,6 @@
       if (c) { c.classList.remove('maplibregl-compact-show'); c.removeAttribute('open'); }
     }, 5000);
     mapa.on('zoom', repartir);
-    mapa.on('click', marcarPropuesta);
   } catch (e) {
     console.error(e);
     $('mapa').innerHTML = '<p class="mapa-aviso">' + escapar(t('sin_mapa')) + '</p>';
@@ -173,7 +172,6 @@
     pintar();
     if (mapa && mapa.isStyleLoaded()) VVMapa.idioma(mapa, I.idioma);
     if (lugarAbierto && lugares.has(lugarAbierto)) abrirLugar(lugarAbierto, true);
-    if (propuesta) $('propuesta-texto').textContent = propuesta.latlng ? t('prop_marcado') : t('prop_clic', txt(propuesta.foto).titulo);
   });
   aplicarTextos();
 
@@ -289,7 +287,7 @@
       el.title = nombre;
       el.innerHTML = '<span class="pin-foto"></span><span class="pin-nombre">' + escapar(nombre) + (n > 1 ? ' <span class="pin-num">' + n + '</span>' : '') + '</span>';
       if (n >= 30) el.classList.add('pin-mayor');
-      el.addEventListener('click', (e) => { e.stopPropagation(); if (!propuesta) abrirLugar(k); });
+      el.addEventListener('click', (e) => { e.stopPropagation(); abrirLugar(k); });
       const marcador = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([l.lng, l.lat]).addTo(mapa);
       el.setAttribute('aria-label', nombre + ', ' + I.plural(n, 'foto', 'fotos') + (l.sinConfirmar ? ', ' + t('ub_sin_corta') : ''));
       pines.push({ k, l, el, marcador, monton, grande: false });
@@ -510,7 +508,6 @@
     $('visor-hoy').hidden = sinConfirmar(f);
     $('visor-hoy').href = 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=' + f.lat + ',' + f.lng;
 
-    $('btn-proponer').firstChild.textContent = sinConfirmar(f) ? t('proponer') : t('proponer_otra');
 
     const partes = [escapar(f.autor || t('autor_desconocido'))];
     if (f.fuente) partes.push(f.url_fuente
@@ -655,75 +652,9 @@
     marcarElegido();
   });
 
-  // ---------- Propuestas de ubicación ----------
-  // El visitante marca un punto y se abre una propuesta (issue) en GitHub para validarla.
-  // El texto de la propuesta va siempre en español: lo leen los responsables del proyecto.
-  let propuesta = null; // { foto, latlng, marcador }
-
-  function iniciarPropuesta() {
-    const f = fotosVisor[indiceVisor];
-    $('visor').close();
-    cerrarPanel();
-    propuesta = { foto: f, latlng: null, marcador: null };
-    $('propuesta-texto').textContent = t('prop_clic', txt(f).titulo);
-    $('propuesta-detalle').hidden = true;
-    $('propuesta-enviar').disabled = true;
-    $('propuesta').hidden = false;
-    document.body.classList.add('proponiendo');
-  }
-
-  function terminarPropuesta() {
-    if (propuesta && propuesta.marcador) propuesta.marcador.remove();
-    propuesta = null;
-    $('propuesta').hidden = true;
-    $('propuesta-comentario').value = '';
-    document.body.classList.remove('proponiendo');
-  }
-
-  function marcarPropuesta(e) {
-    if (!propuesta) return;
-    propuesta.latlng = { lat: +e.lngLat.lat.toFixed(6), lng: +e.lngLat.lng.toFixed(6) };
-    if (!propuesta.marcador) {
-      const el = document.createElement('div');
-      el.className = 'marca-propuesta';
-      propuesta.marcador = new maplibregl.Marker({ element: el }).setLngLat(e.lngLat).addTo(mapa);
-    }
-    propuesta.marcador.setLngLat(e.lngLat);
-    $('propuesta-texto').textContent = t('prop_marcado');
-    $('propuesta-detalle').hidden = false;
-    $('propuesta-enviar').disabled = false;
-  }
-
-  function enviarPropuesta() {
-    if (!propuesta || !propuesta.latlng) return;
-    const f = propuesta.foto, p = propuesta.latlng;
-    const cuerpo = [
-      '**Foto:** ' + (f.titulo || '') + ' (`' + f.id + '`)',
-      '**Ubicación actual:** ' + f.lat + ', ' + f.lng + (f.ubicacion === 'sin_confirmar' ? ' (sin confirmar)' : ''),
-      '**Ubicación propuesta:** ' + p.lat + ', ' + p.lng,
-      '',
-      'Ver en el mapa: https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lng + '#map=18/' + p.lat + '/' + p.lng,
-      'Foto en VigoVello: ' + location.origin + location.pathname + '#foto=' + encodeURIComponent(f.id),
-      f.url_fuente ? 'Ficha original: ' + f.url_fuente : '',
-      'Idioma del visitante: ' + I.idioma,
-      '',
-      '**Comentario:**',
-      $('propuesta-comentario').value.trim() || '(sin comentario)'
-    ].join('\n');
-    const url = C.repo + '/issues/new?title=' + encodeURIComponent('Ubicación: ' + (f.titulo || f.id)) +
-      '&body=' + encodeURIComponent(cuerpo);
-    window.open(url, '_blank', 'noopener');
-    terminarPropuesta();
-  }
-
-  $('btn-proponer').addEventListener('click', iniciarPropuesta);
-  $('propuesta-enviar').addEventListener('click', enviarPropuesta);
-  $('propuesta-cancelar').addEventListener('click', terminarPropuesta);
-
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
-    if (propuesta) terminarPropuesta();
-    else cerrarPanel();
+    cerrarPanel();
   });
 
   // ---------- Medidas que dependen de la pantalla ----------

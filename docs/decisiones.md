@@ -7,7 +7,7 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 14/10/2026 | La web se llama VigoVello, con logo VV minimalista que no recuerde a la W de Wikipedia. | Vigente; el logo VV se cambia el 25/12/2026 por el de las gaviotas |
 | 14/10/2026 | La web es un visor: enlaza las fotos desde su origen y no las guarda. | Vigente |
 | 14/10/2026 | No crear ni automatizar nada en GitHub sin permiso. | Vigente |
-| 14/10/2026 | Las fotos sin lugar conocido se sitúan en un punto razonable, con la etiqueta «Ubicación sin confirmar», y los visitantes pueden proponer otra. | Vigente |
+| 14/10/2026 | Las fotos sin lugar conocido se sitúan en un punto razonable, con la etiqueta «Ubicación sin confirmar», y los visitantes pueden proponer otra. | Vigente, salvo que los visitantes propongan otra (revocado el 25/12/2026) |
 | 14/10/2026 | Cinco idiomas (español, gallego, inglés, portugués y francés), sin mezclarlos. Tonos pastel. | Vigente |
 | 14/10/2026 | Cine Royalty (Archivo Pacheco): se incluye; su ficha en Commons confirma CC BY-SA 4.0. | Vigente |
 | 15/10/2026 | El límite de fechas se amplía a 1982. | Vigente |
@@ -55,3 +55,5 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 25/12/2026 | Iconos propios, nada de juegos de iconos estándar: trazo grueso azul con el sol coral del logo, formas que se reconozcan a la primera y, en la cabecera, su nombre debajo. Descartada la versión hecha con alas de gaviota porque no se entendía. | Vigente |
 | 25/12/2026 | Ninguna foto sin fecha: si el origen no la da, se propone un año comparando con las demás, con «Cerca de», asterisco y el motivo, dejando claro que es nuestra. | Vigente |
 | 25/12/2026 | Los visitantes podían proponer otra fecha a través de GitHub. | Revocada el mismo día: el usuario no quiere obligar a nadie a tener cuenta de GitHub |
+| 25/12/2026 | Se quita «Proponer otra ubicación»: obligaba a tener cuenta de GitHub. | Vigente |
+| 25/12/2026 | Se corrige la fecha de dos fotos que no cuadraba con lo que se ve: «El Real Club Náutico» (de 1920 a cerca de 1950) y «La Porta do Sol» (de 1912 a cerca de 1915). | Vigente |

@@ -2863,9 +2863,10 @@
    "id": "commons-57430182",
    "titulo": "El Real Club Náutico",
    "lugar": "Real Club Náutico",
-   "anio": 1920,
-   "aproximada": false,
-   "descripcion": "La zona del Real Club Náutico de Vigo, entre 1920 y 1940.",
+   "anio": 1950,
+   "aproximada": true,
+   "fecha_estimada": "nautico",
+   "descripcion": "La zona del Real Club Náutico de Vigo, con su edificio de 1945.",
    "lat": 42.24085,
    "lng": -8.7245,
    "ubicacion": "aproximada",
@@ -2880,23 +2881,23 @@
    "textos": {
     "es": {
      "titulo": "El Real Club Náutico",
-     "descripcion": "La zona del Real Club Náutico de Vigo, entre 1920 y 1940."
+     "descripcion": "La zona del Real Club Náutico de Vigo, con su edificio de 1945."
     },
     "gl": {
      "titulo": "O Real Club Náutico",
-     "descripcion": "A zona do Real Club Náutico de Vigo, entre 1920 e 1940."
+     "descripcion": "A zona do Real Club Náutico de Vigo, co seu edificio de 1945."
     },
     "en": {
      "titulo": "The Royal Yacht Club",
-     "descripcion": "The area of Vigo's Real Club Náutico, between 1920 and 1940."
+     "descripcion": "The area of Vigo's Real Club Náutico, with its 1945 building."
     },
     "pt": {
      "titulo": "O Real Clube Náutico",
-     "descripcion": "A zona do Real Club Náutico de Vigo, entre 1920 e 1940."
+     "descripcion": "A zona do Real Club Náutico de Vigo, com o seu edifício de 1945."
     },
     "fr": {
      "titulo": "Le Real Club Náutico",
-     "descripcion": "Le secteur du Real Club Náutico de Vigo, entre 1920 et 1940."
+     "descripcion": "Le secteur du Real Club Náutico de Vigo, avec son bâtiment de 1945."
     }
    }
   },
@@ -7314,8 +7315,9 @@
    "id": "europeana-s-lod-oai-galiciana-bibliotecadegalicia-xunta-es-577580-ent0",
    "titulo": "La Porta do Sol",
    "lugar": "Porta do Sol",
-   "anio": 1912,
-   "aproximada": false,
+   "anio": 1915,
+   "aproximada": true,
+   "fecha_estimada": "tranvia",
    "descripcion": "Tarjeta postal.",
    "lat": 42.2378,
    "lng": -8.7252,

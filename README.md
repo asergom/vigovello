@@ -71,7 +71,7 @@ Para probarlo en tu ordenador sin escribir nada: `python3 scripts/importar_commo
 
 ### Corregir ubicaciones con el editor
 
-No es necesario para publicar: las fotos sin ubicación ya aparecen en el mapa con su etiqueta. El editor sirve para ir mejorándolas, por ejemplo al validar propuestas de los visitantes.
+No es necesario para publicar: las fotos sin ubicación ya aparecen en el mapa con su etiqueta. El editor sirve para ir mejorándolas.
 
 1. Abre `https://asergom.github.io/vigovello/editor.html` (o la versión local).
 2. La lista muestra las fotos con la ubicación sin confirmar. Elige una, haz clic en el mapa donde se tomó y pulsa **Guardar y siguiente**.
@@ -122,17 +122,13 @@ La web está en español, gallego, inglés, portugués y francés. El selector c
 - **Cada foto nueva necesita sus textos en los cinco idiomas.** Si le faltan, la web mostrará el título original, que puede estar en otro idioma.
 - Los topónimos oficiales (Porta do Sol, O Berbés, Rúa do Príncipe…) no se traducen.
 
-## Ubicaciones sin confirmar y propuestas de los visitantes
+## Ubicaciones sin confirmar
 
 Cada foto tiene un campo `ubicacion`:
 
 - `confirmada`: el lugar es seguro.
 - `aproximada`: la zona es correcta, pero el punto exacto no.
 - `sin_confirmar`: no se sabe dónde se tomó. Se sitúa de forma orientativa, el punto se dibuja hueco y la foto lleva la etiqueta «Ubicación sin confirmar».
-
-En el visor, cualquier visitante puede pulsar **Proponer ubicación**, marcar un punto en el mapa y añadir un comentario. Se abre una propuesta (issue) en GitHub con las coordenadas, un enlace al mapa y a la foto. Hace falta una cuenta gratuita de GitHub.
-
-Para validar una propuesta, revísala en la pestaña **Issues** del repositorio. Si es correcta, cambia `lat`, `lng` y `ubicacion` de esa foto en `data/fotos.json` (o con el editor) y cierra el issue.
 
 ## Enlaces directos
 

@@ -433,11 +433,11 @@ T = {
  "Pedro Guimarey Filgueiras", "",
  "Pedro Guimarey Filgueiras", ""),
 "commons-57430182": (
- "El Real Club Náutico", "La zona del Real Club Náutico de Vigo, entre 1920 y 1940.",
- "O Real Club Náutico", "A zona do Real Club Náutico de Vigo, entre 1920 e 1940.",
- "The Royal Yacht Club", "The area of Vigo's Real Club Náutico, between 1920 and 1940.",
- "O Real Clube Náutico", "A zona do Real Club Náutico de Vigo, entre 1920 e 1940.",
- "Le Real Club Náutico", "Le secteur du Real Club Náutico de Vigo, entre 1920 et 1940."),
+ "El Real Club Náutico", "La zona del Real Club Náutico de Vigo, con su edificio de 1945.",
+ "O Real Club Náutico", "A zona do Real Club Náutico de Vigo, co seu edificio de 1945.",
+ "The Royal Yacht Club", "The area of Vigo's Real Club Náutico, with its 1945 building.",
+ "O Real Clube Náutico", "A zona do Real Club Náutico de Vigo, com o seu edifício de 1945.",
+ "Le Real Club Náutico", "Le secteur du Real Club Náutico de Vigo, avec son bâtiment de 1945."),
 "commons-139106233": (
  "Embarque de tropas para África, 1921", "Soldados embarcando hacia Melilla en el puerto de Vigo. Archivo Llanos.",
  "Embarque de tropas para África, 1921", "Soldados embarcando cara a Melilla no porto de Vigo. Arquivo Llanos.",

@@ -89,9 +89,6 @@ a { color: inherit; text-underline-offset: 3px; }
 .idioma:focus-within { outline: 3px solid var(--c-logo); outline-offset: -2px; }
 
 #mapa { position: fixed; inset: calc(var(--cab) + env(safe-area-inset-top, 0px)) 0 var(--alto-tiempo, 130px); background: var(--c-mar); font-family: var(--f); }
-body.proponiendo #mapa { bottom: 0; }
-body.proponiendo #mapa canvas { cursor: crosshair; }
-body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .mapa-aviso { position: absolute; inset: 0; display: grid; place-items: center; padding: var(--space-8); text-align: center; }
 .maplibregl-ctrl-group { border-radius: 0; box-shadow: none !important; }
 .maplibregl-ctrl-group button { width: var(--tap) !important; height: var(--tap) !important; }
@@ -113,7 +110,6 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .pin-abierto { z-index: 5 !important; }
 .pin-abierto .pin-foto { outline: 4px solid var(--c-tinta); }
 .pin-abierto.pin-punto::before { width: 22px; height: 22px; }
-.marca-propuesta { width: 26px; height: 26px; border-radius: 50%; background: var(--c-tinta); border: 4px solid #fff; }
 .marca-yo { width: 22px; height: 22px; border-radius: 50%; background: #1a73e8; border: 4px solid #fff; box-shadow: 0 0 0 8px rgb(26 115 232 / .22); z-index: 4; }
 .boton-cerca { display: grid !important; place-items: center; }
 .boton-cerca:disabled { opacity: .5; }
@@ -133,7 +129,6 @@ body.proponiendo .pin { opacity: .35; pointer-events: none; }
 .barra span { padding-top: 5px; font-size: 13px; font-weight: 500; line-height: 18px; letter-spacing: -.02em; color: var(--c-tinta-2); font-variant-numeric: tabular-nums; }
 .barra[aria-pressed="true"] u { background: var(--c-tinta); }
 .barra[aria-pressed="true"] span { color: var(--c-tinta); font-weight: 600; box-shadow: inset 0 3px var(--c-tinta); }
-body.proponiendo .tiempo { display: none; }
 
 /* Fotos de un lugar */
 .panel { position: fixed; z-index: 20; inset: auto 0 0; height: 62dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--c-franja); color: var(--c-osc); transform: translateY(105%); visibility: hidden; transition: transform .2s var(--ease-out), visibility 0s .2s, background-color .24s; }
@@ -212,12 +207,6 @@ dialog::backdrop { background: var(--c-velo); }
 .buscar-nada { padding: var(--space-6) var(--space-3); color: var(--c-tinta-2); }
 
 .aviso { position: fixed; z-index: 40; inset: auto 0 var(--alto-tiempo, 130px); max-width: 520px; margin-inline: auto; padding: var(--space-4) var(--space-5); background: var(--c-tinta); color: #fff; }
-.propuesta { position: fixed; z-index: 30; inset: calc(var(--cab) + env(safe-area-inset-top, 0px)) 0 auto; max-width: 520px; padding: var(--space-5); background: var(--c-papel); border-top: 1px solid var(--c-linea); }
-.propuesta > p { font-weight: 600; line-height: 1.35; }
-.propuesta label { display: block; margin-top: var(--space-3); font-size: 14px; }
-.propuesta textarea { display: block; width: 100%; margin-top: var(--space-1); padding: var(--space-2) var(--space-3); border: 1px solid var(--c-tinta-2); border-radius: 0; background: #fff; font-size: 16px; }
-.propuesta .nota { margin-top: var(--space-2); font-size: 14px; color: var(--c-tinta-2); }
-.propuesta-botones { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-3); }
 
 /* ===== 5 · Pantallas ===== */
 @media (max-width: 760px) {

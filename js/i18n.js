@@ -54,7 +54,6 @@
       ub_sin_confirmar: 'Ubicación sin confirmar · situada de forma orientativa',
       ub_aproximada: 'Ubicación aproximada',
       ub_sin_corta: 'ubicación sin confirmar',
-      proponer: 'Proponer ubicación', proponer_otra: 'Proponer otra ubicación',
       ver_original: 'Ver en su web original',
       autor_desconocido: 'Autor desconocido',
       lic_PD: 'Dominio público', lic_PDM: 'Dominio público (Public Domain Mark)', lic_VER: 'Licencia: ver la ficha de origen',
@@ -84,17 +83,12 @@
         templo: 'el templo se construyó entre 1932 y 1937, y la postal es posterior',
         coleccion: 'por el tipo de placa y la época de la colección'
       },
-      prop_clic: (t) => 'Haz clic en el mapa donde crees que se tomó «' + t + '».',
-      prop_marcado: 'Punto marcado. Puedes hacer clic en otro sitio para cambiarlo.',
-      prop_comentario: 'Comentario (opcional): ¿qué te hace pensar que es aquí?',
-      prop_nota: 'Se abrirá GitHub para enviar la propuesta (hace falta una cuenta gratuita). La revisaremos antes de cambiar el mapa.',
-      cancelar: 'Cancelar', enviar: 'Enviar propuesta',
       ley_conocida: 'Ubicación conocida', ley_sin: 'Sin confirmar',
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
-        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron sus fotos, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>' +
+        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>' +
         '<p>Las fechas con asterisco, como «Cerca de 1910*», no vienen del archivo: las proponemos nosotros comparando la foto con otras que sí tienen fecha.</p>'
     },
     gl: {
@@ -120,7 +114,6 @@
       ub_sin_confirmar: 'Localización sen confirmar · situada de xeito orientativo',
       ub_aproximada: 'Localización aproximada',
       ub_sin_corta: 'localización sen confirmar',
-      proponer: 'Propoñer localización', proponer_otra: 'Propoñer outra localización',
       ver_original: 'Ver na súa web orixinal',
       autor_desconocido: 'Autor descoñecido',
       lic_PD: 'Dominio público', lic_PDM: 'Dominio público (Public Domain Mark)', lic_VER: 'Licenza: ver a ficha de orixe',
@@ -150,17 +143,12 @@
         templo: 'o templo construíuse entre 1932 e 1937, e a postal é posterior',
         coleccion: 'polo tipo de placa e a época da colección'
       },
-      prop_clic: (t) => 'Fai clic no mapa onde cres que se tomou «' + t + '».',
-      prop_marcado: 'Punto marcado. Podes facer clic noutro sitio para cambialo.',
-      prop_comentario: 'Comentario (opcional): que che fai pensar que é aquí?',
-      prop_nota: 'Abrirase GitHub para enviar a proposta (cómpre unha conta gratuíta). Revisarémola antes de cambiar o mapa.',
-      cancelar: 'Cancelar', enviar: 'Enviar proposta',
       ley_conocida: 'Localización coñecida', ley_sin: 'Sen confirmar',
       acerca_titulo: 'Acerca de VigoVello',
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
-        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Se sabes onde se tomaron as súas fotos, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>' +
+        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>' +
         '<p>As datas con asterisco, como «Cerca de 1910*», non veñen do arquivo: propoñémolas nós comparando a foto con outras que si teñen data.</p>'
     },
     en: {
@@ -186,7 +174,6 @@
       ub_sin_confirmar: 'Location unconfirmed · placed approximately',
       ub_aproximada: 'Approximate location',
       ub_sin_corta: 'location unconfirmed',
-      proponer: 'Suggest a location', proponer_otra: 'Suggest another location',
       ver_original: 'View on its original website',
       autor_desconocido: 'Unknown author',
       lic_PD: 'Public domain', lic_PDM: 'Public domain (Public Domain Mark)', lic_VER: 'Licence: see the source page',
@@ -216,17 +203,12 @@
         templo: 'the church was built between 1932 and 1937, and the postcard is later',
         coleccion: 'based on the type of plate and the period of the collection'
       },
-      prop_clic: (t) => 'Click on the map where you think “' + t + '” was taken.',
-      prop_marcado: 'Point marked. You can click elsewhere to change it.',
-      prop_comentario: 'Comment (optional): what makes you think it was here?',
-      prop_nota: 'GitHub will open so you can send the suggestion (a free account is needed). We will review it before changing the map.',
-      cancelar: 'Cancel', enviar: 'Send suggestion',
       ley_conocida: 'Known location', ley_sin: 'Unconfirmed',
       acerca_titulo: 'About VigoVello',
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
-        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. If you know where their photos were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>' +
+        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>' +
         '<p>Dates with an asterisk, such as “Around 1910*”, do not come from the archive: we estimate them by comparing the photo with others that are dated.</p>'
     },
     pt: {
@@ -252,7 +234,6 @@
       ub_sin_confirmar: 'Localização por confirmar · situada de forma aproximada',
       ub_aproximada: 'Localização aproximada',
       ub_sin_corta: 'localização por confirmar',
-      proponer: 'Sugerir localização', proponer_otra: 'Sugerir outra localização',
       ver_original: 'Ver no site original',
       autor_desconocido: 'Autor desconhecido',
       lic_PD: 'Domínio público', lic_PDM: 'Domínio público (Public Domain Mark)', lic_VER: 'Licença: ver a página de origem',
@@ -282,17 +263,12 @@
         templo: 'o templo foi construído entre 1932 e 1937, e o postal é posterior',
         coleccion: 'pelo tipo de placa e pela época da coleção'
       },
-      prop_clic: (t) => 'Clique no mapa onde acha que foi tirada «' + t + '».',
-      prop_marcado: 'Ponto marcado. Pode clicar noutro sítio para o alterar.',
-      prop_comentario: 'Comentário (opcional): o que o leva a pensar que é aqui?',
-      prop_nota: 'O GitHub vai abrir para enviar a sugestão (é preciso uma conta gratuita). Vamos revê-la antes de alterar o mapa.',
-      cancelar: 'Cancelar', enviar: 'Enviar sugestão',
       ley_conocida: 'Localização conhecida', ley_sin: 'Por confirmar',
       acerca_titulo: 'Sobre o VigoVello',
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
-        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Se sabe onde foram tiradas as fotos, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>' +
+        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>' +
         '<p>As datas com asterisco, como «Cerca de 1910*», não vêm do arquivo: somos nós que as propomos, comparando a foto com outras que têm data.</p>'
     },
     fr: {
@@ -318,7 +294,6 @@
       ub_sin_confirmar: 'Emplacement non confirmé · placé à titre indicatif',
       ub_aproximada: 'Emplacement approximatif',
       ub_sin_corta: 'emplacement non confirmé',
-      proponer: 'Proposer un emplacement', proponer_otra: 'Proposer un autre emplacement',
       ver_original: 'Voir sur le site d’origine',
       autor_desconocido: 'Auteur inconnu',
       lic_PD: 'Domaine public', lic_PDM: 'Domaine public (Public Domain Mark)', lic_VER: 'Licence : voir la page d’origine',
@@ -348,17 +323,12 @@
         templo: 'l’église a été construite entre 1932 et 1937, et la carte est postérieure',
         coleccion: 'd’après le type de plaque et l’époque de la collection'
       },
-      prop_clic: (t) => 'Cliquez sur la carte là où vous pensez que « ' + t + ' » a été prise.',
-      prop_marcado: 'Point placé. Vous pouvez cliquer ailleurs pour le déplacer.',
-      prop_comentario: 'Commentaire (facultatif) : qu’est-ce qui vous fait penser que c’est ici ?',
-      prop_nota: 'GitHub va s’ouvrir pour envoyer la proposition (un compte gratuit est nécessaire). Nous la vérifierons avant de modifier la carte.',
-      cancelar: 'Annuler', enviar: 'Envoyer la proposition',
       ley_conocida: 'Emplacement connu', ley_sin: 'Non confirmé',
       acerca_titulo: 'À propos de VigoVello',
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
-        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Si vous savez où leurs photos ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>' +
+        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>' +
         '<p>Les dates avec astérisque, comme « Vers 1910* », ne viennent pas des archives : nous les proposons en comparant la photo avec d’autres qui sont datées.</p>'
     }
   };
