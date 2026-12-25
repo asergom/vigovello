@@ -29,6 +29,7 @@
   }
 
   function textoFecha(f) {
+    if (f.fecha_estimada) return t('cerca_de') + ' ' + f.anio + '*';   // la proponemos nosotros, no el archivo
     if (f.anio) return (f.aproximada ? t('hacia') + ' ' : '') + f.anio;
     return t('sin_fecha');
   }
@@ -429,7 +430,7 @@
   let paseo = [];
   function prepararPaseo() {
     const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
-    const valor = (f) => (f.anio ? 2 : 0) + (C.portadas.includes(f.id) ? 1 : 0);   // mejor si se sabe el año
+    const valor = (f) => (f.anio && !f.fecha_estimada ? 2 : 0) + (C.portadas.includes(f.id) ? 1 : 0);   // mejor si el archivo da el año
     const grupos = new Map();
     fotos.forEach((f) => {
       if (!f.imagen || sinConfirmar(f) || dibujo(f) || /ND/.test(f.licencia || '') || /^ia-/.test(f.id)) return;
@@ -492,8 +493,13 @@
     $('visor-imagen').innerHTML = '';
     ponerImagen($('visor-imagen'), f, true);
     $('visor').scrollTop = 0;
-    $('visor-anio').textContent = textoFecha(f);
-    $('visor-anio').classList.toggle('larga', textoFecha(f).length > 4);
+    // La fecha propuesta por nosotros lleva «Cerca de» encima, un asterisco y, debajo, el motivo
+    if (f.fecha_estimada) $('visor-anio').innerHTML = '<small>' + escapar(t('cerca_de')) + ' </small>' + f.anio + '<sup>*</sup>';
+    else $('visor-anio').textContent = textoFecha(f);
+    $('visor-anio').classList.toggle('larga', !f.fecha_estimada && textoFecha(f).length > 4);
+    const motivo = f.fecha_estimada && t('est_motivo')[f.fecha_estimada];
+    $('visor-estimada').hidden = !f.fecha_estimada;
+    $('visor-estimada').textContent = f.fecha_estimada ? '* ' + t('est_nota') + (motivo ? ': ' + motivo : '') + '.' : '';
     $('visor-titulo').textContent = x.titulo;
     $('visor-desc').textContent = x.descripcion;
     $('visor-desc').hidden = !x.descripcion;
@@ -709,6 +715,35 @@
     window.open(url, '_blank', 'noopener');
     terminarPropuesta();
   }
+
+  // ---------- Propuestas de fecha ----------
+  let fotoFecha = null;
+  $('btn-fecha').addEventListener('click', () => {
+    fotoFecha = fotosVisor[indiceVisor];
+    $('fecha-foto').textContent = txt(fotoFecha).titulo + '. ' + textoFecha(fotoFecha);
+    $('fecha-form').reset();
+    $('fecha').showModal();
+    $('fecha-anio').focus();
+  });
+  $('fecha-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = fotoFecha, a = $('fecha-anio').value;
+    const cuerpo = [
+      '**Foto:** ' + (f.titulo || '') + ' (`' + f.id + '`)',
+      '**Fecha actual:** ' + (f.anio || 'sin fecha') + (f.fecha_estimada ? ' (propuesta por VigoVello)' : f.aproximada ? ' (aproximada)' : ''),
+      '**Fecha propuesta:** ' + a,
+      '',
+      'Foto en VigoVello: ' + location.origin + location.pathname + '#foto=' + encodeURIComponent(f.id),
+      f.url_fuente ? 'Ficha original: ' + f.url_fuente : '',
+      'Idioma del visitante: ' + I.idioma,
+      '',
+      '**Comentario:**',
+      $('fecha-comentario').value.trim() || '(sin comentario)'
+    ].join('\n');
+    window.open(C.repo + '/issues/new?title=' + encodeURIComponent('Fecha: ' + (f.titulo || f.id)) +
+      '&body=' + encodeURIComponent(cuerpo), '_blank', 'noopener');
+    $('fecha').close();
+  });
 
   $('btn-proponer').addEventListener('click', iniciarPropuesta);
   $('propuesta-enviar').addEventListener('click', enviarPropuesta);

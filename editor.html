@@ -223,7 +223,10 @@
       const p = marcador.getLatLng();
       Object.entries(campos).forEach(([k, id]) => { actual[k] = $(id).value.trim(); });
       if (!actual.miniatura) actual.miniatura = actual.imagen;
-      actual.anio = $('f-anio').value ? Number($('f-anio').value) : null;
+      const anioNuevo = $('f-anio').value ? Number($('f-anio').value) : null;
+      // Si se corrige la fecha, deja de ser la que proponíamos nosotros
+      if (anioNuevo !== actual.anio || !$('f-aprox').checked) delete actual.fecha_estimada;
+      actual.anio = anioNuevo;
       actual.aproximada = $('f-aprox').checked;
       actual.ubicacion = $('f-ubicacion').value;
       actual.lat = +p.lat.toFixed(6); actual.lng = +p.lng.toFixed(6);

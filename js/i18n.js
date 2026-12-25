@@ -58,7 +58,33 @@
       ver_original: 'Ver en su web original',
       autor_desconocido: 'Autor desconocido',
       lic_PD: 'Dominio público', lic_PDM: 'Dominio público (Public Domain Mark)', lic_VER: 'Licencia: ver la ficha de origen',
-      hacia: 'h.',
+      hacia: 'h.', cerca_de: 'Cerca de',
+      est_nota: 'Fecha aproximada, propuesta por VigoVello según nuestro mejor criterio',
+      est_motivo: {
+        serie: 'por el editor de la postal y su parecido con otras de fecha conocida',
+        editor: 'por el editor de la postal y su forma de imprimirla',
+        numero: 'por el número que le puso su editor, junto a otras de fecha conocida',
+        sin_dividir: 'el reverso de la postal es del modelo anterior a 1906',
+        matasellos: 'por el matasellos, que parece de 1907',
+        misma: 'es la misma imagen que otra foto con fecha',
+        comparada: 'por los edificios y el puerto, comparados con otras fotos con fecha',
+        tranvia: 'ya hay tranvía eléctrico, que empezó en 1914',
+        sin_tranvia: 'aún no hay vías de tranvía, que llegaron en 1914',
+        nautico: 'ya está el edificio del Náutico, de 1945',
+        hospital: 'ya está el hospital, inaugurado en 1955',
+        cine: 'el cine Royalty abrió a finales de 1916',
+        escuela: 'la escuela nocturna ya funcionaba en los años diez y en 1930 se homenajeó a su directora',
+        navarra: 'el crucero llevó ese nombre desde la Guerra Civil hasta los años cincuenta',
+        jose_antonio: 'la calle llevó ese nombre desde la Guerra Civil',
+        hotel: 'otra postal de los mismos hoteles es de hacia 1910',
+        barco: 'es una postal hecha para los barcos de la Mala Real Inglesa',
+        escuadra_rusa: 'la escuadra rusa del Báltico paró en Vigo en octubre de 1904',
+        autor: 'por la época en que trabajó su autor',
+        virgen: 'la imagen se inauguró en 1930, y la postal es posterior',
+        templo: 'el templo se construyó entre 1932 y 1937, y la postal es posterior',
+        coleccion: 'por el tipo de placa y la época de la colección'
+      },
+      proponer_fecha: 'Proponer otra fecha', fecha_titulo: '¿De qué año es esta foto?', fecha_anio: 'Año', fecha_comentario: '¿Cómo lo sabes? (opcional)',
       prop_clic: (t) => 'Haz clic en el mapa donde crees que se tomó «' + t + '».',
       prop_marcado: 'Punto marcado. Puedes hacer clic en otro sitio para cambiarlo.',
       prop_comentario: 'Comentario (opcional): ¿qué te hace pensar que es aquí?',
@@ -69,7 +95,8 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
-        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron sus fotos, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
+        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron sus fotos, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>' +
+        '<p>Las fechas con asterisco, como «Cerca de 1910*», no vienen del archivo: las proponemos nosotros comparando la foto con otras que sí tienen fecha. Si sabes el año, usa «Proponer otra fecha».</p>'
     },
     gl: {
       ver_todas: 'Ver todas', antes: 'Ata 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
@@ -98,7 +125,33 @@
       ver_original: 'Ver na súa web orixinal',
       autor_desconocido: 'Autor descoñecido',
       lic_PD: 'Dominio público', lic_PDM: 'Dominio público (Public Domain Mark)', lic_VER: 'Licenza: ver a ficha de orixe',
-      hacia: 'c.',
+      hacia: 'c.', cerca_de: 'Cerca de',
+      est_nota: 'Data aproximada, proposta por VigoVello segundo o noso mellor criterio',
+      est_motivo: {
+        serie: 'polo editor da postal e o seu parecido con outras de data coñecida',
+        editor: 'polo editor da postal e a súa forma de imprimila',
+        numero: 'polo número que lle puxo o seu editor, xunto a outras de data coñecida',
+        sin_dividir: 'o reverso da postal é do modelo anterior a 1906',
+        matasellos: 'polo cuño, que parece de 1907',
+        misma: 'é a mesma imaxe ca outra foto con data',
+        comparada: 'polos edificios e o porto, comparados con outras fotos con data',
+        tranvia: 'xa hai tranvía eléctrico, que comezou en 1914',
+        sin_tranvia: 'aínda non hai vías de tranvía, que chegaron en 1914',
+        nautico: 'xa está o edificio do Náutico, de 1945',
+        hospital: 'xa está o hospital, inaugurado en 1955',
+        cine: 'o cine Royalty abriu a finais de 1916',
+        escuela: 'a escola nocturna xa funcionaba nos anos dez e en 1930 homenaxeouse a súa directora',
+        navarra: 'o cruceiro levou ese nome desde a Guerra Civil ata os anos cincuenta',
+        jose_antonio: 'a rúa levou ese nome desde a Guerra Civil',
+        hotel: 'outra postal dos mesmos hoteis é de cara a 1910',
+        barco: 'é unha postal feita para os barcos da Mala Real Inglesa',
+        escuadra_rusa: 'a escuadra rusa do Báltico parou en Vigo en outubro de 1904',
+        autor: 'pola época en que traballou o seu autor',
+        virgen: 'a imaxe inaugurouse en 1930, e a postal é posterior',
+        templo: 'o templo construíuse entre 1932 e 1937, e a postal é posterior',
+        coleccion: 'polo tipo de placa e a época da colección'
+      },
+      proponer_fecha: 'Propoñer outra data', fecha_titulo: 'De que ano é esta foto?', fecha_anio: 'Ano', fecha_comentario: 'Como o sabes? (opcional)',
       prop_clic: (t) => 'Fai clic no mapa onde cres que se tomou «' + t + '».',
       prop_marcado: 'Punto marcado. Podes facer clic noutro sitio para cambialo.',
       prop_comentario: 'Comentario (opcional): que che fai pensar que é aquí?',
@@ -109,7 +162,8 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
-        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Se sabes onde se tomaron as súas fotos, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
+        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Se sabes onde se tomaron as súas fotos, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>' +
+        '<p>As datas con asterisco, como «Cerca de 1910*», non veñen do arquivo: propoñémolas nós comparando a foto con outras que si teñen data. Se sabes o ano, usa «Propoñer outra data».</p>'
     },
     en: {
       ver_todas: 'Show all', antes: 'Pre-1900', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
@@ -138,7 +192,33 @@
       ver_original: 'View on its original website',
       autor_desconocido: 'Unknown author',
       lic_PD: 'Public domain', lic_PDM: 'Public domain (Public Domain Mark)', lic_VER: 'Licence: see the source page',
-      hacia: 'c.',
+      hacia: 'c.', cerca_de: 'Around',
+      est_nota: 'Approximate date, our own best estimate at VigoVello',
+      est_motivo: {
+        serie: 'based on the postcard’s publisher and its likeness to others of known date',
+        editor: 'based on the postcard’s publisher and how it was printed',
+        numero: 'based on its publisher’s number, next to others of known date',
+        sin_dividir: 'the back of the postcard is the type used before 1906',
+        matasellos: 'based on the postmark, which looks like 1907',
+        misma: 'it is the same image as another dated photo',
+        comparada: 'based on the buildings and the port, compared with other dated photos',
+        tranvia: 'the electric tram is there, and it began in 1914',
+        sin_tranvia: 'there are no tram tracks yet; they came in 1914',
+        nautico: 'the Yacht Club building, from 1945, is there',
+        hospital: 'the hospital, opened in 1955, is there',
+        cine: 'the Royalty cinema opened in late 1916',
+        escuela: 'the night school was already running in the 1910s, and its director was honoured in 1930',
+        navarra: 'the cruiser bore that name from the Civil War until the 1950s',
+        jose_antonio: 'the street bore that name from the Civil War onwards',
+        hotel: 'another postcard of the same hotels is from around 1910',
+        barco: 'it is a postcard made for Royal Mail Steam Packet ships',
+        escuadra_rusa: 'the Russian Baltic fleet called at Vigo in October 1904',
+        autor: 'based on the years when its author was working',
+        virgen: 'the statue was unveiled in 1930, and the postcard is later',
+        templo: 'the church was built between 1932 and 1937, and the postcard is later',
+        coleccion: 'based on the type of plate and the period of the collection'
+      },
+      proponer_fecha: 'Suggest another date', fecha_titulo: 'What year is this photo from?', fecha_anio: 'Year', fecha_comentario: 'How do you know? (optional)',
       prop_clic: (t) => 'Click on the map where you think “' + t + '” was taken.',
       prop_marcado: 'Point marked. You can click elsewhere to change it.',
       prop_comentario: 'Comment (optional): what makes you think it was here?',
@@ -149,7 +229,8 @@
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
-        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. If you know where their photos were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
+        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. If you know where their photos were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>' +
+        '<p>Dates with an asterisk, such as “Around 1910*”, do not come from the archive: we estimate them by comparing the photo with others that are dated. If you know the year, use “Suggest another date”.</p>'
     },
     pt: {
       ver_todas: 'Ver todas', antes: 'Até 1899', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
@@ -178,7 +259,33 @@
       ver_original: 'Ver no site original',
       autor_desconocido: 'Autor desconhecido',
       lic_PD: 'Domínio público', lic_PDM: 'Domínio público (Public Domain Mark)', lic_VER: 'Licença: ver a página de origem',
-      hacia: 'c.',
+      hacia: 'c.', cerca_de: 'Cerca de',
+      est_nota: 'Data aproximada, proposta pelo VigoVello segundo o nosso melhor critério',
+      est_motivo: {
+        serie: 'pelo editor do postal e pela semelhança com outros de data conhecida',
+        editor: 'pelo editor do postal e pela forma como foi impresso',
+        numero: 'pelo número dado pelo editor, a par de outros de data conhecida',
+        sin_dividir: 'o verso do postal é do modelo anterior a 1906',
+        matasellos: 'pelo carimbo, que parece de 1907',
+        misma: 'é a mesma imagem que outra foto com data',
+        comparada: 'pelos edifícios e pelo porto, comparados com outras fotos com data',
+        tranvia: 'já há elétrico, que começou em 1914',
+        sin_tranvia: 'ainda não há carris de elétrico, que chegaram em 1914',
+        nautico: 'já está o edifício do Clube Náutico, de 1945',
+        hospital: 'já está o hospital, inaugurado em 1955',
+        cine: 'o cinema Royalty abriu no final de 1916',
+        escuela: 'a escola noturna já funcionava nos anos dez e em 1930 a sua diretora foi homenageada',
+        navarra: 'o cruzador teve esse nome desde a Guerra Civil até aos anos cinquenta',
+        jose_antonio: 'a rua teve esse nome a partir da Guerra Civil',
+        hotel: 'outro postal dos mesmos hotéis é de cerca de 1910',
+        barco: 'é um postal feito para os navios da Mala Real Inglesa',
+        escuadra_rusa: 'a esquadra russa do Báltico parou em Vigo em outubro de 1904',
+        autor: 'pela época em que o autor trabalhou',
+        virgen: 'a imagem foi inaugurada em 1930, e o postal é posterior',
+        templo: 'o templo foi construído entre 1932 e 1937, e o postal é posterior',
+        coleccion: 'pelo tipo de placa e pela época da coleção'
+      },
+      proponer_fecha: 'Sugerir outra data', fecha_titulo: 'De que ano é esta foto?', fecha_anio: 'Ano', fecha_comentario: 'Como sabe? (opcional)',
       prop_clic: (t) => 'Clique no mapa onde acha que foi tirada «' + t + '».',
       prop_marcado: 'Ponto marcado. Pode clicar noutro sítio para o alterar.',
       prop_comentario: 'Comentário (opcional): o que o leva a pensar que é aqui?',
@@ -189,7 +296,8 @@
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
-        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Se sabe onde foram tiradas as fotos, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
+        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Se sabe onde foram tiradas as fotos, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>' +
+        '<p>As datas com asterisco, como «Cerca de 1910*», não vêm do arquivo: somos nós que as propomos, comparando a foto com outras que têm data. Se souber o ano, use «Sugerir outra data».</p>'
     },
     fr: {
       ver_todas: 'Tout voir', antes: 'Avant 1900', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
@@ -218,7 +326,33 @@
       ver_original: 'Voir sur le site d’origine',
       autor_desconocido: 'Auteur inconnu',
       lic_PD: 'Domaine public', lic_PDM: 'Domaine public (Public Domain Mark)', lic_VER: 'Licence : voir la page d’origine',
-      hacia: 'v.',
+      hacia: 'v.', cerca_de: 'Vers',
+      est_nota: 'Date approximative, proposée par VigoVello selon notre meilleure estimation',
+      est_motivo: {
+        serie: 'd’après l’éditeur de la carte et sa ressemblance avec d’autres de date connue',
+        editor: 'd’après l’éditeur de la carte et son impression',
+        numero: 'd’après le numéro donné par l’éditeur, proche d’autres de date connue',
+        sin_dividir: 'le dos de la carte est du modèle antérieur à 1906',
+        matasellos: 'd’après le cachet postal, qui semble de 1907',
+        misma: 'c’est la même image qu’une autre photo datée',
+        comparada: 'd’après les bâtiments et le port, comparés à d’autres photos datées',
+        tranvia: 'le tramway électrique, lancé en 1914, est déjà là',
+        sin_tranvia: 'pas encore de rails de tramway, arrivés en 1914',
+        nautico: 'le bâtiment du Club nautique, de 1945, est déjà là',
+        hospital: 'l’hôpital, inauguré en 1955, est déjà là',
+        cine: 'le cinéma Royalty a ouvert fin 1916',
+        escuela: 'l’école du soir fonctionnait déjà dans les années 1910 et sa directrice a reçu un hommage en 1930',
+        navarra: 'le croiseur a porté ce nom de la guerre civile aux années 1950',
+        jose_antonio: 'la rue a porté ce nom à partir de la guerre civile',
+        hotel: 'une autre carte des mêmes hôtels date d’environ 1910',
+        barco: 'c’est une carte faite pour les navires de la Royal Mail',
+        escuadra_rusa: 'la flotte russe de la Baltique a fait escale à Vigo en octobre 1904',
+        autor: 'd’après l’époque où son auteur a travaillé',
+        virgen: 'la statue a été inaugurée en 1930, et la carte est postérieure',
+        templo: 'l’église a été construite entre 1932 et 1937, et la carte est postérieure',
+        coleccion: 'd’après le type de plaque et l’époque de la collection'
+      },
+      proponer_fecha: 'Proposer une autre date', fecha_titulo: 'De quelle année date cette photo ?', fecha_anio: 'Année', fecha_comentario: 'Comment le savez-vous ? (facultatif)',
       prop_clic: (t) => 'Cliquez sur la carte là où vous pensez que « ' + t + ' » a été prise.',
       prop_marcado: 'Point placé. Vous pouvez cliquer ailleurs pour le déplacer.',
       prop_comentario: 'Commentaire (facultatif) : qu’est-ce qui vous fait penser que c’est ici ?',
@@ -229,7 +363,8 @@
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
-        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Si vous savez où leurs photos ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
+        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Si vous savez où leurs photos ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>' +
+        '<p>Les dates avec astérisque, comme « Vers 1910* », ne viennent pas des archives : nous les proposons en comparant la photo avec d’autres qui sont datées. Si vous connaissez l’année, utilisez « Proposer une autre date ».</p>'
     }
   };
 

@@ -11,6 +11,7 @@ Con --enlaces, las imágenes de cada web se piden de una en una y con pausa. Si 
 pone límite, se deja de preguntarle. Lo que no se puede ver cuenta como «sin comprobar».
 """
 import collections
+import functools
 import json
 import re
 import sys
@@ -29,6 +30,14 @@ ANIO_MAX = 1982
 PAUSA = 1.5  # segundos entre dos peticiones a la misma web
 # Vigo, la ría y las islas Cíes
 LAT, LNG = (42.10, 42.36), (-8.95, -8.55)
+
+
+@functools.cache
+def motivos():
+    """Motivos de las fechas propuestas por nosotros (est_motivo en js/i18n.js), presentes en los cinco idiomas."""
+    bloques = re.findall(r"est_motivo: \{\n(.*?)\n      \}", (RAIZ / "js/i18n.js").read_text("utf-8"), re.S)
+    claves = [set(re.findall(r"^\s+(\w+): ", b, re.M)) for b in bloques]
+    return set.intersection(*claves) if len(claves) == len(IDIOMAS) else set()
 
 
 def revisar(fotos, excluidas):
@@ -64,9 +73,14 @@ def revisar(fotos, excluidas):
             avisos.append(("sin autor", i))
         anio = f.get("anio")
         if anio is None:
-            avisos.append(("sin año: no se puede comprobar el límite de 1982", i))
+            mal("sin año: hay que proponer uno aproximado, con su motivo en fecha_estimada")
         elif anio > ANIO_MAX:
             mal(f"posterior a {ANIO_MAX}")
+        motivo = f.get("fecha_estimada")
+        if motivo and motivo not in motivos():
+            mal(f"motivo de fecha desconocido ({motivo})")
+        if motivo and not f.get("aproximada"):
+            mal("fecha propuesta por nosotros sin marcar como aproximada")
         if f.get("ubicacion") not in UBICACIONES:
             mal("estado de ubicación desconocido")
         try:

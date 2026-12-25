@@ -171,6 +171,9 @@ dialog::backdrop { background: var(--c-velo); }
 .visor-grande > div:first-child { min-width: 0; }
 .visor-anio { margin-left: -.04em; font-size: 84px; font-weight: 600; letter-spacing: -.065em; line-height: .84; font-variant-numeric: lining-nums; white-space: nowrap; }
 .visor-anio.larga { font-size: 52px; line-height: .95; }
+.visor-anio small { display: block; margin: 0 0 var(--space-2) .1em; font-size: 24px; font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+.visor-anio sup { font-size: .5em; line-height: 0; vertical-align: .5em; letter-spacing: 0; }
+.visor-estimada { margin-top: var(--space-4); max-width: 62ch; font-size: 14px; line-height: 1.4; color: var(--c-osc-2); }
 .visor-ficha h2 { margin-top: var(--space-4); font-size: 24px; letter-spacing: -.03em; line-height: 1.12; }
 .visor-lugar { margin-top: var(--space-2); line-height: 1.35; color: var(--c-osc-2); }
 .visor-lugar strong { font-weight: 500; color: var(--c-osc); }
@@ -211,9 +214,11 @@ dialog::backdrop { background: var(--c-velo); }
 .aviso { position: fixed; z-index: 40; inset: auto 0 var(--alto-tiempo, 130px); max-width: 520px; margin-inline: auto; padding: var(--space-4) var(--space-5); background: var(--c-tinta); color: #fff; }
 .propuesta { position: fixed; z-index: 30; inset: calc(var(--cab) + env(safe-area-inset-top, 0px)) 0 auto; max-width: 520px; padding: var(--space-5); background: var(--c-papel); border-top: 1px solid var(--c-linea); }
 .propuesta > p { font-weight: 600; line-height: 1.35; }
-.propuesta label { display: block; margin-top: var(--space-3); font-size: 14px; }
-.propuesta textarea { display: block; width: 100%; margin-top: var(--space-1); padding: var(--space-2) var(--space-3); border: 1px solid var(--c-tinta-2); border-radius: 0; background: #fff; font-size: 16px; }
-.propuesta .nota { margin-top: var(--space-2); font-size: 14px; color: var(--c-tinta-2); }
+.propuesta label, .fecha label { display: block; margin-top: var(--space-3); font-size: 14px; }
+.propuesta textarea, .fecha textarea, .fecha input { display: block; width: 100%; margin-top: var(--space-1); padding: var(--space-2) var(--space-3); border: 1px solid var(--c-tinta-2); border-radius: 0; background: #fff; font-size: 16px; }
+.fecha input { height: var(--tap); max-width: 9em; }
+.fecha h2 { font-size: 28px; }
+.propuesta .nota, .fecha .nota { margin-top: var(--space-2); font-size: 14px; color: var(--c-tinta-2); }
 .propuesta-botones { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-3); }
 
 /* ===== 5 · Pantallas ===== */
