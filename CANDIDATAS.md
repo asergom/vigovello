@@ -191,6 +191,20 @@ Ninguna se publica mientras no se resuelva lo que falta.
 
 Unas 300 fotos en Europeana, varias de Vigo (la banda La Lira en el Casino, 1934; una comparsa en el Concello, 1935; empresas del puerto). Todos los derechos reservados: solo con permiso del museo.
 
+## 15. Búsqueda en paralelo (25/12/2026): dudosas
+
+| Qué | Dónde | Qué falta |
+|---|---|---|
+| 12 fotos familiares de los años 30 a 60 y otras 9 de lugar incierto | Flickr, asociación [Ponte...nas ondas!](https://www.flickr.com/photos/32237694@N07/), CC BY | Salen particulares con nombre y menores, y no se sabe quién las hizo. |
+| 4 fotos del lazareto de San Simón y el cuartel del muelle, 1898 | *Blanco y Negro*: [vistas](https://archive.org/details/blancoynegro3483unse/page/n825/mode/1up) y [barco](https://archive.org/details/blancoynegro3483unse/page/n853/mode/1up) (Cándido Veiga y Felipe Prósperi) | Veiga murió probablemente en 1928; falta probarlo, y la fecha de Prósperi. |
+| Mujer en la fuente del puerto (1909) y dos de 1946 y 1952 | Centro Português de Fotografia ([ficha](https://digitarq.arquivos.pt/documentDetails/a947b2b799cb4a4db7b18e9a36294bb1)) | Confirmar que son de Vigo. |
+| Unas 40 fotos de tranvías (1966, 1968 y 1973) | José Antonio Tartajo, [electrovia](https://electrovia.blogspot.com/2014/11/vigo-tranvias-1.html), CC BY-NC 4.0 | El sí del usuario a la licencia no comercial. La web no se abre desde la sesión. |
+| Vigo desde el HMS Bacchante, 1880 | [Libro de 1886](https://archive.org/details/cruiseofhermajes01albeuoft/page/n239/mode/1up), dibujo de Triggs | Fecha de muerte. |
+| Postal «Fuente de la Falperra», serie Tuck | [Ficha](https://archive.org/details/nby_LL9570/page/n0/mode/1up) | Es probable que sea de Charles E. Flower (†1951): libre en 2032. |
+| 6 páginas de *Mundo Gráfico* con fotos de Vigo (1916-1922) | [1916](https://archive.org/details/MundoGrafico_Madrid_19160830/page/n17/mode/1up), [1921](https://archive.org/details/MundoGrafico_Madrid_19210831/page/n13/mode/1up), [1922](https://archive.org/details/MundoGrafico_Madrid_19220830/page/n12/mode/1up) y otras | Fotógrafo ilegible o sin fecha de muerte; una mezcla fotos de Pacheco. |
+| Crucero *Navarra* en Vigo, h. 1943 (2 fotos) | [NHHC](https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-87000/NH-87933.html) | Libre en EE. UU.; en España no se sabe el autor. |
+| 3 fotos del crucero sueco *Fylgia* (1922-23) y 2 del hidroscopio de Pino (1904) | [DigitaltMuseum](https://digitaltmuseum.se/021018397413) y [Biblioteca de Noruega](https://api.nb.no/catalog/v1/items/a9e18df949bb02e21796e40cbdb9db0e) | Libres, pero no consta que sean en Vigo. |
+
 ## Descartadas
 
 | Foto | Motivo |

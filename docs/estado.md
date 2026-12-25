@@ -3,9 +3,9 @@
 **Actualizado el 25/12/2026.** Solo la situación actual; una página como máximo.
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
-- 959 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 65 de Internet Archive (copia guardada en `fotos/`), 96 del Centro Português de Fotografia y 49 de otros archivos y museos. Incluye los pueblos de la ría.
+- 1.056 imágenes: 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 123 de Internet Archive (copia guardada en `fotos/`), 102 del Centro Português de Fotografia, 28 aéreas del Instituto Geográfico Nacional y 54 de otros archivos y museos. Incluye los pueblos de la ría.
 - Diseño «La foto manda», publicado el 25/12/2026: se entra por una foto grande con su año, se pasea de lugar en lugar y «Mapa» enseña las fotos en su sitio. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. Iconos propios a juego con el logo, dentro de `index.html`. `editor.html` sigue con el primer diseño.
-- Ubicación: 163 confirmadas, 605 aproximadas y 191 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
+- Ubicación: 210 confirmadas, 637 aproximadas y 209 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
 - Fechas: ninguna foto sin año. 190 llevan una fecha aproximada nuestra («Cerca de 1915*» y el motivo; campo `fecha_estimada`).
 
 ## Tanda de prueba del nuevo método: publicada el 23/12/2026
@@ -18,7 +18,7 @@ Publicadas tres tandas: 234, 209 y 14 fotos.
 
 El 25/12/2026 se publicaron 96 fotos más, del Centro Português de Fotografia (1900-1967).
 
-31 imágenes más preparadas el 25/12/2026 y sin publicar: 28 aéreas de 1956-1957 (Instituto Geográfico Nacional), 2 fotos portuguesas y un grabado de Rande. Esperan el sí del usuario.
+El mismo día se publicaron 31 imágenes más: 28 aéreas de 1956-1957 (Instituto Geográfico Nacional), 2 fotos portuguesas y un grabado de Rande. Y 66 de la búsqueda en paralelo: 10 grabados y pinturas, 14 fotos de 1900 a 1923 y 42 de la *Revista del Centro Gallego* de Montevideo (sin firma; se retiran si alguien reclama).
 
 El Arquivo Dixital pide a veces una comprobación automática y no entrega la imagen grande; la web enseña entonces la pequeña de Europeana.
 
@@ -31,5 +31,5 @@ El Arquivo Dixital pide a veces una comprobación automática y no entrega la im
 5. PK Porthcurno: escribirles antes de publicar las 2 fotos preparadas (recomendación, pendiente del usuario).
 6. Situar mejor Escuela Obrera (h. 1900) y las que siguen sin confirmar, por tandas. Dudosas: «Tipos populares» (1906) y «Baile popular» (1905) pueden no ser de Vigo; el retrato de Francisco López Carballo (alcalde de Santiago) quizá sobre; «Pablo Iglesias y Heraclio Botana» lleva la fecha 1925 y sería de 1910 o 1915.
 7. Agrupar postales duplicadas: 110 fotos comparten título con otra.
-8. Pedir permiso al Concello: Archivo Pacheco y postales municipales.
+8. Postales municipales del Concello: preparar la muestra de las anteriores a 1925 (616 fechadas, antes de quitar repetidas). Archivo Pacheco: pedir permiso.
 9. Ramas antiguas `importacion-*` (7): no afectan a la web; borrarlas necesita el sí del usuario.

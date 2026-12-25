@@ -31,14 +31,21 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | Centro Português de Fotografia, en [Digitarq](https://digitarq.arquivos.pt/) (25/12/2026) | Unas 240 fichas de Vigo y alrededores miradas; 96 publicadas el 25/12/2026 (47 de Aurélio da Paz dos Reis, h. 1900). CC BY-SA 4.0, según el visor de cada foto. Se busca en `/api/docs/search?query=…` (diez resultados por página), el número de archivo sale en `/api/rdigital/<id de la ficha>` y la imagen se enlaza con `/rdigital/dissemination?fileId=<número>`: es un JPEG aunque diga TIFF, y carga desde la web. Las de Pontevedra ciudad, Santiago y A Coruña no entran. |
 | Biblioteca Virtual de Defensa y Biblioteca Municipal de Angers (25/12/2026) | Permitidas en la sesión, pero sus webs rechazan los programas. No insistir. |
 
-| Instituto Geográfico Nacional, ortofotos históricas (25/12/2026) | 28 vistas aéreas de Vigo y la ría del vuelo americano de 1956-1957, preparadas y pendientes del sí del usuario. CC BY 4.0 scne.es, según su propio servicio. Se enlazan con `https://www.ign.es/wms/pnoa-historico` (capa `AMS_1956-1957`): la dirección lleva las coordenadas del recorte y devuelve un JPEG fijo, que carga desde la web. Las capas de 1973-1986 y 1981-1986 salieron vacías en Vigo a la primera; sin volver a probar. El vuelo de 1945-1946, sin probar. |
-| Library of Congress (25/12/2026) | Ya se abre. Una decena de búsquedas: casi todo es Vigo de Indiana. Un grabado alemán de Rande de 1702, preparado. |
-| Digitarq, otros archivos portugueses (25/12/2026) | Buscado «Vigo», «Baiona», «Redondela», «Cangas» y otras: 1.312 fichas. Fuera del Centro Português de Fotografia apenas hay fotos de Vigo; 2 fotos más de este centro (J. Viana Jorge, 1946 y 1973), preparadas. |
+| Instituto Geográfico Nacional, ortofotos históricas (25/12/2026) | 28 vistas aéreas de Vigo y la ría del vuelo americano de 1956-1957, publicadas el 25/12/2026. CC BY 4.0 scne.es, según su propio servicio. Se enlazan con `https://www.ign.es/wms/pnoa-historico` (capa `AMS_1956-1957`): la dirección lleva las coordenadas del recorte y devuelve un JPEG fijo, que carga desde la web. Las capas de 1973-1986 y 1981-1986 salieron vacías en Vigo a la primera; sin volver a probar. El vuelo de 1945-1946, sin probar. |
+| Library of Congress (25/12/2026) | Ya se abre. Una decena de búsquedas: casi todo es Vigo de Indiana. Un grabado alemán de Rande de 1702, publicado. |
+| Digitarq, otros archivos portugueses (25/12/2026) | Buscado «Vigo», «Baiona», «Redondela», «Cangas» y otras: 1.312 fichas. Fuera del Centro Português de Fotografia apenas hay fotos de Vigo; 2 fotos más de este centro (J. Viana Jorge, 1946 y 1973), publicadas. |
 | Europeana, búsquedas en otros idiomas (25/12/2026) | 2.981 fichas repasadas por título: nada libre nuevo. Hay unas 300 del Museo Etnolóxico de Ribadavia, varias de Vigo, con todos los derechos reservados. |
 
 ## Sin revisar
 
-Búsqueda del 25/12/2026 cortada por el límite de uso, sin resultados todavía: Flickr, E-Pics de la ETH, Nationaal Archief, Biblioteca Nacional de Noruega, revistas ilustradas portuguesas, francesas y americanas en Internet Archive, libros antiguos con grabados y fechas de muerte de los autores dudosos (`CANDIDATAS.md`, 9 y 12).
+Búsqueda en paralelo del 25/12/2026 (66 imágenes publicadas; dudosas en `CANDIDATAS.md`, 15):
+
+- **Internet Archive:** *Revista del Centro Gallego* de Montevideo (1917-1927), *Mundo Gráfico* (1916-1923), *Illustrated London News* (1904) y libros antiguos. Hecho.
+- **Flickr:** solo la asociación Ponte...nas ondas! tiene fotos de Vigo con licencia libre. El resto, con todos los derechos.
+- **Biblioteca Nacional de Noruega:** nada de Vigo seguro. **E-Pics (ETH)** y **Nationaal Archief:** el buscador usa otra dirección que no se abre desde la sesión. **DigitaltMuseum:** rechaza programas.
+- **Instituto Geográfico Nacional:** de los demás años no hay imagen enlazable. Los negativos sueltos de la Fototeca tienen otras condiciones.
+- **Leventhal Map Center:** nada de Vigo. **Deutsche Digitale Bibliothek:** no deja entrar a programas (tiene al menos «Vigo, Stadtansicht mit Hafen»). **Biblioteca Nacional de Australia:** bloqueada. **photos.com:** vende copias, no se ha mirado.
+- **Sin abrir todavía:** fototeca del IPCE (Wunderlich, CC BY-NC-ND 2.5; murió en 1975), Simurg (CSIC), Consello da Cultura Galega, Arquivo Municipal de Lisboa y Hemeroteca de Lisboa (*Ilustração Portuguesa*, 1915 y 1920-1923).
 
 Las webs que aún no se abren desde la sesión: `CANDIDATAS.md`, 12.
 
@@ -60,7 +67,7 @@ Las webs que aún no se abren desde la sesión: `CANDIDATAS.md`, 12.
 |---|---|---|
 | [Fondo da Asociación da Prensa de Vigo](https://atopo.depo.gal/) (Deputación de Pontevedra, buscador Atopo) | 509 fotos, diapositivas y postales de la segunda mitad del siglo XX, más de 300 de Ángel Llanos. | Algunos medios dicen que son «de dominio público», pero se refieren a que se pueden consultar gratis. Son fotos recientes con autor conocido, así que casi seguro tienen derechos. Habría que pedir permiso a la Deputación. |
 | [Fondos gráficos de la Deputación de Pontevedra](https://arquivos.depo.gal/es/fondos-graficos) | Unas 6.600 postales digitalizadas. | La web solo indica «Copyright © Deputación de Pontevedra», sin licencia abierta. Las postales muy antiguas pueden ser de dominio público, pero hay que confirmarlo. |
-| [Postais históricas municipais (Concello de Vigo)](https://postaishistoricasmunicipais.vigo.org/es/) | Colección municipal de postales históricas. | No he podido leer sus condiciones de uso. Revisar su aviso legal o preguntar al Concello. |
+| [Postais históricas municipais (Concello de Vigo)](https://postaishistoricasmunicipais.vigo.org/es/) | Colección municipal de postales históricas. | 1.762 postales; 616 fechadas antes de 1925. Condiciones (leídas el 25/12/2026): uso sin fines comerciales, para investigación, educación y disfrute personal; el autor de la foto puede conservar derechos. Aceptadas por el usuario para las libres por antigüedad. |
 | Archivo Pacheco (Concello de Vigo) | El gran archivo fotográfico de Vigo. | Derechos del Concello. Solo con permiso o con una licencia libre explícita. |
 | [Oldpik](https://oldpik.com/es/lugar/europa-espana-galicia-pontevedra-vigo) | 34 fotos antiguas de Vigo (1870–1972). | Es un agregador sin licencia ni fuente original. No usar salvo que se localice el original con licencia libre. |
 
@@ -69,7 +76,7 @@ Las webs que aún no se abren desde la sesión: `CANDIDATAS.md`, 12.
 | Fuente | Contacto | Notas |
 |---|---|---|
 | Royal Museums Greenwich (fotos de Vigo de los años 30) | `CANDIDATAS.md`, apartado 5 | Uso gratuito no comercial con condiciones; solo falta resolver cómo enlazar las imágenes. |
-| Archivo Pacheco y [Postais históricas municipais](https://postaishistoricasmunicipais.vigo.org/es/) | Concello de Vigo | El gran archivo visual de la ciudad. Claude puede redactar el correo de solicitud. Algunas fotos del Archivo Pacheco ya están en Commons con CC BY-SA 4.0. |
+| Archivo Pacheco | Concello de Vigo | El gran archivo visual de la ciudad. Claude puede redactar el correo de solicitud. Algunas fotos del Archivo Pacheco ya están en Commons con CC BY-SA 4.0. |
 | [Postales de la Deputación de Pontevedra](https://arquivos.depo.gal/es/fondos-graficos) (unas 6.600) | Servizo de Patrimonio Documental e Bibliográfico | La web solo indica «Copyright © Deputación de Pontevedra». |
 | Fondo de la Asociación de la Prensa de Vigo (509 fotos, más de 300 de Ángel Llanos) | Deputación de Pontevedra ([Atopo](https://atopo.depo.gal/)) | Fotos de la segunda mitad del siglo XX con autores conocidos. |
 
