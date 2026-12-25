@@ -4,7 +4,7 @@
 
 - Web: https://asergom.github.io/vigovello/ (se publica sola con cada subida a `main`).
 - 1.372 imágenes: 316 postales municipales del Concello de Vigo, 309 de Galiciana (Biblioteca de Galicia), 315 del Arquivo Dixital de Galicia, 125 de Wikimedia Commons, 123 de Internet Archive (copia guardada en `fotos/`), 102 del Centro Português de Fotografia, 28 aéreas del Instituto Geográfico Nacional y 54 de otros archivos y museos. Incluye los pueblos de la ría.
-- Diseño «La foto manda», publicado el 25/12/2026: se entra por una foto grande con su año, se pasea de lugar en lugar y «Mapa» enseña las fotos en su sitio. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. Iconos propios a juego con el logo, dentro de `index.html`. `editor.html` sigue con el primer diseño.
+- Diseño «La foto manda», publicado el 25/12/2026: la portada enseña una foto grande con su año y, debajo, el mapa con su lugar marcado; al tocar el mapa se abre entero. El color de cada pantalla sale de su foto (`js/color.js`). Logo «Contra el sol»: dos gaviotas delante del sol. Iconos propios a juego con el logo, dentro de `index.html`. `editor.html` sigue con el primer diseño.
 - Ubicación: 210 confirmadas, 936 aproximadas y 226 sin confirmar. Ya no queda ninguna en el círculo «Vigo (sin ubicar)».
 - Fechas: ninguna foto sin año. 193 llevan una fecha aproximada nuestra («Cerca de 1915*» y el motivo; campo `fecha_estimada`).
 

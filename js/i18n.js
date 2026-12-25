@@ -34,7 +34,7 @@
     es: {
       ver_todas: 'Ver todas', antes: 'Hasta 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'Tu navegador no puede mostrar el mapa.',
       buscar: 'Buscar', buscar_pista: 'Calle, lugar o foto', sin_resultados: (q) => 'No hay nada con «' + q + '»',
-      ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver cómo está hoy',
+      ver_en_mapa: (n) => 'Ver las ' + n + ' fotos en el mapa', ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver cómo está hoy',
       cerca: 'Cerca de mí', cerca_error: 'No se pudo saber dónde estás. Revisa el permiso de ubicación del navegador.',
       cerca_lejos: 'Estás lejos de Vigo: aquí solo hay fotos de la ciudad y la ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · El Vigo de antes en el mapa',
@@ -94,7 +94,7 @@
     gl: {
       ver_todas: 'Ver todas', antes: 'Ata 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
       buscar: 'Buscar', buscar_pista: 'Rúa, lugar ou foto', sin_resultados: (q) => 'Non hai nada con «' + q + '»',
-      ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoxe',
+      ver_en_mapa: (n) => 'Ver as ' + n + ' fotos no mapa', ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoxe',
       cerca: 'Preto de min', cerca_error: 'Non se puido saber onde estás. Revisa o permiso de localización do navegador.',
       cerca_lejos: 'Estás lonxe de Vigo: aquí só hai fotos da cidade e da ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · O Vigo de antes no mapa',
@@ -154,7 +154,7 @@
     en: {
       ver_todas: 'Show all', antes: 'Pre-1900', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
       buscar: 'Search', buscar_pista: 'Street, place or photo', sin_resultados: (q) => 'Nothing found for “' + q + '”',
-      grupo_lugares: 'Places', grupo_fotos: 'Photos', ver_mapa: 'Map', pasear: 'Stroll', ver_hoy: 'See it today',
+      grupo_lugares: 'Places', grupo_fotos: 'Photos', ver_en_mapa: (n) => 'See all ' + n + ' photos on the map', ver_mapa: 'Map', pasear: 'Stroll', ver_hoy: 'See it today',
       cerca: 'Near me', cerca_error: 'Your location could not be found. Check the browser’s location permission.',
       cerca_lejos: 'You are far from Vigo: there are only photos of the city and the ria here.', cerca_aqui: 'You are here',
       titulo_pagina: 'VigoVello · Old Vigo on the map',
@@ -214,7 +214,7 @@
     pt: {
       ver_todas: 'Ver todas', antes: 'Até 1899', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
       buscar: 'Procurar', buscar_pista: 'Rua, local ou foto', sin_resultados: (q) => 'Não há nada com «' + q + '»',
-      grupo_lugares: 'Locais', grupo_fotos: 'Fotos', ver_mapa: 'Mapa', pasear: 'Passear', ver_hoy: 'Ver como está hoje',
+      grupo_lugares: 'Locais', grupo_fotos: 'Fotos', ver_en_mapa: (n) => 'Ver as ' + n + ' fotos no mapa', ver_mapa: 'Mapa', pasear: 'Passear', ver_hoy: 'Ver como está hoje',
       cerca: 'Perto de mim', cerca_error: 'Não foi possível saber onde está. Verifique a permissão de localização do navegador.',
       cerca_lejos: 'Está longe de Vigo: aqui só há fotos da cidade e da ria.', cerca_aqui: 'Está aqui',
       titulo_pagina: 'VigoVello · A Vigo de antigamente no mapa',
@@ -274,7 +274,7 @@
     fr: {
       ver_todas: 'Tout voir', antes: 'Avant 1900', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
       buscar: 'Rechercher', buscar_pista: 'Rue, lieu ou photo', sin_resultados: (q) => 'Aucun résultat pour « ' + q + ' »',
-      grupo_lugares: 'Lieux', grupo_fotos: 'Photos', ver_mapa: 'Carte', pasear: 'Se promener', ver_hoy: 'Voir aujourd’hui',
+      grupo_lugares: 'Lieux', grupo_fotos: 'Photos', ver_en_mapa: (n) => 'Voir les ' + n + ' photos sur la carte', ver_mapa: 'Carte', pasear: 'Se promener', ver_hoy: 'Voir aujourd’hui',
       cerca: 'Près de moi', cerca_error: 'Impossible de savoir où vous êtes. Vérifiez l’autorisation de localisation du navigateur.',
       cerca_lejos: 'Vous êtes loin de Vigo : il n’y a ici que des photos de la ville et de la ria.', cerca_aqui: 'Vous êtes ici',
       titulo_pagina: 'VigoVello · Le Vigo d’autrefois sur la carte',
