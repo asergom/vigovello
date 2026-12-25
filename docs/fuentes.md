@@ -31,7 +31,14 @@ Qué archivos y webs se han mirado, con qué resultado y cómo se llega a ellos.
 | Centro Português de Fotografia, en [Digitarq](https://digitarq.arquivos.pt/) (25/12/2026) | Unas 240 fichas de Vigo y alrededores miradas; 96 publicadas el 25/12/2026 (47 de Aurélio da Paz dos Reis, h. 1900). CC BY-SA 4.0, según el visor de cada foto. Se busca en `/api/docs/search?query=…` (diez resultados por página), el número de archivo sale en `/api/rdigital/<id de la ficha>` y la imagen se enlaza con `/rdigital/dissemination?fileId=<número>`: es un JPEG aunque diga TIFF, y carga desde la web. Las de Pontevedra ciudad, Santiago y A Coruña no entran. |
 | Biblioteca Virtual de Defensa y Biblioteca Municipal de Angers (25/12/2026) | Permitidas en la sesión, pero sus webs rechazan los programas. No insistir. |
 
+| Instituto Geográfico Nacional, ortofotos históricas (25/12/2026) | 28 vistas aéreas de Vigo y la ría del vuelo americano de 1956-1957, preparadas y pendientes del sí del usuario. CC BY 4.0 scne.es, según su propio servicio. Se enlazan con `https://www.ign.es/wms/pnoa-historico` (capa `AMS_1956-1957`): la dirección lleva las coordenadas del recorte y devuelve un JPEG fijo, que carga desde la web. Las capas de 1973-1986 y 1981-1986 salieron vacías en Vigo a la primera; sin volver a probar. El vuelo de 1945-1946, sin probar. |
+| Library of Congress (25/12/2026) | Ya se abre. Una decena de búsquedas: casi todo es Vigo de Indiana. Un grabado alemán de Rande de 1702, preparado. |
+| Digitarq, otros archivos portugueses (25/12/2026) | Buscado «Vigo», «Baiona», «Redondela», «Cangas» y otras: 1.312 fichas. Fuera del Centro Português de Fotografia apenas hay fotos de Vigo; 2 fotos más de este centro (J. Viana Jorge, 1946 y 1973), preparadas. |
+| Europeana, búsquedas en otros idiomas (25/12/2026) | 2.981 fichas repasadas por título: nada libre nuevo. Hay unas 300 del Museo Etnolóxico de Ribadavia, varias de Vigo, con todos los derechos reservados. |
+
 ## Sin revisar
+
+Búsqueda del 25/12/2026 cortada por el límite de uso, sin resultados todavía: Flickr, E-Pics de la ETH, Nationaal Archief, Biblioteca Nacional de Noruega, revistas ilustradas portuguesas, francesas y americanas en Internet Archive, libros antiguos con grabados y fechas de muerte de los autores dudosos (`CANDIDATAS.md`, 9 y 12).
 
 Las webs que aún no se abren desde la sesión: `CANDIDATAS.md`, 12.
 

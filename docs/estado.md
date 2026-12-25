@@ -17,6 +17,8 @@ Publicadas tres tandas: 234, 209 y 14 fotos.
 
 El 25/12/2026 se publicaron 96 fotos más, del Centro Português de Fotografia (1900-1967).
 
+31 imágenes más preparadas el 25/12/2026 y sin publicar: 28 aéreas de 1956-1957 (Instituto Geográfico Nacional), 2 fotos portuguesas y un grabado de Rande. Esperan el sí del usuario.
+
 El Arquivo Dixital pide a veces una comprobación automática y no entrega la imagen grande; la web enseña entonces la pequeña de Europeana.
 
 ## Pendiente

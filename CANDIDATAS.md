@@ -187,6 +187,10 @@ Ninguna se publica mientras no se resuelva lo que falta.
 | 33 fotos «Barcelona, Vigo», 1975-1985 | PT/CPF/FJM/002/0118 | Separar las de Vigo, y las posteriores a 1982. |
 | Un tranvía en las afueras (1952) y un paseo marítimo (1946) | José Gouveia, PT/CPF/JGGJ/002/001073 y 000551 | Saber dónde son. |
 
+## 14. Museo Etnolóxico de Ribadavia (25/12/2026)
+
+Unas 300 fotos en Europeana, varias de Vigo (la banda La Lira en el Casino, 1934; una comparsa en el Concello, 1935; empresas del puerto). Todos los derechos reservados: solo con permiso del museo.
+
 ## Descartadas
 
 | Foto | Motivo |
