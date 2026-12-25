@@ -469,6 +469,7 @@
 
   // Dónde está el lugar en la costa (img/ria.png: centro y zoom fijos)
   function pintarRia(f) {
+    if (!window.maplibregl) { $('visor-ria').classList.add('fuera'); return; }
     const m = maplibregl.MercatorCoordinate, esc = 512 * Math.pow(2, 11.9);
     const c = m.fromLngLat([-8.727, 42.237]), p = m.fromLngLat([f.lng, f.lat]);
     const x = 171 + (p.x - c.x) * esc, y = 60 + (p.y - c.y) * esc;
