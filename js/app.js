@@ -157,6 +157,7 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
     $('acerca-cuerpo').innerHTML = t('acerca_html');
     $('enlace-repo').href = C.repo;
+    $('idioma-nombre').textContent = I.idiomas.find((l) => l.code === I.idioma).nombre;
   }
   I.idiomas.forEach((l) => {
     const o = new Option(l.nombre, l.code);

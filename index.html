@@ -16,21 +16,22 @@
   <link rel="icon" href="img/logo-vv.svg" type="image/svg+xml">
 </head>
 <body>
-  <!-- Iconos propios: salen de las formas del logo (las gaviotas y el sol) -->
+  <!-- Iconos propios: trazo grueso azul y, en cada uno, el sol coral del logo -->
   <svg width="0" height="0" class="oculto" aria-hidden="true">
-    <symbol id="i-pasear" viewBox="0 0 24 24"><path class="t" d="M2 4H22V20H2z"/><circle class="s" cx="8.2" cy="9.6" r="3"/><path class="h" transform="translate(14.2 14) scale(0.62)" d="M-9.6-3.4C-6.4-6-2.2-4.4 0 .3C2.2-4.4 6.4-6 9.6-3.4C6.2-3.5 2.7-1.3 0 4.3C-2.7-1.3-6.2-3.5-9.6-3.4z"/></symbol>
-    <symbol id="i-mapa" viewBox="0 0 24 24"><path class="t" d="M1.5 17.2C4.8 14.6 8 14.7 11.5 16.5C15.5 18.5 19 18.3 22.5 16.3V22.5H1.5z"/><path class="p" d="M12 18.8C10.9 15.7 5.8 13.3 5.8 7.9A6.2 6.2 0 0 1 18.2 7.9C18.2 13.3 13.1 15.7 12 18.8z"/><circle class="s" cx="12" cy="7.8" r="2.9"/></symbol>
-    <symbol id="i-buscar" viewBox="0 0 24 24"><circle class="s" cx="10" cy="10" r="5.2"/><path class="t" fill-rule="evenodd" d="M10 1.8A8.2 8.2 0 1 0 14.9 16.6C17.2 18 19.3 20.1 21.2 22.6C22.2 21.8 22.5 21.5 22.8 21C20.6 18.9 18.5 16.9 16.6 14.9A8.2 8.2 0 0 0 10 1.8zM10 4.2A5.8 5.8 0 1 1 10 15.8A5.8 5.8 0 1 1 10 4.2z"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle class="s" cx="12" cy="5" r="3.3"/><path class="t" transform="translate(12 16.2)" d="M0 -6.6C2.6 -2.97 2.6 2.97 0 6.6C-2.6 2.97 -2.6 -2.97 0 -6.6z"/></symbol>
-    <symbol id="i-cerrar" viewBox="0 0 24 24"><path class="t" transform="translate(12 12) rotate(45)" d="M0 -12.2C2.1 -5.49 2.1 5.49 0 12.2C-2.1 5.49 -2.1 -5.49 0 -12.2z"/><path class="t" transform="translate(12 12) rotate(-45)" d="M0 -12.2C2.1 -5.49 2.1 5.49 0 12.2C-2.1 5.49 -2.1 -5.49 0 -12.2z"/></symbol>
-    <symbol id="i-anterior" viewBox="0 0 24 24"><path class="t g" transform="translate(12.5 12) rotate(90) scale(1.05)" d="M-9.6-3.4C-6.4-6-2.2-4.4 0 .3C2.2-4.4 6.4-6 9.6-3.4C6.2-3.5 2.7-1.3 0 4.3C-2.7-1.3-6.2-3.5-9.6-3.4z"/></symbol>
-    <symbol id="i-siguiente" viewBox="0 0 24 24"><path class="t g" transform="translate(11.5 12) rotate(-90) scale(1.05)" d="M-9.6-3.4C-6.4-6-2.2-4.4 0 .3C2.2-4.4 6.4-6 9.6-3.4C6.2-3.5 2.7-1.3 0 4.3C-2.7-1.3-6.2-3.5-9.6-3.4z"/></symbol>
-    <symbol id="i-cerca" viewBox="0 0 24 24"><circle class="s" cx="12" cy="12" r="4.8"/><path class="t" d="M9.8 1.9A10.3 10.3 0 0 0 9.8 22.1A13.2 13.2 0 0 1 9.8 1.9z"/><path class="t" transform="rotate(180 12 12)" d="M9.8 1.9A10.3 10.3 0 0 0 9.8 22.1A13.2 13.2 0 0 1 9.8 1.9z"/></symbol>
-    <symbol id="i-lugar" viewBox="0 0 24 24"><path class="t" d="M12 22.5C10.6 18.3 4 15.6 4 9.5A8 8 0 0 1 20 9.5C20 15.6 13.4 18.3 12 22.5z"/><circle class="s" cx="12" cy="9.5" r="3.7"/></symbol>
-    <symbol id="i-mas" viewBox="0 0 24 24"><path class="t" transform="translate(12 12)" d="M0 -9.5C2.4 -4.275 2.4 4.275 0 9.5C-2.4 4.275 -2.4 -4.275 0 -9.5z"/><path class="t" transform="translate(12 12) rotate(90)" d="M0 -9.5C2.4 -4.275 2.4 4.275 0 9.5C-2.4 4.275 -2.4 -4.275 0 -9.5z"/></symbol>
-    <symbol id="i-menos" viewBox="0 0 24 24"><path class="t" transform="translate(12 12) rotate(90)" d="M0 -9.5C2.4 -4.275 2.4 4.275 0 9.5C-2.4 4.275 -2.4 -4.275 0 -9.5z"/></symbol>
-    <symbol id="i-hoy" viewBox="0 0 24 24"><path class="s" d="M4.2 14.5A7.8 7.8 0 0 1 19.8 14.5z"/><path class="t" d="M1 15.7C4.7 14 8.3 14 12 15.5C15.7 17 19.3 17 23 15.3C19.3 20 15.7 20 12 18.5C8.3 17 4.7 17 1 15.7z"/></symbol>
-    <symbol id="i-fuera" viewBox="0 0 24 24"><path class="t g" transform="translate(11 13) rotate(45)" d="M0 -9C1.7 -4.05 1.7 4.05 0 9C-1.7 4.05 -1.7 -4.05 0 -9z"/><path class="t g" transform="translate(17 7) rotate(-135) scale(0.92)" d="M-9.6-3.4C-6.4-6-2.2-4.4 0 .3C2.2-4.4 6.4-6 9.6-3.4C6.2-3.5 2.7-1.3 0 4.3C-2.7-1.3-6.2-3.5-9.6-3.4z"/></symbol>
+    <symbol id="i-fotos" viewBox="0 0 24 24"><rect class="l" x="2.4" y="4" width="19.2" height="16" rx="1.6"/><circle class="s" cx="8" cy="9.4" r="2.5"/><path class="t" d="M3 17.6C6 13.2 8.8 13 11.6 15.8C14.4 11.6 17.6 10.8 21 14V19.6H3z"/></symbol>
+    <symbol id="i-mapa" viewBox="0 0 24 24"><path class="s" d="M9 3.8L15 6.4V20.2L9 17.6z"/><path class="l" d="M2.5 6.4L9 3.8L15 6.4L21.5 3.8V17.6L15 20.2L9 17.6L2.5 20.2zM9 3.8V17.6M15 6.4V20.2"/></symbol>
+    <symbol id="i-buscar" viewBox="0 0 24 24"><circle class="s" cx="10" cy="10" r="6.9"/><circle class="l" cx="10" cy="10" r="6.9"/><path class="l gr" d="M15.6 15.6L21 21"/></symbol>
+    <symbol id="i-idioma" viewBox="0 0 24 24"><circle class="s" cx="12" cy="12" r="9.3"/><path class="l f" d="M3.2 9H20.8M3.2 15H20.8M12 2.7C7 7.7 7 16.3 12 21.3C17 16.3 17 7.7 12 2.7z"/><circle class="l" cx="12" cy="12" r="9.3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle class="t" cx="12" cy="12" r="10.4"/><circle class="s" cx="12" cy="7.2" r="1.9"/><path class="hl" d="M12 11.6V17.2"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path class="l gr" d="M5 5L19 19M19 5L5 19"/></symbol>
+    <symbol id="i-anterior" viewBox="0 0 24 24"><path class="l gr" d="M20.5 12H4M10.5 5L3.5 12L10.5 19"/></symbol>
+    <symbol id="i-siguiente" viewBox="0 0 24 24"><path class="l gr" d="M3.5 12H20M13.5 5L20.5 12L13.5 19"/></symbol>
+    <symbol id="i-cerca" viewBox="0 0 24 24"><circle class="s" cx="12" cy="12" r="3.2"/><circle class="l" cx="12" cy="12" r="7"/><path class="l" d="M12 1.6V5M12 19V22.4M1.6 12H5M19 12H22.4"/></symbol>
+    <symbol id="i-lugar" viewBox="0 0 24 24"><path class="t" d="M12 22.8C9.6 19.4 3.6 15.4 3.6 9.6A8.4 8.4 0 0 1 20.4 9.6C20.4 15.4 14.4 19.4 12 22.8z"/><circle class="s" cx="12" cy="9.6" r="3.7"/></symbol>
+    <symbol id="i-mas" viewBox="0 0 24 24"><path class="l gr" d="M12 4.5V19.5M4.5 12H19.5"/></symbol>
+    <symbol id="i-menos" viewBox="0 0 24 24"><path class="l gr" d="M4.5 12H19.5"/></symbol>
+    <symbol id="i-hoy" viewBox="0 0 24 24"><path class="t" d="M3.4 6.2H7L8.6 3.6H15.4L17 6.2H20.6A1.8 1.8 0 0 1 22.4 8V18.6A1.8 1.8 0 0 1 20.6 20.4H3.4A1.8 1.8 0 0 1 1.6 18.6V8A1.8 1.8 0 0 1 3.4 6.2z"/><circle class="h" cx="12" cy="13" r="5.2"/><circle class="s" cx="12" cy="13" r="3.4"/></symbol>
+    <symbol id="i-fuera" viewBox="0 0 24 24"><path class="l" d="M10 4H4V20H20V14M14 3.2H20.8V10M20.4 3.6L11 13"/></symbol>
   </svg>
 
   <main id="mapa" data-i18n-aria="mapa_aria"></main>
@@ -38,10 +39,10 @@
   <header class="cabecera">
     <div class="marca"><h1><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></h1></div>
     <div class="ajustes">
-      <button id="btn-pasear" class="boton-pasear" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pasear"/></svg><span data-i18n="pasear"></span></button>
-      <button id="btn-buscar" class="boton-redondo" type="button" data-i18n-aria="buscar"><svg class="ic" aria-hidden="true"><use href="#i-buscar"/></svg></button>
-      <label class="idioma"><span class="oculto" data-i18n="idioma"></span><select id="sel-idioma"></select></label>
-      <button id="btn-acerca" class="boton-redondo" type="button" data-i18n-aria="acerca"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></button>
+      <button id="btn-pasear" class="rotulo" type="button"><svg class="ic" aria-hidden="true"><use href="#i-fotos"/></svg><span data-i18n="grupo_fotos"></span></button>
+      <button id="btn-buscar" class="rotulo" type="button"><svg class="ic" aria-hidden="true"><use href="#i-buscar"/></svg><span data-i18n="buscar"></span></button>
+      <label class="rotulo idioma"><svg class="ic" aria-hidden="true"><use href="#i-idioma"/></svg><span id="idioma-nombre" aria-hidden="true"></span><select id="sel-idioma" data-i18n-aria="idioma"></select></label>
+      <button id="btn-acerca" class="rotulo" type="button" data-i18n-aria="acerca"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Info</span></button>
     </div>
   </header>
 
@@ -72,7 +73,7 @@
     <div class="visor-cab">
       <div class="marca"><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></div>
       <span id="visor-posicion" class="visor-posicion"></span>
-      <button id="visor-mapa" class="boton-mapa" type="button" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg><span data-i18n="ver_mapa"></span></button>
+      <button id="visor-mapa" class="rotulo boton-mapa" type="button" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-mapa"/></svg><span data-i18n="ver_mapa"></span></button>
       <button id="visor-cerrar" class="boton-redondo" type="button" data-i18n-aria="cerrar" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
     </div>
     <div class="visor-foto" id="visor-foto"><div id="visor-imagen"></div></div>
