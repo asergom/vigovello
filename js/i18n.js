@@ -84,7 +84,6 @@
         templo: 'el templo se construyó entre 1932 y 1937, y la postal es posterior',
         coleccion: 'por el tipo de placa y la época de la colección'
       },
-      proponer_fecha: 'Proponer otra fecha', fecha_titulo: '¿De qué año es esta foto?', fecha_anio: 'Año', fecha_comentario: '¿Cómo lo sabes? (opcional)',
       prop_clic: (t) => 'Haz clic en el mapa donde crees que se tomó «' + t + '».',
       prop_marcado: 'Punto marcado. Puedes hacer clic en otro sitio para cambiarlo.',
       prop_comentario: 'Comentario (opcional): ¿qué te hace pensar que es aquí?',
@@ -96,7 +95,7 @@
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
         '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron sus fotos, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>' +
-        '<p>Las fechas con asterisco, como «Cerca de 1910*», no vienen del archivo: las proponemos nosotros comparando la foto con otras que sí tienen fecha. Si sabes el año, usa «Proponer otra fecha».</p>'
+        '<p>Las fechas con asterisco, como «Cerca de 1910*», no vienen del archivo: las proponemos nosotros comparando la foto con otras que sí tienen fecha.</p>'
     },
     gl: {
       ver_todas: 'Ver todas', antes: 'Ata 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
@@ -151,7 +150,6 @@
         templo: 'o templo construíuse entre 1932 e 1937, e a postal é posterior',
         coleccion: 'polo tipo de placa e a época da colección'
       },
-      proponer_fecha: 'Propoñer outra data', fecha_titulo: 'De que ano é esta foto?', fecha_anio: 'Ano', fecha_comentario: 'Como o sabes? (opcional)',
       prop_clic: (t) => 'Fai clic no mapa onde cres que se tomou «' + t + '».',
       prop_marcado: 'Punto marcado. Podes facer clic noutro sitio para cambialo.',
       prop_comentario: 'Comentario (opcional): que che fai pensar que é aquí?',
@@ -163,7 +161,7 @@
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
         '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Se sabes onde se tomaron as súas fotos, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>' +
-        '<p>As datas con asterisco, como «Cerca de 1910*», non veñen do arquivo: propoñémolas nós comparando a foto con outras que si teñen data. Se sabes o ano, usa «Propoñer outra data».</p>'
+        '<p>As datas con asterisco, como «Cerca de 1910*», non veñen do arquivo: propoñémolas nós comparando a foto con outras que si teñen data.</p>'
     },
     en: {
       ver_todas: 'Show all', antes: 'Pre-1900', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
@@ -218,7 +216,6 @@
         templo: 'the church was built between 1932 and 1937, and the postcard is later',
         coleccion: 'based on the type of plate and the period of the collection'
       },
-      proponer_fecha: 'Suggest another date', fecha_titulo: 'What year is this photo from?', fecha_anio: 'Year', fecha_comentario: 'How do you know? (optional)',
       prop_clic: (t) => 'Click on the map where you think “' + t + '” was taken.',
       prop_marcado: 'Point marked. You can click elsewhere to change it.',
       prop_comentario: 'Comment (optional): what makes you think it was here?',
@@ -230,7 +227,7 @@
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
         '<p>Places with their name in italics or a hollow dot do not have a confirmed location. If you know where their photos were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>' +
-        '<p>Dates with an asterisk, such as “Around 1910*”, do not come from the archive: we estimate them by comparing the photo with others that are dated. If you know the year, use “Suggest another date”.</p>'
+        '<p>Dates with an asterisk, such as “Around 1910*”, do not come from the archive: we estimate them by comparing the photo with others that are dated.</p>'
     },
     pt: {
       ver_todas: 'Ver todas', antes: 'Até 1899', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
@@ -285,7 +282,6 @@
         templo: 'o templo foi construído entre 1932 e 1937, e o postal é posterior',
         coleccion: 'pelo tipo de placa e pela época da coleção'
       },
-      proponer_fecha: 'Sugerir outra data', fecha_titulo: 'De que ano é esta foto?', fecha_anio: 'Ano', fecha_comentario: 'Como sabe? (opcional)',
       prop_clic: (t) => 'Clique no mapa onde acha que foi tirada «' + t + '».',
       prop_marcado: 'Ponto marcado. Pode clicar noutro sítio para o alterar.',
       prop_comentario: 'Comentário (opcional): o que o leva a pensar que é aqui?',
@@ -297,7 +293,7 @@
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
         '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Se sabe onde foram tiradas as fotos, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>' +
-        '<p>As datas com asterisco, como «Cerca de 1910*», não vêm do arquivo: somos nós que as propomos, comparando a foto com outras que têm data. Se souber o ano, use «Sugerir outra data».</p>'
+        '<p>As datas com asterisco, como «Cerca de 1910*», não vêm do arquivo: somos nós que as propomos, comparando a foto com outras que têm data.</p>'
     },
     fr: {
       ver_todas: 'Tout voir', antes: 'Avant 1900', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
@@ -352,7 +348,6 @@
         templo: 'l’église a été construite entre 1932 et 1937, et la carte est postérieure',
         coleccion: 'd’après le type de plaque et l’époque de la collection'
       },
-      proponer_fecha: 'Proposer une autre date', fecha_titulo: 'De quelle année date cette photo ?', fecha_anio: 'Année', fecha_comentario: 'Comment le savez-vous ? (facultatif)',
       prop_clic: (t) => 'Cliquez sur la carte là où vous pensez que « ' + t + ' » a été prise.',
       prop_marcado: 'Point placé. Vous pouvez cliquer ailleurs pour le déplacer.',
       prop_comentario: 'Commentaire (facultatif) : qu’est-ce qui vous fait penser que c’est ici ?',
@@ -364,7 +359,7 @@
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
         '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Si vous savez où leurs photos ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>' +
-        '<p>Les dates avec astérisque, comme « Vers 1910* », ne viennent pas des archives : nous les proposons en comparant la photo avec d’autres qui sont datées. Si vous connaissez l’année, utilisez « Proposer une autre date ».</p>'
+        '<p>Les dates avec astérisque, comme « Vers 1910* », ne viennent pas des archives : nous les proposons en comparant la photo avec d’autres qui sont datées.</p>'
     }
   };
 

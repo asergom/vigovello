@@ -716,35 +716,6 @@
     terminarPropuesta();
   }
 
-  // ---------- Propuestas de fecha ----------
-  let fotoFecha = null;
-  $('btn-fecha').addEventListener('click', () => {
-    fotoFecha = fotosVisor[indiceVisor];
-    $('fecha-foto').textContent = txt(fotoFecha).titulo + '. ' + textoFecha(fotoFecha);
-    $('fecha-form').reset();
-    $('fecha').showModal();
-    $('fecha-anio').focus();
-  });
-  $('fecha-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = fotoFecha, a = $('fecha-anio').value;
-    const cuerpo = [
-      '**Foto:** ' + (f.titulo || '') + ' (`' + f.id + '`)',
-      '**Fecha actual:** ' + (f.anio || 'sin fecha') + (f.fecha_estimada ? ' (propuesta por VigoVello)' : f.aproximada ? ' (aproximada)' : ''),
-      '**Fecha propuesta:** ' + a,
-      '',
-      'Foto en VigoVello: ' + location.origin + location.pathname + '#foto=' + encodeURIComponent(f.id),
-      f.url_fuente ? 'Ficha original: ' + f.url_fuente : '',
-      'Idioma del visitante: ' + I.idioma,
-      '',
-      '**Comentario:**',
-      $('fecha-comentario').value.trim() || '(sin comentario)'
-    ].join('\n');
-    window.open(C.repo + '/issues/new?title=' + encodeURIComponent('Fecha: ' + (f.titulo || f.id)) +
-      '&body=' + encodeURIComponent(cuerpo), '_blank', 'noopener');
-    $('fecha').close();
-  });
-
   $('btn-proponer').addEventListener('click', iniciarPropuesta);
   $('propuesta-enviar').addEventListener('click', enviarPropuesta);
   $('propuesta-cancelar').addEventListener('click', terminarPropuesta);

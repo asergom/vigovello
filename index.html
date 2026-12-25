@@ -31,7 +31,6 @@
     <symbol id="i-mas" viewBox="0 0 24 24"><path class="l gr" d="M12 4.5V19.5M4.5 12H19.5"/></symbol>
     <symbol id="i-menos" viewBox="0 0 24 24"><path class="l gr" d="M4.5 12H19.5"/></symbol>
     <symbol id="i-hoy" viewBox="0 0 24 24"><path class="t" d="M3.4 6.2H7L8.6 3.6H15.4L17 6.2H20.6A1.8 1.8 0 0 1 22.4 8V18.6A1.8 1.8 0 0 1 20.6 20.4H3.4A1.8 1.8 0 0 1 1.6 18.6V8A1.8 1.8 0 0 1 3.4 6.2z"/><circle class="h" cx="12" cy="13" r="5.2"/><circle class="s" cx="12" cy="13" r="3.4"/></symbol>
-    <symbol id="i-fecha" viewBox="0 0 24 24"><rect class="l" x="2.6" y="4.6" width="18.8" height="16.4" rx="1.6"/><path class="l" d="M2.6 9.8H21.4M7.6 2.2V6.4M16.4 2.2V6.4"/><circle class="s" cx="12" cy="15.4" r="3"/></symbol>
     <symbol id="i-fuera" viewBox="0 0 24 24"><path class="l" d="M10 4H4V20H20V14M14 3.2H20.8V10M20.4 3.6L11 13"/></symbol>
   </svg>
 
@@ -97,7 +96,6 @@
       <div class="visor-acciones">
         <a id="visor-hoy" class="accion" target="_blank" rel="noopener"><span data-i18n="ver_hoy"></span><svg class="ic" aria-hidden="true"><use href="#i-hoy"/></svg></a>
         <button id="btn-proponer" class="accion" type="button"><span></span><svg class="ic" aria-hidden="true"><use href="#i-lugar"/></svg></button>
-        <button id="btn-fecha" class="accion" type="button"><span data-i18n="proponer_fecha"></span><svg class="ic" aria-hidden="true"><use href="#i-fecha"/></svg></button>
         <a id="visor-origen" class="accion" target="_blank" rel="noopener"><span data-i18n="ver_original"></span><svg class="ic" aria-hidden="true"><use href="#i-fuera"/></svg></a>
       </div>
       <p id="visor-credito" class="credito"></p>
@@ -117,24 +115,6 @@
       <button id="propuesta-enviar" class="boton" type="button" data-i18n="enviar" disabled></button>
     </div>
   </div>
-
-  <!-- Proponer otra fecha -->
-  <dialog id="fecha" class="acerca fecha" aria-labelledby="fecha-titulo">
-    <button class="boton-redondo visor-cerrar" type="button" data-i18n-aria="cerrar" data-cerrar><svg class="ic" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
-    <h2 id="fecha-titulo" data-i18n="fecha_titulo"></h2>
-    <p id="fecha-foto"></p>
-    <form id="fecha-form">
-      <label><span data-i18n="fecha_anio"></span>
-        <input id="fecha-anio" type="number" inputmode="numeric" min="1700" max="1982" required></label>
-      <label><span data-i18n="fecha_comentario"></span>
-        <textarea id="fecha-comentario" rows="3"></textarea></label>
-      <p class="nota" data-i18n="prop_nota"></p>
-      <div class="propuesta-botones">
-        <button class="boton boton-claro" type="button" data-i18n="cancelar" data-cerrar></button>
-        <button class="boton" type="submit" data-i18n="enviar"></button>
-      </div>
-    </form>
-  </dialog>
 
   <!-- Buscador de lugares y fotos -->
   <dialog id="buscador" class="buscador" data-i18n-aria="buscar">
