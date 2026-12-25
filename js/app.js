@@ -113,7 +113,7 @@
   try {
     mapa = new maplibregl.Map({
       container: 'mapa',
-      style: { version: 8, sources: {}, layers: [{ id: 'fondo', type: 'background', paint: { 'background-color': '#b7d5de' } }] },
+      style: { version: 8, sources: {}, layers: [{ id: 'fondo', type: 'background', paint: { 'background-color': '#b9d8de' } }] },
       center: [C.centro[1], C.centro[0]],
       zoom: C.zoom - 1,              // MapLibre cuenta un nivel menos que Leaflet
       minZoom: C.zoomMin - 2, maxZoom: C.zoomMax - 1,
@@ -175,6 +175,7 @@
       fotos = (datos.fotos || datos).filter((f) => typeof f.lat === 'number' && typeof f.lng === 'number');
       pintar();
       leerEnlace();
+      if (!lugarAbierto && !$('visor').open) pasear();
     })
     .catch((e) => {
       $('contador').textContent = t('error_carga');
@@ -188,7 +189,15 @@
     const claves = ['antes'];
     const ultima = Math.max(1900, ...Object.keys(n).map(Number).filter(Boolean));
     for (let d = 1900; d <= ultima; d += 10) claves.push(String(d));
-    const max = Math.max(1, ...claves.map((k) => n[k] || 0));
+
+    // Diez rayas por década, una por año (hasta 1899, una cada cinco años)
+    const porAnio = {};
+    fotos.forEach((f) => { if (f.anio) { const a = f.anio < 1900 ? 'v' + Math.min(9, Math.max(0, Math.floor((f.anio - 1850) / 5))) : f.anio; porAnio[a] = (porAnio[a] || 0) + 1; } });
+    const tope = Math.sqrt(Math.max(1, ...Object.values(porAnio)));
+    const rayas = (k) => Array.from({ length: 10 }, (_, i) => {
+      const c = porAnio[k === 'antes' ? 'v' + i : +k + i] || 0;
+      return '<u style="--h:' + (Math.sqrt(c) / tope).toFixed(3) + '"></u>';
+    }).join('');
 
     const caja = $('barras');
     const foco = caja.contains(document.activeElement) ? document.activeElement.dataset.epoca : null;
@@ -200,10 +209,9 @@
       b.type = 'button';
       b.className = 'barra';
       b.dataset.epoca = k;
-      b.style.setProperty('--h', total / max);
       b.setAttribute('aria-pressed', String(epoca === k));
       b.setAttribute('aria-label', (k === 'antes' ? t('antes_de') : t('decada', k)) + ': ' + I.plural(total, 'foto', 'fotos'));
-      b.innerHTML = '<b>' + total + '</b><i></i><span>' + (k === 'antes' ? escapar(t('antes')) : k) + '</span>';
+      b.innerHTML = '<i>' + rayas(k) + '</i><span>' + (k === 'antes' ? escapar(t('antes')) : k) + '</span>';
       b.addEventListener('click', () => elegirEpoca(epoca === k ? '' : k));
       caja.appendChild(b);
       if (foco === k) b.focus();
@@ -270,8 +278,8 @@
       const monton = l.nombre === SIN_UBICAR;
       if (monton) { el.classList.replace('pin-punto', 'pin-monton'); }
       el.title = nombre;
-      el.innerHTML = '<span class="pin-foto"></span><span class="pin-nombre">' + escapar(nombre) + '</span>';
-      if (n > 1) el.firstChild.innerHTML = '<span class="pin-num">' + n + '</span>';
+      el.innerHTML = '<span class="pin-foto"></span><span class="pin-nombre">' + escapar(nombre) + (n > 1 ? ' <span class="pin-num">' + n + '</span>' : '') + '</span>';
+      if (n >= 30) el.classList.add('pin-mayor');
       el.addEventListener('click', (e) => { e.stopPropagation(); if (!propuesta) abrirLugar(k); });
       const marcador = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat([l.lng, l.lat]).addTo(mapa);
       el.setAttribute('aria-label', nombre + ', ' + I.plural(n, 'foto', 'fotos') + (l.sinConfirmar ? ', ' + t('ub_sin_corta') : ''));
@@ -287,7 +295,7 @@
   // Tienen preferencia los lugares confirmados con más fotos.
   function repartir() {
     if (!pines.length) return;
-    const medio = ancho.matches ? 42 : 34;
+    const media = ancho.matches ? 48 : 38;   // mitad del ancho de una foto (--pin en web.css)
     const escala = 512 * Math.pow(2, mapa.getZoom());
     const puestos = [];
     const libre = (a) => puestos.every((b) =>
@@ -296,10 +304,13 @@
       (b.k === lugarAbierto) - (a.k === lugarAbierto) || a.l.sinConfirmar - b.l.sinConfirmar || b.l.fotos.length - a.l.fotos.length);
     orden.forEach((p) => {
       const m = maplibregl.MercatorCoordinate.fromLngLat([p.l.lng, p.l.lat]);
-      const caja = { x: m.x * escala, y: m.y * escala, lado: medio + 9, arriba: medio + 4, abajo: medio + 38 };
+      const medio = media * (p.l.fotos.length >= 30 ? 1.4 : 1);
+      const caja = { x: m.x * escala, y: m.y * escala, lado: medio + 9, arriba: medio * .67 + 22, abajo: medio * .67 + 26 };
       if (p.monton) { puestos.push(Object.assign(caja, { lado: 34, arriba: 24, abajo: 58 })); return; }
       const cabe = !p.sinFoto && libre(caja);
       if (cabe) puestos.push(caja);
+      // Un punto que quedaría debajo de una foto o de su nombre se guarda hasta acercar el mapa
+      p.el.style.visibility = cabe || puestos.every((b) => Math.abs(caja.x - b.x) > b.lado + 6 || caja.y < b.y - b.arriba - 6 || caja.y > b.y + b.abajo + 10) ? '' : 'hidden';
       if (cabe === p.grande) return;
       p.grande = cabe;
       p.el.classList.toggle('pin-punto', !cabe);
@@ -342,6 +353,7 @@
       ul.appendChild(li);
     });
 
+    VVColor.de(l.fotos.find((f) => C.portadas.includes(f.id)) || l.fotos[0]).then((c) => { if (lugarAbierto === k) VVColor.poner($('panel'), c); });
     $('panel').inert = false;
     $('panel').scrollTop = 0;
     document.body.classList.add('con-panel');
@@ -391,11 +403,78 @@
   })();
 
   // ---------- Visor ----------
-  function abrirVisor(lista, i) {
+  let paseando = false;     // el visor abierto como portada, de lugar en lugar
+  function abrirVisor(lista, i, paseo) {
+    paseando = !!paseo;
+    $('visor').classList.toggle('paseo', paseando);
+    $('visor-foto').classList.toggle('llena', paseando);
     fotosVisor = lista;
     indiceVisor = i;
     if (!$('visor').open) $('visor').showModal();
+    $('visor-titulo').focus({ preventScroll: true });
     mostrarFoto();
+  }
+
+  // El paseo: una foto por lugar, y cada vez el lugar más cercano que falte por ver.
+  // Quedan fuera las que no se pueden recortar por su licencia (sin obras derivadas), las de lugar sin confirmar
+  // y los recortes de revista de fotos/, que son pequeños y se ven mal en grande.
+  let paseo = [];
+  function prepararPaseo() {
+    const dibujo = (f) => /\((grabado|pintura|ilustración|escultura)/i.test(f.titulo || '');
+    const valor = (f) => (f.anio ? 2 : 0) + (C.portadas.includes(f.id) ? 1 : 0);   // mejor si se sabe el año
+    const grupos = new Map();
+    fotos.forEach((f) => {
+      if (!f.imagen || sinConfirmar(f) || dibujo(f) || /ND/.test(f.licencia || '') || /^ia-/.test(f.id)) return;
+      const k = clave(f.lat, f.lng), ya = grupos.get(k);
+      if (!ya || valor(f) > valor(ya)) grupos.set(k, f);
+    });
+    const quedan = [...grupos.values()];
+    const primera = quedan.findIndex((f) => f.id === C.paseoInicio);
+    let f = quedan.splice(Math.max(0, primera), 1)[0];
+    paseo = [];
+    while (f) {
+      paseo.push(f);
+      let mejor = -1, d = Infinity;
+      quedan.forEach((x, i) => { const e = (x.lat - f.lat) ** 2 + ((x.lng - f.lng) * .74) ** 2; if (e < d) { d = e; mejor = i; } });
+      f = mejor < 0 ? null : quedan.splice(mejor, 1)[0];
+    }
+  }
+  function pasear() {
+    if (!paseo.length) prepararPaseo();
+    if (paseo.length) abrirVisor(paseo, Math.max(0, paseo.indexOf(ultimaPaseo)), true);
+  }
+  let ultimaPaseo = null;
+  $('btn-pasear').addEventListener('click', () => { cerrarPanel(); pasear(); });
+  // Al salir del paseo, el mapa se queda en el lugar de la última foto
+  $('visor-mapa').addEventListener('click', () => {
+    const f = fotosVisor[indiceVisor];
+    if (paseando && f && mapa) mapa.jumpTo({ center: [f.lng, f.lat], zoom: Math.max(mapa.getZoom(), 14) });
+  });
+  const precargar = (f) => { if (f && paseando && f.imagen) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.src = f.imagen; } };
+
+  // Todas las fotos, año a año, con el de esta foto marcado
+  const ANIO0 = 1860, ANIO1 = 1983;
+  function pintarRegla(f) {
+    const n = {};
+    fotos.forEach((x) => { if (x.anio) n[x.anio] = (n[x.anio] || 0) + 1; });
+    const max = Math.sqrt(Math.max(1, ...Object.values(n)));
+    let s = '';
+    for (let y = ANIO0; y < ANIO1; y++) {
+      const mio = f.anio === y;
+      const h = mio ? 40 : Math.max(2, Math.sqrt(n[y] || 0) / max * 34);
+      s += '<rect x="' + ((y - ANIO0) / (ANIO1 - ANIO0) * 342).toFixed(1) + '" y="' + (40 - h).toFixed(1) + '" width="' + (mio ? 2.6 : 1.5) + '" height="' + h.toFixed(1) + '"' + (mio ? ' class="mio"' : '') + '/>';
+    }
+    $('visor-regla').innerHTML = s;
+  }
+
+  // Dónde está el lugar en la costa (img/ria.png: centro y zoom fijos)
+  function pintarRia(f) {
+    const m = maplibregl.MercatorCoordinate, esc = 512 * Math.pow(2, 11.9);
+    const c = m.fromLngLat([-8.727, 42.237]), p = m.fromLngLat([f.lng, f.lat]);
+    const x = 171 + (p.x - c.x) * esc, y = 60 + (p.y - c.y) * esc;
+    const cabe = x > 4 && x < 338 && y > 4 && y < 116;
+    $('visor-ria').classList.toggle('fuera', !cabe);
+    $('visor-ria').firstChild.style.cssText = 'left:' + x / 3.42 + '%;top:' + y / 1.2 + '%';
   }
 
   function mostrarFoto() {
@@ -405,18 +484,18 @@
     ponerImagen($('visor-imagen'), f, true);
     $('visor').scrollTop = 0;
     $('visor-anio').textContent = textoFecha(f);
+    $('visor-anio').classList.toggle('larga', textoFecha(f).length > 4);
     $('visor-titulo').textContent = x.titulo;
     $('visor-desc').textContent = x.descripcion;
     $('visor-desc').hidden = !x.descripcion;
 
     const aviso = f.ubicacion === 'sin_confirmar' ? t('ub_sin_confirmar') : f.ubicacion === 'aproximada' ? t('ub_aproximada') : '';
-    $('visor-lugar').innerHTML = [f.lugar ? '<strong>' + escapar(I.lugar(f.lugar)) + '</strong>' : '', escapar(aviso)].filter(Boolean).join('<br>');
+    $('visor-lugar').innerHTML = [f.lugar && I.lugar(f.lugar) !== x.titulo ? '<strong>' + escapar(I.lugar(f.lugar)) + '</strong>' : '', escapar(aviso)].filter(Boolean).join('<br>');
     // Google Street View en ese punto. Solo si el lugar se conoce, aunque sea aproximado.
     $('visor-hoy').hidden = sinConfirmar(f);
     $('visor-hoy').href = 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=' + f.lat + ',' + f.lng;
 
-    $('btn-proponer').classList.toggle('boton-claro', !sinConfirmar(f));
-    $('btn-proponer').textContent = sinConfirmar(f) ? t('proponer') : t('proponer_otra');
+    $('btn-proponer').firstChild.textContent = sinConfirmar(f) ? t('proponer') : t('proponer_otra');
 
     const partes = [escapar(f.autor || t('autor_desconocido'))];
     if (f.fuente) partes.push(f.url_fuente
@@ -429,26 +508,38 @@
     $('visor-origen').hidden = !origen;
     if (origen) $('visor-origen').href = origen;
 
+    pintarRegla(f);
+    pintarRia(f);
+    VVColor.de(f).then((c) => { if (fotosVisor[indiceVisor] === f) VVColor.poner($('visor'), c); });
+    precargar(fotosVisor[(indiceVisor + 1) % fotosVisor.length]);
+
     const varias = fotosVisor.length > 1;
     document.querySelector('.visor-ant').hidden = !varias;
     document.querySelector('.visor-sig').hidden = !varias;
-    $('visor-posicion').hidden = !varias;
+    $('visor-posicion').hidden = !varias || paseando;
     $('visor-posicion').textContent = (indiceVisor + 1) + ' ' + t('de') + ' ' + fotosVisor.length;
-    if (f.id) enlace('foto=' + encodeURIComponent(f.id));
+    if (f.id && !paseando) enlace('foto=' + encodeURIComponent(f.id));
   }
 
   function moverVisor(d) {
     if (fotosVisor.length < 2) return;
     indiceVisor = (indiceVisor + d + fotosVisor.length) % fotosVisor.length;
+    $('visor-foto').classList.toggle('llena', paseando);
     mostrarFoto();
   }
   document.querySelector('.visor-ant').addEventListener('click', () => moverVisor(-1));
   document.querySelector('.visor-sig').addEventListener('click', () => moverVisor(1));
-  $('visor').addEventListener('close', () => enlace(lugarAbierto ? 'lugar=' + lugarAbierto : ''));
+  $('visor').addEventListener('close', () => {
+    if (paseando) { ultimaPaseo = fotosVisor[indiceVisor]; paseando = false; }
+    enlace(lugarAbierto ? 'lugar=' + lugarAbierto : '');
+  });
   $('visor').addEventListener('keydown', (e) => {
     if (e.key === 'ArrowLeft') moverVisor(-1);
     if (e.key === 'ArrowRight') moverVisor(1);
   });
+
+  // Tocar la foto la enseña entera o a toda la pantalla
+  $('visor-imagen').addEventListener('click', () => $('visor-foto').classList.toggle('llena'));
 
   // Deslizar con el dedo sobre la foto para pasar a otra
   (function () {

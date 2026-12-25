@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#b7d5de">
+  <meta name="theme-color" content="#b9d8de">
   <title>VigoVello</title>
   <meta name="description" content="">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;700&family=Sofia+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
   <link rel="stylesheet" href="css/web.css">
   <link rel="icon" href="img/logo-vv.svg" type="image/svg+xml">
@@ -19,17 +19,12 @@
   <main id="mapa" data-i18n-aria="mapa_aria"></main>
 
   <header class="cabecera">
-    <div class="marca">
-      <img src="img/logo-vv.svg" alt="" width="36" height="36">
-      <div>
-        <h1><img src="img/logo-nombre.svg" alt="VigoVello" width="120" height="29"></h1>
-        <p data-i18n="subtitulo"></p>
-      </div>
-    </div>
+    <div class="marca"><h1><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></h1></div>
     <div class="ajustes">
+      <button id="btn-pasear" class="boton-pasear" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 4.500h15v11h-15zM2.500 13l4-4 3.500 3.500 2.500-2.500 5 5"/></svg><span data-i18n="pasear"></span></button>
       <button id="btn-buscar" class="boton-redondo" type="button" data-i18n-aria="buscar"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.2"/><path d="M12.6 12.6L17 17"/></svg></button>
       <label class="idioma"><span class="oculto" data-i18n="idioma"></span><select id="sel-idioma"></select></label>
-      <button id="btn-acerca" class="boton-redondo" type="button" data-i18n-aria="acerca"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 9v5.5M10 5.6v.1"/></svg></button>
+      <button id="btn-acerca" class="boton-redondo" type="button" data-i18n-aria="acerca"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 9.3v4.2M10 6.6v.1"/></svg></button>
     </div>
   </header>
 
@@ -55,23 +50,34 @@
     <ul id="panel-galeria" class="galeria"></ul>
   </aside>
 
-  <!-- Una foto -->
+  <!-- Una foto. También es la portada: un paseo de lugar en lugar -->
   <dialog id="visor" class="visor" aria-labelledby="visor-titulo">
-    <div class="visor-foto" id="visor-foto">
-      <div id="visor-imagen"></div>
-      <button class="boton-redondo visor-ant" type="button" data-i18n-aria="anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4L6.5 10l6 6"/></svg></button>
-      <button class="boton-redondo visor-sig" type="button" data-i18n-aria="siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
-      <button class="boton-redondo visor-cerrar" type="button" data-i18n-aria="cerrar" data-cerrar><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    <div class="visor-cab">
+      <div class="marca"><img src="img/logo-nombre.svg" alt="VigoVello" width="164" height="36"></div>
+      <span id="visor-posicion" class="visor-posicion"></span>
+      <button id="visor-mapa" class="boton-mapa" type="button" data-cerrar><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 5.500l5-2 5 2 5-2v11l-5 2-5-2-5 2zM7.500 3.500v11M12.500 5.500v11"/></svg><span data-i18n="ver_mapa"></span></button>
+      <button id="visor-cerrar" class="boton-redondo" type="button" data-i18n-aria="cerrar" data-cerrar><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
     </div>
+    <div class="visor-foto" id="visor-foto"><div id="visor-imagen"></div></div>
     <div class="visor-ficha">
-      <p class="visor-anio"><span id="visor-anio"></span><span id="visor-posicion" class="visor-posicion"></span></p>
-      <h2 id="visor-titulo"></h2>
+      <div class="visor-grande">
+        <div>
+          <p id="visor-anio" class="visor-anio"></p>
+          <h2 id="visor-titulo" tabindex="-1"></h2>
+          <p id="visor-lugar" class="visor-lugar"></p>
+        </div>
+        <div class="visor-flechas">
+          <button class="boton-redondo visor-ant" type="button" data-i18n-aria="anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.500 4L6.500 10l6 6"/></svg></button>
+          <button class="boton-redondo visor-sig" type="button" data-i18n-aria="siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.500 4l6 6-6 6"/></svg></button>
+        </div>
+      </div>
       <p id="visor-desc"></p>
-      <p id="visor-lugar" class="visor-lugar"></p>
+      <div id="visor-ria" class="visor-ria" aria-hidden="true"><i></i></div>
+      <svg id="visor-regla" class="visor-regla" viewBox="0 0 342 40" preserveAspectRatio="none" aria-hidden="true"></svg>
       <div class="visor-acciones">
-        <button id="btn-proponer" class="boton" type="button"></button>
-        <a id="visor-hoy" class="boton boton-claro" target="_blank" rel="noopener" data-i18n="ver_hoy"></a>
-        <a id="visor-origen" class="boton boton-claro" target="_blank" rel="noopener" data-i18n="ver_original"></a>
+        <a id="visor-hoy" class="accion" target="_blank" rel="noopener"><span data-i18n="ver_hoy"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14l8-8M7.500 6H14v6.500"/></svg></a>
+        <button id="btn-proponer" class="accion" type="button"><span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.500 4l6 6-6 6"/></svg></button>
+        <a id="visor-origen" class="accion" target="_blank" rel="noopener"><span data-i18n="ver_original"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14l8-8M7.500 6H14v6.500"/></svg></a>
       </div>
       <p id="visor-credito" class="credito"></p>
     </div>
@@ -112,6 +118,7 @@
   <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
+  <script src="js/color.js"></script>
   <script src="js/mapa.js"></script>
   <script src="js/app.js"></script>
 </body>

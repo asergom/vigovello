@@ -34,7 +34,7 @@
     es: {
       ver_todas: 'Ver todas', antes: 'Hasta 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'Tu navegador no puede mostrar el mapa.',
       buscar: 'Buscar', buscar_pista: 'Calle, lugar o foto', sin_resultados: (q) => 'No hay nada con «' + q + '»',
-      grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver cómo está hoy',
+      ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver cómo está hoy',
       cerca: 'Cerca de mí', cerca_error: 'No se pudo saber dónde estás. Revisa el permiso de ubicación del navegador.',
       cerca_lejos: 'Estás lejos de Vigo: aquí solo hay fotos de la ciudad y la ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · El Vigo de antes en el mapa',
@@ -69,12 +69,12 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto del mapa es un lugar: púlsala para ver las imágenes tomadas allí.</p>' +
         '<p>VigoVello es un visor: carga las imágenes desde la web donde están alojadas y solo guarda copia de alguna que ya es de dominio público. Junto a cada foto se indican su procedencia, su autor (si se conoce) y su licencia. Solo se usan imágenes de dominio público o con una licencia que permite mostrarlas en una web sin ánimo de lucro.</p>' +
-        '<p>Las fotos con el borde discontinuo no tienen una ubicación confirmada. Si sabes dónde se tomaron, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
+        '<p>Los lugares con el nombre en cursiva o con un punto hueco no tienen una ubicación confirmada. Si sabes dónde se tomaron sus fotos, usa «Proponer ubicación» en la foto. También puedes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar en el proyecto</a>.</p>'
     },
     gl: {
       ver_todas: 'Ver todas', antes: 'Ata 1899', antes_de: 'Antes de 1900', en_lugares: 'en', de: 'de', sin_mapa: 'O teu navegador non pode mostrar o mapa.',
       buscar: 'Buscar', buscar_pista: 'Rúa, lugar ou foto', sin_resultados: (q) => 'Non hai nada con «' + q + '»',
-      grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoxe',
+      ver_mapa: 'Mapa', pasear: 'Pasear', grupo_lugares: 'Lugares', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoxe',
       cerca: 'Preto de min', cerca_error: 'Non se puido saber onde estás. Revisa o permiso de localización do navegador.',
       cerca_lejos: 'Estás lonxe de Vigo: aquí só hai fotos da cidade e da ría.', cerca_aqui: 'Estás aquí',
       titulo_pagina: 'VigoVello · O Vigo de antes no mapa',
@@ -109,12 +109,12 @@
       acerca_html:
         '<p>Un mapa de fotografías históricas de Vigo, inspirado en <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é un lugar: prémea para ver as imaxes tomadas alí.</p>' +
         '<p>VigoVello é un visor: carga as imaxes dende a web onde están aloxadas e só garda copia dalgunha que xa é de dominio público. Xunto a cada foto indícanse a súa procedencia, o seu autor (se se coñece) e a súa licenza. Só se usan imaxes de dominio público ou cunha licenza que permite amosalas nunha web sen ánimo de lucro.</p>' +
-        '<p>As fotos co bordo descontinuo non teñen unha localización confirmada. Se sabes onde se tomaron, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
+        '<p>Os lugares co nome en cursiva ou cun punto oco non teñen unha localización confirmada. Se sabes onde se tomaron as súas fotos, usa «Propoñer localización» na foto. Tamén podes <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no proxecto</a>.</p>'
     },
     en: {
       ver_todas: 'Show all', antes: 'Pre-1900', antes_de: 'Before 1900', en_lugares: 'in', de: 'of', sin_mapa: 'Your browser cannot display the map.',
       buscar: 'Search', buscar_pista: 'Street, place or photo', sin_resultados: (q) => 'Nothing found for “' + q + '”',
-      grupo_lugares: 'Places', grupo_fotos: 'Photos', ver_hoy: 'See it today',
+      grupo_lugares: 'Places', grupo_fotos: 'Photos', ver_mapa: 'Map', pasear: 'Stroll', ver_hoy: 'See it today',
       cerca: 'Near me', cerca_error: 'Your location could not be found. Check the browser’s location permission.',
       cerca_lejos: 'You are far from Vigo: there are only photos of the city and the ria here.', cerca_aqui: 'You are here',
       titulo_pagina: 'VigoVello · Old Vigo on the map',
@@ -149,12 +149,12 @@
       acerca_html:
         '<p>A map of historical photographs of Vigo, inspired by <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Each photo on the map is a place: click it to see the images taken there.</p>' +
         '<p>VigoVello is a viewer: it loads images from the websites that host them and only keeps a copy of a few that are already in the public domain. Each photo is shown with its source, its author (if known) and its licence. Only images in the public domain, or whose licence allows them to be shown on a non-profit website, are used.</p>' +
-        '<p>Photos with a dashed border do not have a confirmed location. If you know where they were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
+        '<p>Places with their name in italics or a hollow dot do not have a confirmed location. If you know where their photos were taken, use “Suggest a location” on the photo. You can also <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribute to the project</a>.</p>'
     },
     pt: {
       ver_todas: 'Ver todas', antes: 'Até 1899', antes_de: 'Antes de 1900', en_lugares: 'em', de: 'de', sin_mapa: 'O seu navegador não consegue mostrar o mapa.',
       buscar: 'Procurar', buscar_pista: 'Rua, local ou foto', sin_resultados: (q) => 'Não há nada com «' + q + '»',
-      grupo_lugares: 'Locais', grupo_fotos: 'Fotos', ver_hoy: 'Ver como está hoje',
+      grupo_lugares: 'Locais', grupo_fotos: 'Fotos', ver_mapa: 'Mapa', pasear: 'Passear', ver_hoy: 'Ver como está hoje',
       cerca: 'Perto de mim', cerca_error: 'Não foi possível saber onde está. Verifique a permissão de localização do navegador.',
       cerca_lejos: 'Está longe de Vigo: aqui só há fotos da cidade e da ria.', cerca_aqui: 'Está aqui',
       titulo_pagina: 'VigoVello · A Vigo de antigamente no mapa',
@@ -189,12 +189,12 @@
       acerca_html:
         '<p>Um mapa de fotografias históricas de Vigo, inspirado no <a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Cada foto do mapa é um local: clique nela para ver as imagens tiradas ali.</p>' +
         '<p>O VigoVello é um visualizador: carrega as imagens a partir dos sites onde estão alojadas e só guarda cópia de algumas que já são de domínio público. Junto a cada foto indicam-se a sua origem, o seu autor (se for conhecido) e a sua licença. Só se usam imagens de domínio público ou com uma licença que permite mostrá-las num site sem fins lucrativos.</p>' +
-        '<p>As fotos com a margem tracejada não têm localização confirmada. Se sabe onde foram tiradas, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
+        '<p>Os lugares com o nome em itálico ou com um ponto oco não têm localização confirmada. Se sabe onde foram tiradas as fotos, use «Sugerir localização» na foto. Também pode <a id="enlace-repo" href="#" target="_blank" rel="noopener">colaborar no projeto</a>.</p>'
     },
     fr: {
       ver_todas: 'Tout voir', antes: 'Avant 1900', antes_de: 'Avant 1900', en_lugares: 'dans', de: 'sur', sin_mapa: 'Votre navigateur ne peut pas afficher la carte.',
       buscar: 'Rechercher', buscar_pista: 'Rue, lieu ou photo', sin_resultados: (q) => 'Aucun résultat pour « ' + q + ' »',
-      grupo_lugares: 'Lieux', grupo_fotos: 'Photos', ver_hoy: 'Voir aujourd’hui',
+      grupo_lugares: 'Lieux', grupo_fotos: 'Photos', ver_mapa: 'Carte', pasear: 'Se promener', ver_hoy: 'Voir aujourd’hui',
       cerca: 'Près de moi', cerca_error: 'Impossible de savoir où vous êtes. Vérifiez l’autorisation de localisation du navigateur.',
       cerca_lejos: 'Vous êtes loin de Vigo : il n’y a ici que des photos de la ville et de la ria.', cerca_aqui: 'Vous êtes ici',
       titulo_pagina: 'VigoVello · Le Vigo d’autrefois sur la carte',
@@ -229,7 +229,7 @@
       acerca_html:
         '<p>Une carte de photographies historiques de Vigo, inspirée d’<a href="https://www.oldnyc.org" target="_blank" rel="noopener">OldNYC</a>. Chaque photo de la carte est un lieu : cliquez dessus pour voir les images prises à cet endroit.</p>' +
         '<p>VigoVello est une visionneuse : elle charge les images depuis les sites qui les hébergent et ne garde une copie que de quelques-unes, déjà dans le domaine public. À côté de chaque photo figurent sa provenance, son auteur (s’il est connu) et sa licence. Seules sont utilisées des images du domaine public ou dont la licence permet de les montrer sur un site à but non lucratif.</p>' +
-        '<p>Les photos au bord en pointillés n’ont pas d’emplacement confirmé. Si vous savez où elles ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
+        '<p>Les lieux dont le nom est en italique ou marqués d’un point creux n’ont pas d’emplacement confirmé. Si vous savez où leurs photos ont été prises, utilisez « Proposer un emplacement » sur la photo. Vous pouvez aussi <a id="enlace-repo" href="#" target="_blank" rel="noopener">contribuer au projet</a>.</p>'
     }
   };
 

@@ -17,6 +17,8 @@ window.CONFIG = {
 
   // Foto que representa a cada lugar en el mapa (id en data/fotos.json).
   // Si un lugar no tiene ninguna aquí, se usa su fotografía más antigua.
+  // Primera foto que se ve al entrar en la web
+  paseoInicio: 'europeana-s-lod-oai-galiciana-bibliotecadegalicia-xunta-es-581358-ent0', // Xardíns de Elduayen, 1970
   portadas: [
     'europeana-s-lod-oai-galiciana-bibliotecadegalicia-xunta-es-579703-ent0', // Ría de Vigo
     'europeana-s-lod-oai-galiciana-bibliotecadegalicia-xunta-es-577607-ent0', // O Berbés

@@ -1,39 +1,36 @@
-// Mapa base: OpenFreeMap (datos de OpenStreetMap) con los colores pastel de VigoVello.
+// Mapa base: OpenFreeMap (datos de OpenStreetMap) dibujado solo con mar, tierra y calles finas.
 // Sale del estilo «positron», el mismo que usan las otras webs, y solo se cambian colores y nombres.
 window.VVMapa = (function () {
   'use strict';
+  const MAR = '#b9d8de', TIERRA = '#f6f6f3', VERDE = '#ebeee6', CALLE = '#dfe1dc', LETRA = '#5b6f75';
   const COLORES = {
-    background: ['background-color', '#f3f5ee'],
-    water: ['fill-color', '#b7d5de'],
-    waterway: ['line-color', '#b7d5de'],
-    park: ['fill-color', '#d6e6d0'],
-    landcover_wood: ['fill-color', '#d6e6d0'],
-    landuse_residential: ['fill-color', '#f3f0e6'],
-    building: ['fill-color', '#e9e5d9'],
-    road_area_pier: ['fill-color', '#f3f5ee'],
-    road_pier: ['line-color', '#f3f5ee'],
-    highway_path: ['line-color', '#e6e6dc'],
-    highway_minor: ['line-color', '#ffffff'],
-    highway_major_casing: ['line-color', '#dcdccf'],
-    highway_motorway_casing: ['line-color', '#dcdccf'],
-    tunnel_motorway_casing: ['line-color', '#dcdccf'],
-    tunnel_motorway_inner: ['line-color', '#f3f0e6'],
-    'highway-name-minor': ['text-color', '#72808a'],
-    'highway-name-major': ['text-color', '#5d6f78'],
-    label_other: ['text-color', '#8a9a9c'],
-    water_name_point_label: ['text-color', '#3f7485'],
-    water_name_line_label: ['text-color', '#3f7485']
+    background: ['background-color', TIERRA],
+    water: ['fill-color', MAR],
+    waterway: ['line-color', MAR],
+    park: ['fill-color', VERDE],
+    landcover_wood: ['fill-color', VERDE],
+    landuse_residential: ['fill-color', TIERRA],
+    building: ['fill-color', '#eeefeb'],
+    road_area_pier: ['fill-color', TIERRA],
+    road_pier: ['line-color', TIERRA],
+    highway_path: ['line-color', '#e9ebe6'],
+    highway_minor: ['line-color', CALLE],
+    'highway-name-minor': ['text-color', LETRA],
+    'highway-name-major': ['text-color', LETRA],
+    label_other: ['text-color', LETRA]
   };
-  const FUERA = /shield|boundary|airport|label_country|label_state/;
+  const FUERA = /shield|boundary|airport|label_country|label_state|label_city|label_town|water_name|casing|railway|aeroway/;
 
+  // De lejos, solo mar, tierra y calles finas; los nombres de las calles salen al acercarse
   function estilo(base, idioma) {
     base.layers = base.layers.filter((l) => !FUERA.test(l.id));
     base.layers.forEach((l) => {
-      if (l.id === 'label_city' || l.id === 'label_town') l.maxzoom = 12;   // de cerca, los nombres los ponen los lugares de las fotos
+      if (l.type === 'symbol') l.minzoom = Math.max(l.minzoom || 0, 15);
+      if (l.id === 'building') { l.minzoom = 15; l.paint = Object.assign({}, l.paint, { 'fill-outline-color': '#e2e4de' }); }
       if (l.id === 'label_other') { l.layout['text-transform'] = 'none'; l.layout['text-letter-spacing'] = 0; }
       const c = COLORES[l.id];
       if (c) l.paint = Object.assign({}, l.paint, { [c[0]]: c[1] });
-      if (l.id === 'building') l.paint['fill-outline-color'] = '#dcd7c8';
+      else if (/^(highway|tunnel|road)/.test(l.id) && l.type === 'line') l.paint = Object.assign({}, l.paint, { 'line-color': CALLE });
       if (l.type === 'symbol' && l.layout && l.layout['text-field']) l.layout['text-field'] = nombre(idioma);
     });
     return base;
