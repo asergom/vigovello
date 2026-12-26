@@ -61,7 +61,9 @@ Lo vigente no se cambia sin preguntar. Una decisión que se deshace se marca com
 | 25/12/2026 | Publicar también las 66 imágenes de la búsqueda en paralelo, incluidas las 42 sin firma de la *Revista del Centro Gallego* de Montevideo (1917-1927): «las metemos. Si alguien se queja, ya las quitaremos». Se guarda copia de las 58 que vienen de Internet Archive. | Vigente |
 | 25/12/2026 | Postales municipales del Concello de Vigo: se aceptan sus condiciones (uso sin fines comerciales) para preparar las libres por antigüedad, enlazadas y citando al Concello. Se publican solo después de ver la muestra. | Vigente |
 | 25/12/2026 | Publicar las 316 postales antiguas del Concello de Vigo, vistas en la muestra, enlazadas desde su web y citándolo. | Vigente |
-| 25/12/2026 | «Termina con esto y para ya»: no se buscan más fotos hasta que el usuario lo pida. | Vigente |
+| 25/12/2026 | «Termina con esto y para ya»: no se buscan más fotos hasta que el usuario lo pida. | Cumplida: el 26/12/2026 pide seguir, por hitos |
 | 25/12/2026 | La portada enseña el mapa de verdad debajo de la foto (a su lado, en ordenador), con un botón que dice cuántas fotos hay en él, para que se note que la web es un mapa. Las flechas van siempre en el mismo sitio, sea cual sea el largo del título. | Vigente |
 | 25/12/2026 | La web se muda a Cloudflare, https://vigovello.pages.dev, para compartirla sin que aparezca el usuario de GitHub. Se quita de «Acerca de» el enlace para colaborar, que llevaba a GitHub, y las copias de `fotos/` se enlazan con ruta relativa. En la web no va ninguna dirección ni nombre del usuario. | Vigente |
 | 26/12/2026 | Al instalar la web en el móvil se llama solo «VigoVello», con las gaviotas sobre el sol, que llena todo el icono, y se abre a pantalla completa (`img/app.webmanifest`). | Vigente |
+| 26/12/2026 | Se vuelven a buscar fotos, pero a partir de la historia de Vigo: primero los hitos y sitios imprescindibles que no tienen foto, en vez de repasar archivos a ciegas. | Vigente |
+| 26/12/2026 | Publicar solo las 9 postales antiguas del Concello encontradas por hitos; las 7 más modernas esperan. | Vigente |

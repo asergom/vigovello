@@ -56430,6 +56430,381 @@
      "descripcion": "Carte postale éditée par Thomas, Barcelona, antérieure à 1910. On y lit : « Vigo. Darsena del Berbés »."
     }
    }
+  },
+  {
+   "id": "concello-004_p44-012",
+   "titulo": "Emigrantes esperando el embarque",
+   "lugar": "Puerto de Vigo",
+   "anio": 1920,
+   "aproximada": true,
+   "fecha_estimada": "aspecto",
+   "descripcion": "Postal. En ella se lee: «50 Vigo – Emigrantes esperando el embarque».",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P44-012_A-1200x778.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P44-012_A-400x259.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P44-012_A-1536x996.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/004_p44-012/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Emigrantes esperando el embarque",
+     "descripcion": "Postal. En ella se lee: «50 Vigo – Emigrantes esperando el embarque»."
+    },
+    "gl": {
+     "titulo": "Emigrantes agardando o embarque",
+     "descripcion": "Postal. Nela lese: «50 Vigo – Emigrantes esperando el embarque»."
+    },
+    "en": {
+     "titulo": "Emigrants waiting to board",
+     "descripcion": "Postcard. Its caption reads “50 Vigo – Emigrantes esperando el embarque”."
+    },
+    "pt": {
+     "titulo": "Emigrantes à espera do embarque",
+     "descripcion": "Postal. Nele lê-se: «50 Vigo – Emigrantes esperando el embarque»."
+    },
+    "fr": {
+     "titulo": "Émigrants attendant l’embarquement",
+     "descripcion": "Carte postale. On y lit : « 50 Vigo – Emigrantes esperando el embarque »."
+    }
+   }
+  },
+  {
+   "id": "concello-008_esc4-010",
+   "titulo": "La procesión del Cristo de la Victoria",
+   "lugar": "Vigo",
+   "anio": 1925,
+   "aproximada": true,
+   "fecha_estimada": "aspecto",
+   "descripcion": "Postal. En ella se lee: «Vigo.-Cristo de la victoria».",
+   "lat": 42.2378,
+   "lng": -8.7252,
+   "ubicacion": "sin_confirmar",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_ESC4-010_A-1200x843.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_ESC4-010_A-400x281.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_ESC4-010_A-1536x1079.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/008_esc4-010/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La procesión del Cristo de la Victoria",
+     "descripcion": "Postal. En ella se lee: «Vigo.-Cristo de la victoria»."
+    },
+    "gl": {
+     "titulo": "A procesión do Cristo da Vitoria",
+     "descripcion": "Postal. Nela lese: «Vigo.-Cristo de la victoria»."
+    },
+    "en": {
+     "titulo": "The Cristo de la Victoria procession",
+     "descripcion": "Postcard. Its caption reads “Vigo.-Cristo de la victoria”."
+    },
+    "pt": {
+     "titulo": "A procissão do Cristo da Vitória",
+     "descripcion": "Postal. Nele lê-se: «Vigo.-Cristo de la victoria»."
+    },
+    "fr": {
+     "titulo": "La procession du Cristo de la Victoria",
+     "descripcion": "Carte postale. On y lit : « Vigo.-Cristo de la victoria »."
+    }
+   }
+  },
+  {
+   "id": "concello-008_var5-020",
+   "titulo": "El tranvía en el puente de Cabral",
+   "lugar": "Cabral",
+   "anio": 1920,
+   "aproximada": true,
+   "fecha_estimada": "tranvia",
+   "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «Vigo. Puente de Cabral».",
+   "lat": 42.2233,
+   "lng": -8.6727,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-020_A-1200x778.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-020_A-400x259.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-020_A-1536x996.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/008_var5-020/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El tranvía en el puente de Cabral",
+     "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «Vigo. Puente de Cabral»."
+    },
+    "gl": {
+     "titulo": "O tranvía na ponte de Cabral",
+     "descripcion": "Postal editada por J. Buceta, Vigo. Nela lese: «Vigo. Puente de Cabral»."
+    },
+    "en": {
+     "titulo": "The tram at Cabral bridge",
+     "descripcion": "Postcard published by J. Buceta, Vigo. Its caption reads “Vigo. Puente de Cabral”."
+    },
+    "pt": {
+     "titulo": "O elétrico na ponte de Cabral",
+     "descripcion": "Postal editado por J. Buceta, Vigo. Nele lê-se: «Vigo. Puente de Cabral»."
+    },
+    "fr": {
+     "titulo": "Le tramway au pont de Cabral",
+     "descripcion": "Carte postale éditée par J. Buceta, Vigo. On y lit : « Vigo. Puente de Cabral »."
+    }
+   }
+  },
+  {
+   "id": "concello-008_var5-017",
+   "titulo": "Esperando el tranvía en Peniche",
+   "lugar": "Peniche",
+   "anio": 1920,
+   "aproximada": true,
+   "fecha_estimada": "tranvia",
+   "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «Vigo.- Peniche».",
+   "lat": 42.2285,
+   "lng": -8.7322,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-017_A-1200x805.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-017_A-400x268.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-017_A-1536x1030.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/008_var5-017/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Esperando el tranvía en Peniche",
+     "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «Vigo.- Peniche»."
+    },
+    "gl": {
+     "titulo": "Agardando o tranvía en Peniche",
+     "descripcion": "Postal editada por J. Buceta, Vigo. Nela lese: «Vigo.- Peniche»."
+    },
+    "en": {
+     "titulo": "Waiting for the tram at Peniche",
+     "descripcion": "Postcard published by J. Buceta, Vigo. Its caption reads “Vigo.- Peniche”."
+    },
+    "pt": {
+     "titulo": "À espera do elétrico em Peniche",
+     "descripcion": "Postal editado por J. Buceta, Vigo. Nele lê-se: «Vigo.- Peniche»."
+    },
+    "fr": {
+     "titulo": "En attendant le tramway à Peniche",
+     "descripcion": "Carte postale éditée par J. Buceta, Vigo. On y lit : « Vigo.- Peniche »."
+    }
+   }
+  },
+  {
+   "id": "concello-006_g4-024",
+   "titulo": "Tranvías en la calzada de Teis",
+   "lugar": "Teis",
+   "anio": 1930,
+   "aproximada": true,
+   "descripcion": "Postal editada por J. Buceta, Vigo, anterior a 1930. En ella se lee: «Vigo.- Calzada de Teis».",
+   "lat": 42.251,
+   "lng": -8.695,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/006_G4-024_A-1200x781.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/006_G4-024_A-400x260.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/006_G4-024_A-1536x1000.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/006_g4-024/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Tranvías en la calzada de Teis",
+     "descripcion": "Postal editada por J. Buceta, Vigo, anterior a 1930. En ella se lee: «Vigo.- Calzada de Teis»."
+    },
+    "gl": {
+     "titulo": "Tranvías na calzada de Teis",
+     "descripcion": "Postal editada por J. Buceta, Vigo, anterior a 1930. Nela lese: «Vigo.- Calzada de Teis»."
+    },
+    "en": {
+     "titulo": "Trams on the Teis road",
+     "descripcion": "Postcard published by J. Buceta, Vigo, before 1930. Its caption reads “Vigo.- Calzada de Teis”."
+    },
+    "pt": {
+     "titulo": "Elétricos na calçada de Teis",
+     "descripcion": "Postal editado por J. Buceta, Vigo, anterior a 1930. Nele lê-se: «Vigo.- Calzada de Teis»."
+    },
+    "fr": {
+     "titulo": "Tramways sur la chaussée de Teis",
+     "descripcion": "Carte postale éditée par J. Buceta, Vigo, antérieure à 1930. On y lit : « Vigo.- Calzada de Teis »."
+    }
+   }
+  },
+  {
+   "id": "concello-007_b2-002",
+   "titulo": "El tranvía en la curva de San Gregorio",
+   "lugar": "Bouzas",
+   "anio": 1930,
+   "aproximada": true,
+   "descripcion": "Postal, anterior a 1930. En ella se lee: «44. Vista parcial de Vigo».",
+   "lat": 42.2246,
+   "lng": -8.7424,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/007_B2-002_A-1200x777.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/007_B2-002_A-400x259.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/007_B2-002_A-1536x994.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/007_b2-002/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El tranvía en la curva de San Gregorio",
+     "descripcion": "Postal, anterior a 1930. En ella se lee: «44. Vista parcial de Vigo»."
+    },
+    "gl": {
+     "titulo": "O tranvía na curva de San Gregorio",
+     "descripcion": "Postal, anterior a 1930. Nela lese: «44. Vista parcial de Vigo»."
+    },
+    "en": {
+     "titulo": "The tram on the San Gregorio bend",
+     "descripcion": "Postcard, before 1930. Its caption reads “44. Vista parcial de Vigo”."
+    },
+    "pt": {
+     "titulo": "O elétrico na curva de San Gregorio",
+     "descripcion": "Postal, anterior a 1930. Nele lê-se: «44. Vista parcial de Vigo»."
+    },
+    "fr": {
+     "titulo": "Le tramway dans le virage de San Gregorio",
+     "descripcion": "Carte postale, antérieure à 1930. On y lit : « 44. Vista parcial de Vigo »."
+    }
+   }
+  },
+  {
+   "id": "concello-008_var4-028",
+   "titulo": "Las fábricas de Coia, junto a la ría",
+   "lugar": "Antigua ribera de Coia",
+   "anio": 1920,
+   "aproximada": true,
+   "fecha_estimada": "editor",
+   "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «34. Coya.-Vista general».",
+   "lat": 42.227,
+   "lng": -8.7395,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR4-028_A-1200x769.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR4-028_A-400x256.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR4-028_A-1536x985.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/008_var4-028/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "Las fábricas de Coia, junto a la ría",
+     "descripcion": "Postal editada por J. Buceta, Vigo. En ella se lee: «34. Coya.-Vista general»."
+    },
+    "gl": {
+     "titulo": "As fábricas de Coia, á beira da ría",
+     "descripcion": "Postal editada por J. Buceta, Vigo. Nela lese: «34. Coya.-Vista general»."
+    },
+    "en": {
+     "titulo": "The Coia factories by the ria",
+     "descripcion": "Postcard published by J. Buceta, Vigo. Its caption reads “34. Coya.-Vista general”."
+    },
+    "pt": {
+     "titulo": "As fábricas de Coia, junto à ria",
+     "descripcion": "Postal editado por J. Buceta, Vigo. Nele lê-se: «34. Coya.-Vista general»."
+    },
+    "fr": {
+     "titulo": "Les usines de Coia, au bord de la ria",
+     "descripcion": "Carte postale éditée par J. Buceta, Vigo. On y lit : « 34. Coya.-Vista general »."
+    }
+   }
+  },
+  {
+   "id": "concello-004_p43-110",
+   "titulo": "La Aduana y el tren del puerto",
+   "lugar": "Puerto de Vigo",
+   "anio": 1904,
+   "aproximada": true,
+   "descripcion": "Postal editada por Hijo de Barba, Vigo, anterior a 1904. En ella se lee: «Vigo. Aduana».",
+   "lat": 42.2425,
+   "lng": -8.724,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P43-110_A-1200x780.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P43-110_A-400x260.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/004_P43-110_A-1536x998.jpg",
+   "autor": "Foto Llanos",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/004_p43-110/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "La Aduana y el tren del puerto",
+     "descripcion": "Postal editada por Hijo de Barba, Vigo, anterior a 1904. En ella se lee: «Vigo. Aduana»."
+    },
+    "gl": {
+     "titulo": "A Alfándega e o tren do porto",
+     "descripcion": "Postal editada por Hijo de Barba, Vigo, anterior a 1904. Nela lese: «Vigo. Aduana»."
+    },
+    "en": {
+     "titulo": "The Custom House and the harbour train",
+     "descripcion": "Postcard published by Hijo de Barba, Vigo, before 1904. Its caption reads “Vigo. Aduana”."
+    },
+    "pt": {
+     "titulo": "A Alfândega e o comboio do porto",
+     "descripcion": "Postal editado por Hijo de Barba, Vigo, anterior a 1904. Nele lê-se: «Vigo. Aduana»."
+    },
+    "fr": {
+     "titulo": "La douane et le train du port",
+     "descripcion": "Carte postale éditée par Hijo de Barba, Vigo, antérieure à 1904. On y lit : « Vigo. Aduana »."
+    }
+   }
+  },
+  {
+   "id": "concello-008_var5-008",
+   "titulo": "El teatro del colegio de los Salesianos",
+   "lugar": "Colegio Salesiano",
+   "anio": 1915,
+   "aproximada": true,
+   "fecha_estimada": "aspecto",
+   "descripcion": "Postal. En ella se lee: «Vigo. Colegio Salesiano de S. Matías – Salón de Actos».",
+   "lat": 42.2343,
+   "lng": -8.7246,
+   "ubicacion": "aproximada",
+   "imagen": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-008_A-1200x788.jpg",
+   "miniatura": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-008_A-400x263.jpg",
+   "original": "https://postaishistoricasmunicipais.vigo.org/wp-content/uploads/2024/02/008_VAR5-008_A-1536x1009.jpg",
+   "autor": "",
+   "fuente": "Postais históricas municipais · Concello de Vigo",
+   "url_fuente": "https://postaishistoricasmunicipais.vigo.org/postais/008_var5-008/",
+   "licencia": "PD",
+   "importada": true,
+   "textos": {
+    "es": {
+     "titulo": "El teatro del colegio de los Salesianos",
+     "descripcion": "Postal. En ella se lee: «Vigo. Colegio Salesiano de S. Matías – Salón de Actos»."
+    },
+    "gl": {
+     "titulo": "O teatro do colexio dos Salesianos",
+     "descripcion": "Postal. Nela lese: «Vigo. Colegio Salesiano de S. Matías – Salón de Actos»."
+    },
+    "en": {
+     "titulo": "The theatre at the Salesian school",
+     "descripcion": "Postcard. Its caption reads “Vigo. Colegio Salesiano de S. Matías – Salón de Actos”."
+    },
+    "pt": {
+     "titulo": "O teatro do colégio dos Salesianos",
+     "descripcion": "Postal. Nele lê-se: «Vigo. Colegio Salesiano de S. Matías – Salón de Actos»."
+    },
+    "fr": {
+     "titulo": "Le théâtre du collège des Salésiens",
+     "descripcion": "Carte postale. On y lit : « Vigo. Colegio Salesiano de S. Matías – Salón de Actos »."
+    }
+   }
   }
  ]
 }

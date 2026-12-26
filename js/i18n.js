@@ -60,6 +60,7 @@
       hacia: 'h.', cerca_de: 'Cerca de',
       est_nota: 'Fecha aproximada, propuesta por VigoVello según nuestro mejor criterio',
       est_motivo: {
+        aspecto: 'por el aspecto de la copia y lo que se ve en ella',
         serie: 'por el editor de la postal y su parecido con otras de fecha conocida',
         editor: 'por el editor de la postal y su forma de imprimirla',
         numero: 'por el número que le puso su editor, junto a otras de fecha conocida',
@@ -120,6 +121,7 @@
       hacia: 'c.', cerca_de: 'Cerca de',
       est_nota: 'Data aproximada, proposta por VigoVello segundo o noso mellor criterio',
       est_motivo: {
+        aspecto: 'polo aspecto da copia e o que se ve nela',
         serie: 'polo editor da postal e o seu parecido con outras de data coñecida',
         editor: 'polo editor da postal e a súa forma de imprimila',
         numero: 'polo número que lle puxo o seu editor, xunto a outras de data coñecida',
@@ -180,6 +182,7 @@
       hacia: 'c.', cerca_de: 'Around',
       est_nota: 'Approximate date, our own best estimate at VigoVello',
       est_motivo: {
+        aspecto: 'from the look of the print and what it shows',
         serie: 'based on the postcard’s publisher and its likeness to others of known date',
         editor: 'based on the postcard’s publisher and how it was printed',
         numero: 'based on its publisher’s number, next to others of known date',
@@ -240,6 +243,7 @@
       hacia: 'c.', cerca_de: 'Cerca de',
       est_nota: 'Data aproximada, proposta pelo VigoVello segundo o nosso melhor critério',
       est_motivo: {
+        aspecto: 'pelo aspeto da cópia e o que nela se vê',
         serie: 'pelo editor do postal e pela semelhança com outros de data conhecida',
         editor: 'pelo editor do postal e pela forma como foi impresso',
         numero: 'pelo número dado pelo editor, a par de outros de data conhecida',
@@ -300,6 +304,7 @@
       hacia: 'v.', cerca_de: 'Vers',
       est_nota: 'Date approximative, proposée par VigoVello selon notre meilleure estimation',
       est_motivo: {
+        aspecto: 'd’après l’aspect du tirage et ce qu’on y voit',
         serie: 'd’après l’éditeur de la carte et sa ressemblance avec d’autres de date connue',
         editor: 'd’après l’éditeur de la carte et son impression',
         numero: 'd’après le numéro donné par l’éditeur, proche d’autres de date connue',
@@ -406,6 +411,7 @@
     'Casa del Pueblo': { es: 'Casa del Pueblo', gl: 'Casa do Pobo', en: 'Casa del Pueblo (workers’ centre)', pt: 'Casa do Povo', fr: 'Maison du peuple' },
     'Parque de Las Cabañas': { es: 'Parque de Las Cabañas', gl: 'Parque das Cabanas', en: 'Las Cabañas park', pt: 'Parque de Las Cabañas', fr: 'Parc de Las Cabañas' },
     'Cemiterio de Pereiró': { es: 'Cementerio de Pereiró', gl: 'Cemiterio de Pereiró', en: 'Pereiró cemetery', pt: 'Cemitério de Pereiró', fr: 'Cimetière de Pereiró' },
+    'Colegio Salesiano': { es: 'Colegio Salesiano', gl: 'Colexio Salesiano', en: 'Salesian school', pt: 'Colégio Salesiano', fr: 'Collège salésien' },
     'Campo del Relleno': { es: 'Campo del Relleno', gl: 'Campo do Recheo', en: 'El Relleno ground', pt: 'Campo do Relleno', fr: 'Terrain du Relleno' }
   };
 

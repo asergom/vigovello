@@ -214,6 +214,22 @@ Unas 300 fotos en Europeana, varias de Vigo (la banda La Lira en el Casino, 1934
 | 22 de autores con derechos o sin fecha de muerte (Flower, serie Tuck, Pacheco, Ferrer, Guilera, Salgado, Sarabia, Alsina, Llanos desde 1912…) | [003_p2-006](https://postaishistoricasmunicipais.vigo.org/postais/003_p2-006/), [003_p2-040](https://postaishistoricasmunicipais.vigo.org/postais/003_p2-040/), [003_p2-026](https://postaishistoricasmunicipais.vigo.org/postais/003_p2-026/), [003_p2-044](https://postaishistoricasmunicipais.vigo.org/postais/003_p2-044/), [003_p41-039](https://postaishistoricasmunicipais.vigo.org/postais/003_p41-039/), [007_b32-002](https://postaishistoricasmunicipais.vigo.org/postais/007_b32-002/), [005_p7-035](https://postaishistoricasmunicipais.vigo.org/postais/005_p7-035/), [006_c8-049](https://postaishistoricasmunicipais.vigo.org/postais/006_c8-049/), [006_c8-050](https://postaishistoricasmunicipais.vigo.org/postais/006_c8-050/), [006_g1-017](https://postaishistoricasmunicipais.vigo.org/postais/006_g1-017/), [006_g1-025](https://postaishistoricasmunicipais.vigo.org/postais/006_g1-025/), [007_b31-014](https://postaishistoricasmunicipais.vigo.org/postais/007_b31-014/), [007_b31-015](https://postaishistoricasmunicipais.vigo.org/postais/007_b31-015/), [007_b32-009](https://postaishistoricasmunicipais.vigo.org/postais/007_b32-009/), [007_c1-004](https://postaishistoricasmunicipais.vigo.org/postais/007_c1-004/), [007_c5-001](https://postaishistoricasmunicipais.vigo.org/postais/007_c5-001/), [007_c6-008](https://postaishistoricasmunicipais.vigo.org/postais/007_c6-008/), [007_c7-008](https://postaishistoricasmunicipais.vigo.org/postais/007_c7-008/), [007_c7-018](https://postaishistoricasmunicipais.vigo.org/postais/007_c7-018/), [008_esc31-006](https://postaishistoricasmunicipais.vigo.org/postais/008_esc31-006/), [008_esc31-036](https://postaishistoricasmunicipais.vigo.org/postais/008_esc31-036/), [009_b13-006](https://postaishistoricasmunicipais.vigo.org/postais/009_b13-006/) | Permiso o fecha de muerte. |
 | 9 sin lugar claro, que no son de Vigo o sin imagen útil | [003_p3-013](https://postaishistoricasmunicipais.vigo.org/postais/003_p3-013/), [005_p5-058](https://postaishistoricasmunicipais.vigo.org/postais/005_p5-058/), [007_c3-005](https://postaishistoricasmunicipais.vigo.org/postais/007_c3-005/), [008_esc1-007](https://postaishistoricasmunicipais.vigo.org/postais/008_esc1-007/), [008_esc31-024](https://postaishistoricasmunicipais.vigo.org/postais/008_esc31-024/), [008_esc31-039](https://postaishistoricasmunicipais.vigo.org/postais/008_esc31-039/), [008_esc31-041](https://postaishistoricasmunicipais.vigo.org/postais/008_esc31-041/), [008_var2-001](https://postaishistoricasmunicipais.vigo.org/postais/008_var2-001/), [008_var3-004](https://postaishistoricasmunicipais.vigo.org/postais/008_var3-004/) | Poca utilidad; no retomar sin un dato nuevo. |
 
+## 17. Búsqueda por hitos (26/12/2026)
+
+Postales del Concello de Vigo, vistas en la muestra. El usuario prefirió publicar solo las antiguas; estas quedan apartadas porque el fotógrafo o la editorial pueden conservar derechos.
+
+| Hito | Ficha | Editor y fecha |
+|---|---|---|
+| Correos | [005_v2-008](https://postaishistoricasmunicipais.vigo.org/postais/005_v2-008/) | L. Roisin, sin fecha |
+| Teatro Fraga | [005_u2-001](https://postaishistoricasmunicipais.vigo.org/postais/005_u2-001/) | Ediciones Arribas, antes de 1958 |
+| Hospital Xeral a pie de calle | [005_p8-006](https://postaishistoricasmunicipais.vigo.org/postais/005_p8-006/) | Ediciones Arribas, antes de 1955 |
+| Astilleros | [004_p43-129](https://postaishistoricasmunicipais.vigo.org/postais/004_p43-129/) | L. Roisin, antes de 1960 |
+| Tranvía en la calle del Arenal (casa Bonín) | [009_a1-037](https://postaishistoricasmunicipais.vigo.org/postais/009_a1-037/) | Ediciones Unique, antes de 1935 |
+| Estación marítima | [004_p45-003](https://postaishistoricasmunicipais.vigo.org/postais/004_p45-003/) | Ediciones Artigot, después de 1960 |
+| Dársena de A Laxe y estación de ría | [004_p45-009](https://postaishistoricasmunicipais.vigo.org/postais/004_p45-009/) | Ediciones Arribas, antes de 1973 |
+
+**Hitos que siguen sin foto:** Citroën, la cárcel (hoy MARCO), la plaza de toros, Balaídos en el Mundial 82, la Universidad Laboral, el Grupo de Empresas Álvarez y las excavaciones del Castro y de Toralla. Las aéreas de Galiciana que enseñan Citroën, Bouzas o el Berbés a color son de 1992, fuera del límite.
+
 ## Descartadas
 
 | Foto | Motivo |
