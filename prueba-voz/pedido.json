@@ -1,1 +1,166 @@
-{"voces":["language_code=es-ES","language_code=gl-ES","language_code=es"]}
+{
+ "estilos": {
+  "es": {
+   "Brais": "Conversación de pódcast entre dos amigos, en directo y sin leer. Historiador vigués con retranca: cuenta la historia con intriga, cambia el ritmo, disfruta contándola.",
+   "Uxia": "Conversación de pódcast entre dos amigos, en directo y sin leer. Curiosa y viva, reacciona al momento, con sorpresa y guasa."
+  },
+  "gl": {
+   "Brais": "Conversa de podcast entre dous amigos de Vigo, en galego, natural e sen ler. Historiador con retranca: conta con intriga, cambia o ritmo, goza contándoo.",
+   "Uxia": "Conversa de podcast entre dous amigos de Vigo, en galego, natural e sen ler. Curiosa e viva, reacciona ao momento, con sorpresa e guasa."
+  }
+ },
+ "guiones": {
+  "es": [
+   [
+    "Brais",
+    "Madrugada del ocho de febrero de mil novecientos diez. Martes de carnaval. En el teatro Rosalía de Castro acaba de terminar un baile de máscaras… y el teatro arde.",
+    null
+   ],
+   [
+    "Uxia",
+    "¡Uf! ¿Con gente dentro?",
+    null
+   ],
+   [
+    "Brais",
+    "No consta ninguna víctima, por suerte. Pero del edificio no se salva nada. Vigo se acuesta con teatro… y se levanta con un solar.",
+    null
+   ],
+   [
+    "Uxia",
+    "Un solar aquí, en Policarpo Sanz. Donde está ahora el García Barbón.",
+    null
+   ],
+   [
+    "Brais",
+    "Justo aquí. Y fíjate, García Barbón ya estaba en esta historia antes del incendio. Unos años antes, los dueños querían tirar el teatro para hacer locales comerciales.",
+    null
+   ],
+   [
+    "Uxia",
+    "<laugh> Eso me suena muy de Vigo.",
+    null
+   ],
+   [
+    "Brais",
+    "Pues lo paró él, un señor de setenta y tantos años. ¿Que cómo? Comprándolo.",
+    null
+   ],
+   [
+    "Uxia",
+    "Ya, claro. ¿Y quién tiene dinero para comprarse un teatro?",
+    null
+   ],
+   [
+    "Brais",
+    "Uno que se fue joven a La Habana, hizo fortuna y volvió. Pagó una escuela, ayudó al hospital, a la biblioteca… Y tenía una manía: no soportaba que se lo agradecieran. Decía que, si le ponían una calle, se marchaba de Vigo.",
+    null
+   ],
+   [
+    "Uxia",
+    "Espera, espera. ¡Pero si la calle García Barbón está ahí mismo!",
+    null
+   ],
+   [
+    "Brais",
+    "<laugh> Guárdate eso para el final.",
+    null
+   ]
+  ],
+  "gl": [
+   [
+    "Brais",
+    "Madrugada do oito de febreiro de mil novecentos dez. Martes de entroido. No teatro Rosalía de Castro acaba de rematar un baile de máscaras… e o teatro arde.",
+    null
+   ],
+   [
+    "Uxia",
+    "Uf! Con xente dentro?",
+    null
+   ],
+   [
+    "Brais",
+    "Non consta ningunha vítima, por sorte. Pero do edificio non se salva nada. Vigo déitase con teatro… e érguese cun soar baleiro.",
+    null
+   ],
+   [
+    "Uxia",
+    "Un soar aquí, en Policarpo Sanz. Onde está agora o García Barbón.",
+    null
+   ],
+   [
+    "Brais",
+    "Xusto aquí. E mira ti, García Barbón xa estaba nesta historia antes do incendio. Uns anos antes, os donos querían tirar o teatro para facer locais comerciais.",
+    null
+   ],
+   [
+    "Uxia",
+    "<laugh> Iso sóame moi de Vigo.",
+    null
+   ],
+   [
+    "Brais",
+    "Pois parouno el, un señor de setenta e tantos anos. Que como? Mercándoo.",
+    null
+   ],
+   [
+    "Uxia",
+    "Xa, claro. E quen ten cartos para mercar un teatro?",
+    null
+   ],
+   [
+    "Brais",
+    "Un que marchou novo á Habana, fixo fortuna e volveu. Pagou unha escola, axudou o hospital, a biblioteca… E tiña unha teima: non soportaba que llo agradecesen. Dicía que, se lle poñían unha rúa, marchaba de Vigo.",
+    null
+   ],
+   [
+    "Uxia",
+    "Agarda, agarda. Pero se a rúa García Barbón está aí mesmo!",
+    null
+   ],
+   [
+    "Brais",
+    "<laugh> Garda iso para o final.",
+    null
+   ]
+  ]
+ },
+ "audios": [
+  {
+   "id": "es-a",
+   "idioma": "es",
+   "voces": {
+    "Brais": "es-es-training-3",
+    "Uxia": "es-es-commercial-3"
+   },
+   "lista": true
+  },
+  {
+   "id": "gl-a",
+   "idioma": "gl",
+   "voces": {
+    "Brais": "es-es-training-3",
+    "Uxia": "es-es-commercial-3"
+   },
+   "lista": true
+  },
+  {
+   "id": "es-b",
+   "idioma": "es",
+   "voces": {
+    "Brais": "es-es-assistant-3",
+    "Uxia": "es-es-tutor-12"
+   },
+   "lista": true
+  },
+  {
+   "id": "gl-b",
+   "idioma": "gl",
+   "voces": {
+    "Brais": "es-es-assistant-3",
+    "Uxia": "es-es-tutor-12"
+   },
+   "lista": true
+  }
+ ]
+}
