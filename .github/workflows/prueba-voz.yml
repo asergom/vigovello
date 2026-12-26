@@ -1,0 +1,26 @@
+name: Prueba de voz
+# Prueba puntual de las voces de Google. Solo existe en esta rama y no toca la web.
+on:
+  push:
+    branches: [prueba-voz]
+    paths: ["prueba-voz/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 prueba-voz/pide.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: always()
+        run: |
+          git add -A prueba-voz
+          git diff --cached --quiet && exit 0
+          git config user.name "Prueba de voz (automático)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Prueba de voz: resultado"
+          git pull -q --rebase
+          git push -q
